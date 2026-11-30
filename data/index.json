@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-11-30T10:13:20+07:00",
+ "cap_nhat_luc": "2026-11-30T10:18:35+07:00",
  "san_pham": [
   {
    "id": "tam-20261130101311409",
@@ -65,11 +65,11 @@
    "id": "1732977132187452752",
    "uid": "1732977132187452752",
    "link": "https://vt.tiktok.com/ZS9PKbWRc5nC3-DRnX6/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Kính cường lực bảo mật MooKee cho tất cả các mẫu iPhone, độ cứng kim cương 9H, bảo vệ quyền riêng tư, bộ cài đặt không bong bóng kèm theo | Độ rõ nét siêu cao, phủ toàn màn hình, hỗ trợ kỹ thuật và bồi thường thiệt hại khi lắp đặt.",
+   "gia": "123.418₫",
+   "shop": "MooKee-VN",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -86,9 +86,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-30T10:12:15+07:00",
-   "cap_nhat_luc": "2026-11-30T10:12:21+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-11-30T10:18:22+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
