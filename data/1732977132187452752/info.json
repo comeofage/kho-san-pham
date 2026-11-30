@@ -36,5 +36,62 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-11-30T10:18:22+07:00"
+ "cap_nhat_luc": "2026-11-30T10:18:50+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Lời bán hàng trên trang có chỗ mâu thuẫn (bảo hành 30 ngày ở ảnh, 90 ngày ở mô tả) và nhắc tên hãng thứ ba (Shin-Etsu); dễ vướng khi video lặp lại các câu này.",
+   "khuyen_nghi": "Làm được, nhưng video chỉ quay và nói điều thấy tận mắt (dán, bi thép, vân tay, nghiêng máy), không nêu số ngày bảo hành, không nêu tên hãng lớp phủ, không hứa bồi thường."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên sản phẩm có 'độ cứng kim cương' và 'bồi thường thiệt hại', ảnh có 'giống hệt 100%', 'chịu được vật sắc nhọn' (ảnh tự ghi là mô phỏng); các câu này không nên lặp lại trong video."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Dùng tên iPhone để chỉ mẫu tương thích là thông lệ phụ kiện, nhưng thông số ghi thương hiệu là 'Táo' trong khi Brand là MooKee, và ảnh nhắc 'Shin-Etsu' mà trang không có giấy tờ chứng minh quan hệ với hãng đó."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Bao bì giao ngẫu nhiên 'cũ/mới', hình dạng khay và logo MooKee là của shop; chưa kiểm được giấy chứng nhận thương hiệu MooKee của shop trên trang."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Phụ kiện điện thoại thông thường, không thuộc nhóm hàng hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm tới trẻ em, ảnh shop không có người."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói số ngày bảo hành (30 ngày / 90 ngày) hoặc 'bồi thường nếu dán hỏng'",
+    "goi_y": "Chỉ nói 'shop có hỗ trợ khi nhận hàng, xem chính sách trên trang sản phẩm'."
+   },
+   {
+    "khong_nen": "'Chịu được dao, kéo, vật sắc nhọn', 'không trầy', 'không vỡ', 'độ cứng kim cương'",
+    "goi_y": "Chỉ quay cảnh thử thật (bi thép, cào chìa khoá) và nói 'mình thử thế này, kết quả như trong video'."
+   },
+   {
+    "khong_nen": "'Giống hệt 100%' giữa bao bì cũ và mới; 'lớp phủ Shin-Etsu'",
+    "goi_y": "Nói 'hộp có thể là kiểu cũ hoặc mới, nhận kiểu nào quay kiểu đó'; nói 'bề mặt chống bám vân tay'."
+   },
+   {
+    "khong_nen": "Nhắc 'chính hãng', 'bảo mật tuyệt đối' khi nói về chống nhìn trộm",
+    "goi_y": "Nói 'nhìn nghiêng thì màn hình tối, nhìn thẳng vẫn rõ' theo đúng cảnh quay."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa kiểm được giấy chứng nhận thương hiệu MooKee, chứng nhận lớp phủ của hãng thứ ba, và chính sách đổi trả/bảo hành thật của shop (ảnh ghi 30 ngày, mô tả ghi 90 ngày).",
+  "danh_gia_luc": "2026-11-30T10:18:50+07:00"
+ }
 }
