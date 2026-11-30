@@ -24,9 +24,19 @@
   "luc": ""
  },
  "da_lam_video": {
-  "xong": false,
-  "so_video": 0,
-  "luc": ""
+  "xong": true,
+  "so_video": 19,
+  "luc": "2026-11-30T14:33:22+07:00",
+  "poster": [
+   {
+    "folder": 402,
+    "so_video": 19,
+    "duong_dan": "E:/oneshottramcanh/thecao-1735339086879295033/output_poster",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 402,
+  "duong_dan": "E:/oneshottramcanh/thecao-1735339086879295033/output_poster"
  },
- "cap_nhat_luc": "2026-11-30T13:40:04+07:00"
+ "cap_nhat_luc": "2026-11-30T14:33:22+07:00"
 }
