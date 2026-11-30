@@ -1,14 +1,14 @@
 {
- "cap_nhat_luc": "2026-11-30T14:33:35+07:00",
+ "cap_nhat_luc": "2026-11-30T14:33:59+07:00",
  "san_pham": [
   {
    "id": "1735339086879295033",
    "uid": "1735339086879295033",
    "link": "https://shop.tiktok.com/vn/pdp/1735339086879295033",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
+   "ten": "Thẻ cào quà Giáng Sinh, nhãn dán phim, nhãn dán Giáng Sinh, đồ chơi trẻ em tự làm",
+   "gia": "14.005₫",
+   "shop": "Pen Show",
+   "anh_bia": "bia.jpg",
    "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": false,
@@ -26,8 +26,8 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-11-30T13:40:04+07:00",
-   "cap_nhat_luc": "2026-11-30T14:33:22+07:00",
-   "so_caption": 0,
+   "cap_nhat_luc": "2026-11-30T14:33:40+07:00",
+   "so_caption": 100,
    "co_file01": false,
    "rui_ro": null
   },
