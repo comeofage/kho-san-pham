@@ -20,12 +20,20 @@
  "da_phan_tich": true,
  "da_lam_video": {
   "xong": true,
-  "so_video": 17,
-  "luc": "2026-10-21T08:53:33+07:00",
+  "so_video": 21,
+  "luc": "2026-11-30T09:26:56+07:00",
+  "poster": [
+   {
+    "folder": 198,
+    "so_video": 21,
+    "duong_dan": "E:/oneshottramcanh/holo 1737515029463598265/output_poster",
+    "nhan": "Adam"
+   }
+  ],
   "poster_folder": 198,
-  "duong_dan": "E:\\oneshottramcanh\\holo 1737515029463598265\\output_poster"
+  "duong_dan": "E:/oneshottramcanh/holo 1737515029463598265/output_poster"
  },
- "cap_nhat_luc": "2026-11-16T08:46:12+07:00",
+ "cap_nhat_luc": "2026-11-30T09:26:56+07:00",
  "da_quay_review": {
   "xong": true,
   "boi": "Thu",
