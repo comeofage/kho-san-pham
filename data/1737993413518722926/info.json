@@ -35,5 +35,66 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-11-30T10:37:58+07:00"
+ "cap_nhat_luc": "2026-11-30T10:38:15+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Đồ nhồi bông có yếu tố trẻ em: tiêu đề ghi 'Quà Tặng Bé Gái' nhưng thông số ghi độ tuổi trên 8 tuổi, mô tả lại nói an toàn, phù hợp cả trẻ em.",
+   "khuyen_nghi": "Làm video theo hướng gối ôm, decor phòng, quà tặng bạn gái. Không hướng tới trẻ nhỏ, không nói an toàn cho bé."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả shop có 'an toàn', 'không có mùi lạ'; thông số có chủ đề 'sự phát triển của trẻ', 'đào tạo & quan sát bộ nhớ'. Không dùng các claim này."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Không thấy logo hay tên thương hiệu trên ảnh; chữ Trung trên ảnh chỉ là mô tả sản phẩm."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Dáng hải cẩu nhồi bông khá phổ biến, không xác định được có sao chép nhân vật có bản quyền hay không; ảnh không có logo."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Thú nhồi bông vải và bông PP, không pin, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Tiêu đề hướng bé gái, thông số 'trên 8 tuổi', cảnh báo tuổi 'Không'. Chưa thấy giấy chứng nhận an toàn đồ chơi."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "An toàn cho bé / cho trẻ em",
+    "goi_y": "Chỉ nói gối ôm mềm, ôm êm tay, hợp làm decor và quà tặng bạn gái."
+   },
+   {
+    "khong_nen": "Giúp ngủ ngon, giảm căng thẳng, hỗ trợ giấc ngủ",
+    "goi_y": "Nói 'ôm êm để ngủ trưa', mô tả cảm giác, không hứa hiệu quả."
+   },
+   {
+    "khong_nen": "Giúp phát triển trí nhớ, phát triển trẻ",
+    "goi_y": "Bỏ hẳn, không nhắc thông số chủ đề đồ chơi."
+   },
+   {
+    "khong_nen": "Hàng chính hãng, bảo hành, cam kết",
+    "goi_y": "Trang ghi không bảo hành, xuất xứ Trung Quốc; không nói cam kết."
+   },
+   {
+    "khong_nen": "Nhắc hoặc quay màu cam, nâu be",
+    "goi_y": "Trang chỉ bán 4 màu: Trắng, Xanh dương, Đỏ, Xanh lá."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy chứng nhận an toàn đồ chơi trẻ em và chưa xác định được nguồn thiết kế hải cẩu; phân loại 'Đỏ' hiện màu hồng trong ảnh.",
+  "danh_gia_luc": "2026-11-30T10:38:15+07:00"
+ }
 }
