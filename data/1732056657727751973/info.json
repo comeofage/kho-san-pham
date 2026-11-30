@@ -36,5 +36,78 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-11-30T10:29:07+07:00"
+ "cap_nhat_luc": "2026-11-30T10:30:14+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Đồ chơi trẻ em 2–12 tuổi kèm bóng 3cm (nguy cơ nuốt), tên và ảnh bìa dùng claim 'giúp bé phát triển chiều cao'.",
+   "khuyen_nghi": "Làm video chỉ quay hàng + bàn tay, bỏ hẳn claim chiều cao/phát triển, không có trẻ trong khung; kiểm tra shop có chứng nhận an toàn đồ chơi trước khi đăng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🔴",
+    "nhan_xet": "Tên sản phẩm và ảnh bìa ghi 'giúp bé phát triển chiều cao', 'tăng cường cơ' là claim sức khoẻ không có căn cứ, cùng 'cao cấp', 'chống rơi vỡ' dễ bị coi là cam kết quá mức."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh bìa có logo 'GIA DỤNG LEO' của shop, không thấy thương hiệu đồ chơi nổi tiếng; không quay lại logo."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh trẻ em và ảnh dựng thuộc shop, không dùng lại ảnh shop trong video; kiểu dáng cốc bắn bóng phổ biến, chưa thấy dấu hiệu nhái thương hiệu cụ thể."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟠",
+    "nhan_xet": "Đồ chơi trẻ em cần có hồ sơ chứng nhận an toàn đồ chơi; trang chỉ ghi 'CẢNH BÁO TUỔI: Có', không thấy chứng nhận, và xuất xứ 'Việt Nam' chưa xác minh được."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟠",
+    "nhan_xet": "Ghi dùng cho trẻ từ 2 tuổi nhưng bóng nhỏ 3cm có nguy cơ nuốt/hóc; ảnh shop có trẻ em, video phải tránh quay trẻ và bóng gần miệng."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Bóng 3cm và độ tuổi 2–12 trên trang",
+    "rui_ro": "🟠",
+    "xu_ly": "Không quay trẻ cầm bóng, không nói cho bé nhỏ tự chơi; voice nhắc có người lớn giám sát nếu cần."
+   },
+   {
+    "van_de": "Thiếu chứng nhận an toàn đồ chơi hiển thị trên trang",
+    "rui_ro": "🟠",
+    "xu_ly": "Kiểm tra mục chứng nhận/giấy tờ của shop trước khi đăng, không nói 'an toàn', 'đạt chuẩn'."
+   },
+   {
+    "van_de": "Claim 'phát triển chiều cao', 'tăng cường cơ', 'chống rơi vỡ' trong tên và ảnh",
+    "rui_ro": "🔴",
+    "xu_ly": "Không đưa vào voice, chữ dựng, caption; chỉ tả hành động bắn bóng, đón bóng."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Giúp bé phát triển chiều cao",
+    "goi_y": "Trò chơi vận động trong nhà, bắn bóng và đón bóng bằng cốc."
+   },
+   {
+    "khong_nen": "Tăng cường cơ, rèn luyện phản xạ cho bé",
+    "goi_y": "Chơi cùng nhau, bắn bóng rồi đón lại xem ai đón được nhiều hơn."
+   },
+   {
+    "khong_nen": "Chống rơi vỡ, an toàn tuyệt đối cho bé",
+    "goi_y": "Nhựa ABS, bóp thành cốc thấy mềm tay (chỉ tả điều quay được)."
+   },
+   {
+    "khong_nen": "Cao cấp, chính hãng",
+    "goi_y": "Bộ hai cốc kèm bốn bóng, không cần pin."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy chứng nhận an toàn đồ chơi của shop; chưa xác minh xuất xứ thật; chưa thấy hàng thật nên cơ chế nhấn nút và màu 4 bóng suy từ ảnh.",
+  "danh_gia_luc": "2026-11-30T10:30:14+07:00"
+ }
 }
