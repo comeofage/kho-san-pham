@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-11-30T10:19:25+07:00",
+ "cap_nhat_luc": "2026-11-30T10:29:23+07:00",
  "san_pham": [
   {
    "id": "1737993413518722926",
@@ -35,11 +35,11 @@
    "id": "1732056657727751973",
    "uid": "1732056657727751973",
    "link": "https://vt.tiktok.com/ZS9PKb3mMxBEn-h3JdU/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Cốc bắn bóng cho bé vui nhộn, đồ chơi cốc bắn bóng cầm tay cao cấp tặng kèm 4 bóng bắn, trò chơi vận động tăng tương tác phản xạ giúp phát triển chiều cao",
+   "gia": "46.522₫",
+   "shop": "Leoo Đồ Chơi",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +56,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-30T10:12:46+07:00",
-   "cap_nhat_luc": "2026-11-30T10:19:07+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-11-30T10:29:07+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
