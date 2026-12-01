@@ -1,6 +1,66 @@
 {
- "cap_nhat_luc": "2026-12-01T15:58:29+07:00",
+ "cap_nhat_luc": "2026-12-01T15:59:02+07:00",
  "san_pham": [
+  {
+   "id": "tam-20261201155846534",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9Dhx3CLLcqj-FoFhA/",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-01T15:58:46+07:00",
+   "cap_nhat_luc": "2026-12-01T15:58:46+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
+  {
+   "id": "tam-20261201155824284",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9y6ctP2j5Ld-2dAKW/",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-01T15:58:24+07:00",
+   "cap_nhat_luc": "2026-12-01T15:58:24+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
   {
    "id": "tam-20261201155818471",
    "uid": null,
