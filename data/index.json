@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-01T22:33:18+07:00",
+ "cap_nhat_luc": "2026-12-01T22:38:11+07:00",
  "san_pham": [
   {
    "id": "tam-20261201223307710",
@@ -125,11 +125,11 @@
    "id": "1729735184620620396",
    "uid": "1729735184620620396",
    "link": "https://vt.tiktok.com/ZS9Dhx3CLLcqj-FoFhA/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "(Mall) Thùng 10 gói khăn ướt Gumi không cồn không parabens cao cấp dành cho em bé.",
+   "gia": "232.304₫",
+   "shop": "Gumimall",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -146,9 +146,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-01T15:58:46+07:00",
-   "cap_nhat_luc": "2026-12-01T22:32:31+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-01T22:37:57+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
