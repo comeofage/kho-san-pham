@@ -36,5 +36,60 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-01T22:37:57+07:00"
+ "cap_nhat_luc": "2026-12-01T22:38:29+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Mô tả shop có claim về da bé (\"không gây kích ứng\", \"an toàn cho làn da của bé\", \"không hoá chất\") dễ bị gắn cờ nếu nói lại trong video hoặc caption.",
+   "khuyen_nghi": "Làm được nếu chỉ quay cảnh lau bàn/đồ vật/tay người lớn, chỉ nói điều có trong phiếu thử nghiệm (không paraben, không ethanol) và không đưa trẻ em vào video."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Mô tả có \"không gây kích ứng\", \"an toàn cho làn da của bé\", \"không có chất hóa học\" — claim tuyệt đối về da, không được lặp lại."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Gumi, shop Gumimall (Mall), công ty chịu trách nhiệm hàng hoá ghi rõ trên trang."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Bao bì có nhiều phiên bản (Gumi, Gumikid Baby) — chỉ quay đúng gói của phân loại đang bán, không dùng ảnh/phiếu thử nghiệm của shop như footage của mình."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Khăn ướt dùng trên da/miệng; trang không hiện số công bố/giấy tờ — cần shop xác nhận giấy tờ nếu bị hỏi."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Sản phẩm dành cho em bé; ảnh shop có em bé thật, bộ cảnh này không quay trẻ em và không nói công dụng lên da bé."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim \"không gây kích ứng / an toàn cho da bé / không hoá chất\" trong mô tả shop",
+    "rui_ro": "🟠",
+    "xu_ly": "Không đọc lại trong voice/chữ dựng/caption; chỉ dùng \"không mùi\", \"không cồn, không paraben\" và chỉ khi chèn phiếu thử nghiệm Deming của shop."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "An toàn cho da bé, không gây kích ứng, không hoá chất, dịu nhẹ",
+    "goi_y": "Tả hành động: \"lau tay\", \"lau bàn\", \"rút một tờ là xong\", \"không mùi\"."
+   },
+   {
+    "khong_nen": "Chính hãng, cam kết, đổi trả, giá và khuyến mãi trong caption",
+    "goi_y": "Chỉ nói giá/ưu đãi trên chữ dựng hoặc voice khi cần, không đưa vào caption."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy số công bố/giấy chứng nhận lưu hành của khăn ướt trên trang; phiếu thử nghiệm Deming (23/05/2023) chỉ là ảnh của shop, chưa đối chiếu lô hàng.",
+  "danh_gia_luc": "2026-12-01T22:38:29+07:00"
+ }
 }
