@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-01T22:38:43+07:00",
+ "cap_nhat_luc": "2026-12-01T22:46:01+07:00",
  "san_pham": [
   {
    "id": "tam-20261201223307710",
@@ -95,11 +95,11 @@
    "id": "1732958803915081324",
    "uid": "1732958803915081324",
    "link": "https://vt.tiktok.com/ZS9SA8wy8YpFE-khTv5/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "(Mall) Khăn Lau Xe Hơi GUMI 60 Tờ – Vệ Sinh Nội Thất, Làm Sạch Taplo, Ghế Da, Không Trầy Xước",
+   "gia": "47.019₫",
+   "shop": "Gumimall",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -116,9 +116,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-01T15:59:10+07:00",
-   "cap_nhat_luc": "2026-12-01T22:32:32+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-01T22:45:47+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
