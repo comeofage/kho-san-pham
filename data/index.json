@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-01T22:46:34+07:00",
+ "cap_nhat_luc": "2026-12-01T22:52:48+07:00",
  "san_pham": [
   {
    "id": "tam-20261201223307710",
@@ -161,11 +161,11 @@
    "id": "1736772234253534892",
    "uid": "1736772234253534892",
    "link": "https://vt.tiktok.com/ZS9y6ctP2j5Ld-2dAKW/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Giấy Thơm Quần Áo Beecok Hương Lavender – Lưu Hương Dịu Nhẹ, Làm Mềm Vải, Giảm Tĩnh Điện – Hộp 40 Tờ",
+   "gia": "105.425₫",
+   "shop": "BEECOK - DỌN NHÀ LÀ DỄ",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -182,9 +182,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-01T15:58:24+07:00",
-   "cap_nhat_luc": "2026-12-01T22:32:30+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-01T22:52:32+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
