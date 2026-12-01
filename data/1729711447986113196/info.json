@@ -35,5 +35,73 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-01T16:12:08+07:00"
+ "cap_nhat_luc": "2026-12-01T16:14:03+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Ảnh và mô tả shop chứa claim diệt khuẩn 99,99% và ngăn vi khuẩn gây bệnh (tiêu chảy, nhiễm trùng) — dễ bị gỡ video/phạt nếu creator lặp lại.",
+   "khuyen_nghi": "Chỉ nói đúng 'hỗ trợ làm sạch, giảm mùi, hương chanh', quay demo trước/sau thật; tuyệt đối không dùng ảnh/giấy kháng khuẩn và các câu y tế của shop."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Ảnh bìa 3 ghi 'khử khuẩn', ảnh 4 ghi 'ngăn ngừa vi khuẩn gây bệnh: tiêu chảy, nhiễm trùng', 'an toàn với da tay' — claim y tế/tuyệt đối."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Beecok của chính shop BEECOK Official Store, không thấy nhái thương hiệu khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Giấy thử nghiệm Quatest 1 ghi khách hàng là Jacwater Việt Nam chứ không phải Beecok, tem Quatest 1 là hình chìm — chưa rõ quyền dùng/độ xác thực; mascot con ong thuộc shop."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Hóa chất tẩy rửa gia dụng chứa cồn hữu cơ; trang ghi không phải hàng nguy hiểm nhưng cần nhãn, công bố sản phẩm theo quy định, chưa thấy giấy tờ."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm tới trẻ em; chỉ cần không quay trẻ em/cho trẻ cầm chai hóa chất."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim diệt khuẩn 99,99% và ngăn vi khuẩn gây bệnh (đường ruột, hô hấp, nhiễm trùng, tiêu chảy, tụ cầu) trong ảnh bìa 4 và ảnh mô tả",
+    "rui_ro": "🟠",
+    "xu_ly": "Không quay lại, không đọc, không chữ dựng, không đưa vào caption; bỏ các shot dùng giấy chứng nhận của shop."
+   },
+   {
+    "van_de": "Claim tuyệt đối 'an toàn với da tay', 'không gây hại thiết bị', 'tẩy sạch mọi vết bẩn', 'đánh bay vết bẩn'",
+    "rui_ro": "🟠",
+    "xu_ly": "Chỉ mô tả hành động quan sát được (xịt, đợi 5-10 phút, lau); không hứa kết quả tuyệt đối."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Diệt 99,99% vi khuẩn / ngăn vi khuẩn gây tiêu chảy, nhiễm trùng",
+    "goi_y": "Hỗ trợ làm sạch bề mặt, giảm mùi, hương chanh dịu."
+   },
+   {
+    "khong_nen": "An toàn với da tay, an toàn cho sức khỏe, không gây hại thiết bị",
+    "goi_y": "Làm theo hướng dẫn: ngắt điện, bỏ thực phẩm ra, xịt, đợi 5-10 phút, lau lại."
+   },
+   {
+    "khong_nen": "Đã được chứng nhận kháng khuẩn bởi Quatest 1",
+    "goi_y": "Không dẫn giấy chứng nhận; nói về thành phần ghi trên nhãn: cồn hữu cơ, tinh chất chanh."
+   },
+   {
+    "khong_nen": "Khử mùi hoàn toàn / tủ như mới / tẩy sạch mọi vết bẩn",
+    "goi_y": "Giảm mùi thức ăn, kệ sạch hơn sau khi lau; quay trước/sau cùng một góc."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy công bố sản phẩm/giấy tờ pháp lý hóa chất gia dụng của Beecok; phần cuối mô tả (LƯU Ý KHI DÙNG) bị cắt; chính sách TikTok Shop VN hiện hành không đọc được bằng fetch nên đánh giá dựa trên hiểu biết sẵn có.",
+  "danh_gia_luc": "2026-12-01T16:14:03+07:00"
+ }
 }
