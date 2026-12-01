@@ -36,5 +36,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-01T22:57:53+07:00"
+ "cap_nhat_luc": "2026-12-01T22:58:21+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Mô tả shop có 'khử trùng Ethylene Oxide', 'thoáng khí', 'dùng ở spa, bệnh viện' dễ bị hiểu thành claim vệ sinh/y tế nếu creator nói quá.",
+   "khuyen_nghi": "Chỉ nói đóng gói riêng từng chiếc, mở ra dùng ngay, co giãn, gọn nhẹ. Không nói vô trùng/diệt khuẩn/tốt cho sức khỏe; không quay người mặc."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Claim 'khử trùng EO', 'sạch sẽ', 'mặc lâu không nóng' là lời của shop, chưa có giấy tờ kiểm định trong trang; creator không nên lặp lại như cam kết y tế."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Gumi của công ty Gumi, shop Gumimall nhãn Mall; ảnh không có logo hãng khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Ảnh là đồ họa của shop, không thấy hình nhân vật/thương hiệu thứ ba."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Đồ lót nam mới, dùng 1 lần là hàng được bán; chỉ cần tránh nội dung gợi cảm hoặc quay người mặc đồ lót."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Dành cho nam trưởng thành theo bảng size 65–95kg, không nhắm trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Vô trùng / diệt khuẩn / an toàn tuyệt đối / tốt cho sức khỏe",
+    "goi_y": "Nói 'đóng gói riêng từng chiếc, mở ra dùng ngay'."
+   },
+   {
+    "khong_nen": "Dùng cho bệnh viện / sản phụ / người bệnh",
+    "goi_y": "Chỉ nói tình huống đi du lịch, công tác, khách sạn."
+   },
+   {
+    "khong_nen": "Mặc lâu không nóng, không bao giờ căng chặt",
+    "goi_y": "Quay demo kéo giãn cạp/ống quần và nói 'co giãn'."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy hàng thật (bao bì, độ mỏng, nhãn mác); trang chưa có giấy tờ kiểm định khử trùng EO; đánh giá 0 (đã bán 33).",
+  "danh_gia_luc": "2026-12-01T22:58:21+07:00"
+ }
 }
