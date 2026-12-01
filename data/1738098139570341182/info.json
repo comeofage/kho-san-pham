@@ -36,5 +36,77 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-01T23:42:39+07:00"
+ "cap_nhat_luc": "2026-12-01T23:43:05+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Đồ chơi trẻ em có mảnh nhỏ, tuổi khuyến nghị ghi lệch (trang 4-6 tuổi, hộp 6+), hàng gửi từ nước ngoài chưa thấy thông tin hợp quy, dễ bị soát mục đồ chơi trẻ em.",
+   "khuyen_nghi": "Làm được nhưng không nhắc tuổi cụ thể, không quay trẻ em, không gọi là LEGO, không nói chất liệu gỗ hay tên lửa bắn được; kiểm tra hộp thật có nhãn cảnh báo mảnh nhỏ trước khi quay."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh bìa shop ghi 'khối gỗ' trong khi hàng là gạch nhựa, mặt sau hộp ghi ảnh chỉ minh họa — chỉ nói những gì thấy trên tàu thật."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟠",
+    "nhan_xet": "Phiếu và người xem hay gọi 'lego' nhưng đây không phải hàng LEGO; nhắc chữ LEGO trong video/caption có thể bị coi là dùng nhãn hiệu trái phép."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Hộp in 'TORNADO PATROL BOAT / POLICE SERIES', mã NO.76430, không thấy logo hãng Hồng Kỳ như tên sản phẩm; kiểu gạch tương thích bricks phổ biến, rủi ro thấp nếu không so sánh với thương hiệu khác."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Đồ chơi chủ đề cảnh sát/quân sự có súng nước và tên lửa dạng chi tiết mô hình, không phải vũ khí; tránh từ ngữ bạo lực, bắn phá."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟠",
+    "nhan_xet": "Có 91 mảnh nhỏ, nguy cơ hóc với trẻ nhỏ; tuổi trên trang (4-6) lệch hộp (6+); hàng gửi từ nước ngoài, chưa thấy dấu hợp quy CR/nhãn phụ tiếng Việt trong ảnh."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Gọi sản phẩm là LEGO",
+    "rui_ro": "🟠",
+    "xu_ly": "Dùng 'đồ chơi lắp ráp/xếp hình', không nhắc LEGO trong thoại, chữ trên video, caption."
+   },
+   {
+    "van_de": "Mảnh nhỏ, tuổi khuyến nghị không thống nhất",
+    "rui_ro": "🟠",
+    "xu_ly": "Không nói 'cho bé 3-4 tuổi', không quay trẻ em cầm mảnh nhỏ; nếu cần nhắc tuổi thì theo hộp (6+)."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Đồ chơi LEGO tàu quân sự",
+    "goi_y": "Bộ xếp hình tàu tuần tra 91 mảnh"
+   },
+   {
+    "khong_nen": "Lắp ghép bằng khối gỗ",
+    "goi_y": "Ghép từ gạch xếp hình"
+   },
+   {
+    "khong_nen": "Tên lửa bắn được như thật",
+    "goi_y": "Có chi tiết tên lửa đầu đỏ bên hông tàu"
+   },
+   {
+    "khong_nen": "An toàn tuyệt đối cho bé mọi lứa tuổi",
+    "goi_y": "Không nhắc an toàn/tuổi, để thông tin trên hộp"
+   },
+   {
+    "khong_nen": "Giúp bé thông minh, phát triển trí não",
+    "goi_y": "Bé tập làm theo hình, ngồi lắp từng bước"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không có mô tả chữ, chưa có đánh giá, không thấy chất liệu, chứng nhận hợp quy CR, nhãn phụ tiếng Việt và cảnh báo mảnh nhỏ trong ảnh.",
+  "danh_gia_luc": "2026-12-01T23:43:05+07:00"
+ }
 }
