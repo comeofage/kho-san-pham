@@ -36,5 +36,66 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-01T23:06:00+07:00"
+ "cap_nhat_luc": "2026-12-01T23:06:13+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Đồ chơi lắp ráp cho trẻ em có mảnh nhỏ, thông số ghi 'Tương thích' không nêu hãng, trang không có độ tuổi hay chứng nhận an toàn đồ chơi.",
+   "khuyen_nghi": "Làm được nếu chỉ quay tay người lớn, không quay trẻ em, không nói 'tương thích' với hãng nào, không nói an toàn cho bé, không quay hay nhắc súng và nhân vật nếu không có thật."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ chơi mô hình, không có claim y tế hay hiệu quả; chỉ cần tránh tự thêm lời 'chắc tuyệt đối', 'bền mãi'."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh không có logo hãng, nhưng thông số ghi 'Tương thích' không nói tương thích với hãng nào; không được viết tên hãng gạch xếp hình nổi tiếng trong caption hay lời."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Loại MOC / gạch xếp hình nhựa hay bị khiếu nại thiết kế; ảnh shop là ảnh dựng, chưa rõ nguồn thiết kế và không có giấy phép trên trang."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Chủ đề quân sự, chiến tranh; ảnh shop có nhân vật lính và súng máy mini không ghi là bán kèm. Chỉ quay tháp, không quay hay nhắc súng."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Nhắm bé trai, tên có 'cho bé trai', ảnh bìa 5 có hình bé; trang không ghi độ tuổi, cảnh báo mảnh nhỏ hay chứng nhận an toàn đồ chơi. Không quay trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói 'tương thích' với tên một hãng gạch xếp hình nổi tiếng",
+    "goi_y": "Chỉ nói 'gạch xếp hình có nút cắm' và quay kết quả thử ghép thật (C7); không gắn tên hãng."
+   },
+   {
+    "khong_nen": "Nói 'an toàn cho bé', 'không độc hại', 'phù hợp từ X tuổi'",
+    "goi_y": "Trang không ghi độ tuổi hay chứng nhận. Chỉ nói chất liệu nhựa và kích thước thật đã đo."
+   },
+   {
+    "khong_nen": "Nói hoặc viết 'tặng kèm lính', 'có súng', 'có nhân vật'",
+    "goi_y": "Trang không ghi bán kèm. Nếu dùng nhân vật có sẵn của mình thì nói rõ là đồ của mình, không thuộc sản phẩm."
+   },
+   {
+    "khong_nen": "Quay hoặc đưa hình trẻ em lắp, chơi mô hình",
+    "goi_y": "Chỉ dùng tay người lớn trong khung cận, như bộ cảnh quay đã thiết kế."
+   },
+   {
+    "khong_nen": "Nói 'chắc chắn', 'không gãy', 'bền' khi chưa test",
+    "goi_y": "Quay C5 và C9 thật, chỉ nói điều thấy được trong clip."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không có mô tả chữ, không ghi số mảnh, độ tuổi khuyến cáo, chứng nhận an toàn đồ chơi, hay hãng mà 'Tương thích' nhắm tới. Chưa kiểm tra được chính sách TikTok Shop hiện hành vì trang chính sách cần JS; đánh giá dựa trên hiểu biết sẵn có. Hàng gửi từ nước ngoài, giao 4–7 ngày, tồn bản B 18 và bản C 17.",
+  "danh_gia_luc": "2026-12-01T23:06:13+07:00"
+ }
 }
