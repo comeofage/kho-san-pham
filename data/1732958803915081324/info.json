@@ -35,5 +35,62 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-01T22:45:47+07:00"
+ "cap_nhat_luc": "2026-12-01T22:46:20+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Trang và ảnh shop có các claim 'khử khuẩn', 'không trầy xước', 'an toàn bề mặt da' mà video không chứng minh được; dễ bị gắn vi phạm nếu lặp lại.",
+   "khuyen_nghi": "Chỉ nói điều nhìn thấy trong video: lau bụi, lau vân tay, tờ khăn dính bẩn, kích thước tờ, 60 tờ, không mùi. Bỏ mọi lời về khử khuẩn, trầy xước, an toàn cho da."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh bia_04 ghi 'khử khuẩn nhanh chóng', tiêu đề ghi 'không trầy xước', ảnh bia_05 ghi 'an toàn bề mặt da': đây là claim cần bằng chứng, nên không lặp lại trong lời/chữ video."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Gumi, bán qua gian hàng Mall Gumimall; video chỉ quay đúng sản phẩm và bao bì của hãng."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Không thấy dấu hiệu hàng nhái. Đạo cụ so sánh (chai xịt) phải che nhãn để không lộ thương hiệu khác."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Khăn ướt chứa chất hoạt động bề mặt (thuộc nhóm hóa chất tẩy rửa gia dụng); trang chưa hiện giấy tờ công bố, nhưng gian hàng Mall thường đã được duyệt danh mục."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không phải đồ dành cho trẻ em; bộ cảnh không có trẻ em hay cảnh lau lên da, đồ ăn."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Khử khuẩn, diệt khuẩn, sát trùng nội thất xe",
+    "goi_y": "Nói 'lau bụi, lau vân tay trên taplo' và cho xem tờ khăn sau khi lau."
+   },
+   {
+    "khong_nen": "Không trầy xước, an toàn tuyệt đối cho da và bề mặt",
+    "goi_y": "Chỉ nói 'dùng được trên nhựa, da, nỉ, vải' đúng như mô tả và hình đã quay."
+   },
+   {
+    "khong_nen": "Lau sạch mọi vết bẩn, vết dầu, vết bút lâu ngày",
+    "goi_y": "Chỉ demo bụi, vân tay, vết nước/cà phê vừa khô đã test thật."
+   },
+   {
+    "khong_nen": "Dùng chữ 'chính hãng', 'cam kết' trong lời và caption",
+    "goi_y": "Bỏ chữ, chỉ giới thiệu công dụng và cách dùng."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy trên trang: giấy tờ công bố sản phẩm, bảng thành phần đầy đủ trên bao bì, kết quả kiểm nghiệm cho các claim khử khuẩn và không trầy xước.",
+  "danh_gia_luc": "2026-12-01T22:46:20+07:00"
+ }
 }
