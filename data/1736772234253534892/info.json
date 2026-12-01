@@ -37,5 +37,62 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-01T22:52:32+07:00"
+ "cap_nhat_luc": "2026-12-01T22:53:09+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Claim 'giảm tĩnh điện, làm mềm, khử mùi, lưu hương bền lâu' là lời shop, không có chứng nhận trên trang; nhầm 'thương hiệu Việt Nam' với xuất xứ Trung Quốc dễ thành quảng cáo sai.",
+   "khuyen_nghi": "Làm được; chỉ tả hành động và cảm nhận theo mô tả shop, dùng 'hỗ trợ/giúp', không hứa hẹn tuyệt đối, không nói hàng sản xuất tại Việt Nam."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Giảm tĩnh điện, làm mềm vải, lưu hương, khử mùi hiệu quả là claim của shop, trang không có số liệu hay chứng nhận; 'bảo vệ vải/giữ màu vải' khó chứng minh."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Thương hiệu Beecok là của shop; ảnh ghi 'Thương hiệu Việt Nam' nhưng thông số xuất xứ là Trung Quốc, không nên nói hàng sản xuất tại Việt Nam; mô tả viết lẫn 'Beecook'."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Ảnh dùng thiết kế riêng của shop (hoa lavender, logo Beecok); không thấy thương hiệu bên thứ ba trên hộp giấy thơm."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Thông số ghi 'không chứa hàng hóa nguy hiểm'; giấy thơm quần áo không thuộc nhóm hàng cấm."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả có 'để xa tầm tay trẻ em'; không nhắm trẻ em, nhưng không quay trẻ em/đồ trẻ em và không dùng claim 'an toàn cho bé'."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Cam kết thơm 'vĩnh viễn', 'thơm cả tháng', 'chống tĩnh điện 100%', 'khử sạch mùi hôi'",
+    "goi_y": "Nói 'hỗ trợ giảm tĩnh điện', 'thơm dịu nhẹ sau khi sấy' và chỉ tả hành động thả giấy vào máy"
+   },
+   {
+    "khong_nen": "Nói 'hàng Việt Nam', 'sản xuất tại Việt Nam' hoặc 'chính hãng'",
+    "goi_y": "Chỉ nói tên thương hiệu Beecok và hương Lavender"
+   },
+   {
+    "khong_nen": "Nói 'an toàn cho sức khoẻ/cho bé/cho cả gia đình' hoặc claim chữa mùi cơ thể",
+    "goi_y": "Chỉ nói dùng cho quần áo, tủ, ngăn kéo, balo, vali theo mô tả shop"
+   },
+   {
+    "khong_nen": "Dùng ảnh người mẫu hoặc đồng lavender của shop làm bằng chứng kết quả",
+    "goi_y": "Quay thật bằng tay + đồ vải, mẻ sấy đối chứng không giấy và có giấy"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa đào review (mới 9 đánh giá); không có giấy chứng nhận/thành phần hương liệu trên trang; chưa xác nhận Mua 1 tặng 1 áp dụng cho phân loại nào.",
+  "danh_gia_luc": "2026-12-01T22:53:09+07:00"
+ }
 }
