@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-02T13:05:13+07:00",
+ "cap_nhat_luc": "2026-12-02T13:10:59+07:00",
  "san_pham": [
   {
    "id": "1738658142326261746",
    "uid": "1738658142326261746",
    "link": "https://vt.tiktok.com/ZS95LGVVhk6xg-axP35/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Thước kẻ M&G FRL960HP 12cm khắc khuôn hình Miffy màu xanh dương hồng, văn phòng phẩm học sinh",
+   "gia": "23.213₫",
+   "shop": "SHANGHAI MG STATIONERY HCM",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-02T11:19:48+07:00",
-   "cap_nhat_luc": "2026-12-02T13:04:58+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-02T13:10:32+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
