@@ -36,5 +36,62 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-02T13:10:32+07:00"
+ "cap_nhat_luc": "2026-12-02T13:10:55+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Thước in hình nhân vật Miffy và chữ ©Mercis bv nên có thể vướng khiếu nại hình ảnh nhân vật nếu video nhấn mạnh bản quyền hoặc dùng sai.",
+   "khuyen_nghi": "Làm được. Chỉ tả hình dáng, kích thước, vạch chia, không khẳng định chính hãng hay bản quyền, không nhắm riêng trẻ em."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thước kẻ là đồ vật thông thường, mô tả của shop không có claim đặc biệt."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Có thương hiệu M&G và tên Miffy & Friends in trên thước, shop tên SHANGHAI MG STATIONERY HCM nhưng chưa xác nhận được ủy quyền."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Hình nhân vật Miffy có bản quyền (ghi ©Mercis bv trên thước), chưa có giấy phép trong tài liệu để đối chiếu."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Văn phòng phẩm bằng nhựa, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Tiêu đề ghi dành cho học sinh, nên không dùng hình trẻ em và không nói an toàn cho bé khi chưa có chứng nhận."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói chính hãng, bản quyền Miffy, hàng được cấp phép",
+    "goi_y": "Chỉ nói thước hình thỏ Miffy, có chữ M&G in trên thân."
+   },
+   {
+    "khong_nen": "Nói không gãy, siêu bền, chuẩn từng milimet",
+    "goi_y": "Chỉ cho xem vạch chia và kẻ thử, không khẳng định độ bền hay độ chính xác."
+   },
+   {
+    "khong_nen": "Nói an toàn cho bé, chất liệu an toàn",
+    "goi_y": "Mô tả shop không nêu chất liệu, chỉ nói thân thước bo tròn như ảnh shop ghi."
+   },
+   {
+    "khong_nen": "Nói tẩy xóa sạch, bút xóa được hoàn toàn",
+    "goi_y": "Chỉ cho xem hành động dùng tẩy hoặc bút kèm, để khán giả tự thấy."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giấy ủy quyền hay giấy phép sử dụng hình nhân vật Miffy; mô tả shop không nêu chất liệu; chỉ có 3 đánh giá nên chưa biết phản hồi thực tế.",
+  "danh_gia_luc": "2026-12-02T13:10:55+07:00"
+ }
 }
