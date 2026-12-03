@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-03T13:56:41+07:00",
+ "cap_nhat_luc": "2026-12-03T14:17:43+07:00",
  "san_pham": [
   {
    "id": "1732248639054447667",
    "uid": "1732248639054447667",
    "link": "https://vt.tiktok.com/ZS95jq398dxWb-ZKYgy/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Combo 4 Hũ kẹo Socola M&M's vị sữa 90g",
+   "gia": "187.999₫",
+   "shop": "MarsSnacking.VN",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-03T13:56:12+07:00",
-   "cap_nhat_luc": "2026-12-03T13:56:24+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-03T14:17:30+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
