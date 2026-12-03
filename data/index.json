@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-03T14:30:49+07:00",
+ "cap_nhat_luc": "2026-12-03T14:37:54+07:00",
  "san_pham": [
   {
    "id": "1735640595119637810",
    "uid": "1735640595119637810",
    "link": "https://shop.tiktok.com/vn/pdp/1735640595119637810",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bảng Phấn Tạo Khối Bắt Sáng 4 Ô JUDYDOLL Highlight & Contour Palette Mỏng Mịn Dễ tán Chuẩn màu 3D Lâu trôi 9g",
+   "gia": "310.196₫",
+   "shop": "Judydoll International",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-03T14:30:35+07:00",
-   "cap_nhat_luc": "2026-12-03T14:30:35+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-03T14:37:40+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
