@@ -36,5 +36,60 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-03T14:37:40+07:00"
+ "cap_nhat_luc": "2026-12-03T14:39:09+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Mỹ phẩm trang điểm nhập khẩu overseas, rủi ro chính nằm ở cách nói công dụng chứ không ở loại hàng.",
+   "khuyen_nghi": "Làm được Affiliate; chỉ tả hiệu quả trang điểm (bắt sáng, tạo khối, mịn) như thấy trên tay, tránh từ cam kết tuyệt đối và claim cho da/trị liệu."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Công dụng là trang điểm (bắt sáng, tạo khối, má hồng, che) nên rủi ro thấp, nhưng 'lâu trôi/không vón/mịn' phải nói ở mức mô tả quan sát, không cam kết tuyệt đối hay claim dưỡng da."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Dùng đúng tên thương hiệu Judydoll của shop chính hãng Judydoll International, không mạo danh hãng khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Hàng gửi từ overseas 3–7 ngày; không quay lại chữ Trung trên bao bì và không dùng lại ảnh người mẫu/đại sứ của shop để tránh rủi ro bản quyền hình ảnh."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Phấn trang điểm không thuộc nhóm hàng hạn chế của TikTok Shop VN."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Mỹ phẩm cho người lớn, không nhắm tới trẻ em, không yếu tố nhạy cảm trẻ em."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Ảnh/bao bì có chữ nước ngoài và đại sứ Angelababy",
+    "rui_ro": "🟠",
+    "xu_ly": "Quay góc không lộ chữ Trung, không chụp lại ảnh người mẫu/đại sứ của shop; demo bằng tay thật của mình."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Dưỡng trắng / trị thâm / làm đẹp da",
+    "goi_y": "Chỉ nói hiệu ứng trang điểm: bắt sáng, tạo khối, che khuyết điểm tức thời khi đánh lên."
+   },
+   {
+    "khong_nen": "Lâu trôi 24h / không trôi 100% / cam kết chính hãng",
+    "goi_y": "Nói 'bám màu, giữ được qua buổi quay thử trên tay' theo đúng cái mình test."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không có mô tả chữ; thành phần và hạn dùng chưa có trong dữ liệu trang, chỉ dựa trên ảnh và tên sản phẩm.",
+  "danh_gia_luc": "2026-12-03T14:39:09+07:00"
+ }
 }
