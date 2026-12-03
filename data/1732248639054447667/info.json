@@ -37,5 +37,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-03T14:17:30+07:00"
+ "cap_nhat_luc": "2026-12-03T14:17:53+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "✅",
+   "muc_do": "🟡",
+   "nguy_co": "Kẹo sô cô la thương hiệu lớn bán qua shop Mall chính hãng của Mars, rủi ro thấp; chỉ cần tránh claim sức khoẻ, claim 'nguyên chất' và nhắm trẻ em.",
+   "khuyen_nghi": "Quay hũ thật, không lộ mặt sau nhãn chữ Thái, không quay trẻ em ăn kẹo; giá và quà tặng chỉ nói trong video theo đúng đợt đang chạy, không ghi vào caption."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop ghi 'Cacao nguyên chất' trong khi thành phần có đường, chất béo thực vật, màu nhân tạo — không lặp lại claim này và không nói bổ dưỡng/tốt cho sức khoẻ."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "M&M's thuộc Mars, sản phẩm bán qua MarsSnacking.VN (Mall, cửa hàng chính hãng của thương hiệu) nên gắn giỏ affiliate hợp lệ."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Dùng footage tự quay hũ thật; không cắt lại quảng cáo/hoạt hình linh vật M&M's của Mars."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Thực phẩm đóng gói được phép bán; ảnh nhãn chỉ có chữ Thái, chưa thấy nhãn phụ tiếng Việt trong ảnh shop."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Kẹo nhiều màu dễ bị nhắm trẻ em (creator cũ nói 'mua cho con'); không quay trẻ em, không quảng bá cho trẻ nhỏ ăn, có màu nhân tạo INS 102/110/129."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Cacao nguyên chất / sô cô la nguyên chất",
+    "goi_y": "Kẹo sô cô la sữa M&M's vỏ giòn nhiều màu"
+   },
+   {
+    "khong_nen": "Bổ dưỡng, tốt cho trẻ, bé ăn mau lớn",
+    "goi_y": "Món ăn vặt ngọt cho cả nhà, ăn vừa phải"
+   },
+   {
+    "khong_nen": "Chính hãng 100%, cam kết, rẻ nhất (trong caption)",
+    "goi_y": "Hũ thật của M&M's, mở niêm phong trước ống kính"
+   }
+  ],
+  "ket_luan_cuoi": "✅ Có thể làm Affiliate.",
+  "thieu_thong_tin": "Không đọc được nhãn phụ tiếng Việt, số tồn kho, thông số đầy đủ (trang pdp bị chặn vùng, chỉ có 6 ảnh gallery qua Browser).",
+  "danh_gia_luc": "2026-12-03T14:17:53+07:00"
+ }
 }
