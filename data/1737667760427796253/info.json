@@ -30,8 +30,8 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 62,
-  "luc": "2026-12-02T00:28:41+07:00",
+  "so_video": 61,
+  "luc": "2026-12-04T11:01:01+07:00",
   "poster": [
    {
     "folder": 296,
@@ -52,7 +52,7 @@
    },
    {
     "folder": 138,
-    "so_video": 15,
+    "so_video": 14,
     "duong_dan": "E:/oneshottramcanh/banphim - Copy 1737667760427796253/output_poster",
     "nhan": "Adam"
    }
@@ -60,7 +60,7 @@
   "poster_folder": 138,
   "duong_dan": "E:/oneshottramcanh/banphim - Copy 1737667760427796253/output_poster"
  },
- "cap_nhat_luc": "2026-12-02T00:28:41+07:00",
+ "cap_nhat_luc": "2026-12-04T11:01:01+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
