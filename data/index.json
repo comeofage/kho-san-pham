@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-04T09:50:47+07:00",
+ "cap_nhat_luc": "2026-12-04T10:36:24+07:00",
  "san_pham": [
   {
    "id": "1736895492299130769",
@@ -1584,7 +1584,7 @@
    "gia": "22.900₫",
    "shop": "Zelid Shop",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -1601,7 +1601,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-15T15:03:44+07:00",
-   "cap_nhat_luc": "2026-11-17T08:38:21+07:00",
+   "cap_nhat_luc": "2026-12-04T10:36:00+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": null
