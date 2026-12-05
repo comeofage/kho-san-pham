@@ -37,5 +37,59 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-05T09:08:12+07:00"
+ "cap_nhat_luc": "2026-12-05T09:09:56+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Mỹ phẩm body mist dễ dính claim y tế 'khử mùi/trị hôi' và chữ 'chính hãng' trong tên listing, nếu nhắc lại là vi phạm.",
+   "khuyen_nghi": "Làm được nhưng chỉ nói về hương thơm, lưu hương, tiện mang theo; tránh mọi câu diệt khuẩn/trị hôi nách và tránh chữ 'chính hãng/100%' trong caption."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Tên và thông số có 'Khử mùi cơ thể / Xịt khử mùi cho nam' — nói là thơm thì được, nhưng nếu đẩy thành 'trị hôi nách, diệt khuẩn, hết mồ hôi' thì thành claim y tế bị cấm."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Thương hiệu riêng EHERB/BODYMISS có phiếu công bố mỹ phẩm (2364/23/CBMP_LA), nhưng tên listing nhồi 'Perfume Cosmetic Fragrance' và 'Chính Hãng' — không được dùng chữ 'chính hãng/100%' trong caption affiliate."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Tên mùi (LOVE WINS, DARK NIGHT...) là của chính brand này, không mượn thương hiệu nước hoa khác nên không vướng bản quyền."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Là chất lỏng chứa cồn dạng xịt — mỹ phẩm hợp lệ có công bố, không thuộc hàng cấm, nhưng không được quảng cáo như hàng dễ cháy/không gắn cảnh bật lửa gần sản phẩm."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Tên listing và ảnh có chữ 'khử mùi cho nam' và 'chính hãng'",
+    "rui_ro": "🟠",
+    "xu_ly": "Trong video/caption chỉ nói hương thơm, lưu hương, bỏ túi tiện; không lặp lại 'khử mùi/trị hôi/chính hãng/100%'."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Trị hôi nách / diệt khuẩn / hết mồ hôi / khử mùi tận gốc",
+    "goi_y": "Hương thơm nhẹ nhàng, lưu hương lâu, xịt lên người thấy dễ chịu tự tin"
+   },
+   {
+    "khong_nen": "Chính hãng 100% / cam kết thơm cả ngày",
+    "goi_y": "Mùi thoảng theo mình nhiều giờ, mỗi mùi một tầng hương đầu-giữa-cuối"
+   },
+   {
+    "khong_nen": "An toàn tuyệt đối cho da / thành phần thiên nhiên 100%",
+    "goi_y": "Thành phần tinh dầu thơm, hương nhẹ hợp đi học đi làm"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "",
+  "danh_gia_luc": "2026-12-05T09:09:56+07:00"
+ }
 }
