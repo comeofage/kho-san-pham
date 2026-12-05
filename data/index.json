@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-05T09:01:38+07:00",
+ "cap_nhat_luc": "2026-12-05T09:08:24+07:00",
  "san_pham": [
   {
    "id": "1729577314986658654",
    "uid": "1729577314986658654",
    "link": "https://shop.tiktok.com/vn/pdp/1729577314986658654",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "[MUA 2 GIẢM 50%] Bodymist Nước Hoa Nam Nữ EHERB - Xịt Thơm Body Nam Unisex BODYMISS Phù Hợp Đi Học, Hẹn Hò - Xịt Khử Mùi Cho Nam - Nước Hoa Mini Hair Mist Perfume Cosmetic Fragrance Women Mỹ Phẩm Chính Hãng 30ml - 105ml (Chai)",
+   "gia": "136.777₫",
+   "shop": "eHerb Viet Nam",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-05T09:01:25+07:00",
-   "cap_nhat_luc": "2026-12-05T09:01:25+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-05T09:08:12+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
