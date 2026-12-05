@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-05T09:10:08+07:00",
+ "cap_nhat_luc": "2026-12-05T20:29:50+07:00",
  "san_pham": [
   {
    "id": "1729577314986658654",
@@ -38,11 +38,11 @@
    "id": "1736895492299130769",
    "uid": "1736895492299130769",
    "link": "https://shop.tiktok.com/vn/pdp/1736895492299130769",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "\"Set 5-10 Đôi Tất Cổ Cao Trắng Trơn Đen Trơn phù hợp cho nam nữ sinh viên học sinh - thông thoáng, không bí",
+   "gia": "39.545₫",
+   "shop": "SamSam.Store shop",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -59,9 +59,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-04T09:50:28+07:00",
-   "cap_nhat_luc": "2026-12-04T09:50:28+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-05T20:29:34+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
