@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-07T13:17:07+07:00",
+ "cap_nhat_luc": "2026-12-07T13:20:05+07:00",
  "san_pham": [
   {
    "id": "1729577314986658654",
@@ -409,9 +409,9 @@
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-07T13:19:54+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -419,7 +419,7 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-11-30T13:40:04+07:00",
-   "cap_nhat_luc": "2026-11-30T14:37:03+07:00",
+   "cap_nhat_luc": "2026-12-07T13:19:54+07:00",
    "so_caption": 100,
    "co_file01": false,
    "rui_ro": null
