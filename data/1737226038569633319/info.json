@@ -35,5 +35,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-08T18:24:22+07:00"
+ "cap_nhat_luc": "2026-12-08T18:24:43+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Phụ kiện kim loại ít rủi ro claim, nhưng ảnh shop có chữ Trung và người mẫu, mẫu nút ngẫu nhiên có thể giống logo hãng.",
+   "khuyen_nghi": "Tự quay lại toàn bộ, không dùng ảnh shop, chỉ nói số đo thật anh đo được; soi từng nút trước khi lên hình."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Claim 'nới cạp' phải kèm số đo thật; trang không ghi độ mở thêm nên không được tự nêu số cm hay hứa 'không bung'."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Nút có họa tiết, chữ 'Jeans wear' và mẫu ngẫu nhiên, có thể ra nút giống logo hãng thời trang; cần soi khi nhận hàng."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh bìa shop có chữ Trung và ảnh người mẫu, không nên dùng lại hay chụp màn hình vào video."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Phụ kiện kim loại cho quần áo, không thuộc nhóm hạn chế thông thường."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm trẻ em; nút nhỏ nên không quay cảnh có trẻ em hoặc để gần trẻ."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Hứa số cm nới thêm khi chưa đo thật, hoặc 'không bao giờ bung/tuột'",
+    "goi_y": "Chỉ nói số đo thật từ cảnh đo trước/sau và giới hạn thật quay được ở cảnh kéo thử."
+   },
+   {
+    "khong_nen": "Nói nút 'không gây dị ứng/an toàn cho da'",
+    "goi_y": "Chỉ tả chất liệu kim loại theo trang, không claim về da hay sức khoẻ."
+   },
+   {
+    "khong_nen": "Hứa đúng màu hoặc đúng mẫu nút khách nhận",
+    "goi_y": "Nói rõ 'mix mẫu ngẫu nhiên' như phân loại shop ghi."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không ghi kích thước, độ mở thêm, cách gắn; mục tổ chức chịu trách nhiệm hàng hóa shop điền '999' (chưa rõ nhà sản xuất); chưa cầm hàng nên chưa soi được logo trên nút.",
+  "danh_gia_luc": "2026-12-08T18:24:43+07:00"
+ }
 }
