@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-08T10:46:20+07:00",
+ "cap_nhat_luc": "2026-12-08T10:49:28+07:00",
  "san_pham": [
   {
    "id": "1738898119040403443",
    "uid": "1738898119040403443",
    "link": "https://vt.tiktok.com/ZS95HAwJ8gtep-vjcID/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Cốc thủy tinh có ống hút HOHO dễ thương, dung tích 350 ml, thiết kế hoạt hình 3D sáng tạo, cốc đựng nước tiện dụng và trong suốt, nắp lật kèm ống hút, phù hợp để sử dụng tại nhà, nơi làm việc và hàng ngày.",
+   "gia": "52.543₫",
+   "shop": "asdasdqweqwe3213",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-07T13:38:31+07:00",
-   "cap_nhat_luc": "2026-12-08T10:41:04+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-08T10:49:15+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
