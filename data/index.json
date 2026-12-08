@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-08T18:18:28+07:00",
+ "cap_nhat_luc": "2026-12-08T18:24:40+07:00",
  "san_pham": [
   {
    "id": "1737226038569633319",
    "uid": "1737226038569633319",
    "link": "https://vt.tiktok.com/ZS95XUVGow8K1-cAXNu/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "(Combo 3-5-10) Nút mở rộng thăt lưng, Thời trang, đơn giản và tiện lợi nút Kim loại, Phù hợp với quần jean và áo sơ mi (3)",
+   "gia": "21.320₫",
+   "shop": "Gia Dụng DTA-999",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-08T16:53:47+07:00",
-   "cap_nhat_luc": "2026-12-08T18:18:15+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-08T18:24:22+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
