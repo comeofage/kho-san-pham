@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-08T18:24:57+07:00",
+ "cap_nhat_luc": "2026-12-08T18:31:25+07:00",
  "san_pham": [
   {
    "id": "1737226038569633319",
@@ -38,11 +38,11 @@
    "id": "1738260493809124936",
    "uid": "1738260493809124936",
    "link": "https://vt.tiktok.com/ZS95CtVxCkLQ3-Q1zkB/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Balo 17inch Vali Mini Du Lịch Xách Tay Da PU Chống Nước Kiểu Dáng Thể Thao VL-BB3200",
+   "gia": "564.068₫",
+   "shop": "WEPLUS VIỆT NAM",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -59,9 +59,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-08T13:38:38+07:00",
-   "cap_nhat_luc": "2026-12-08T13:38:43+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-08T18:31:11+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
