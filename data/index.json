@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-07T19:23:28+07:00",
+ "cap_nhat_luc": "2026-12-08T08:54:51+07:00",
  "san_pham": [
   {
    "id": "tam-20261207133831759",
@@ -855,16 +855,16 @@
    "gia": "48.931₫",
    "shop": "Youyo toys",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-08T08:54:39+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -872,7 +872,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-23T10:32:25+07:00",
-   "cap_nhat_luc": "2026-11-23T11:45:39+07:00",
+   "cap_nhat_luc": "2026-12-08T08:54:39+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": null
