@@ -35,5 +35,78 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-08T18:31:11+07:00"
+ "cap_nhat_luc": "2026-12-08T18:31:38+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Ảnh shop mang watermark VNLUXO và logo weplus trong khi shop bán là WEPLUS VIỆT NAM (rủi ro nhãn hiệu/ảnh), thêm các claim chống thấm, giảm đau lưng, mang lên máy bay.",
+   "khuyen_nghi": "Chỉ làm bằng hàng thật quay mẫu 3200 Đen, bỏ cụm giảm đau lưng, máy bay, chống nước tuyệt đối; xin shop giấy tờ nhãn hiệu trước khi đẩy mạnh."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Ảnh shop có \"giảm đau lưng\", \"chống thấm nước cao\", \"có thể mang lên máy bay\"; đây là claim cần bằng chứng hoặc dễ bị coi là sai sự thật."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟠",
+    "nhan_xet": "Ảnh bìa có watermark VNLUXO, ảnh phân loại có logo weplus; trang không nêu thương hiệu hay giấy ủy quyền, chưa rõ nhãn nào là của shop."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟠",
+    "nhan_xet": "Ảnh studio mang watermark hãng khác với tên shop, nguy cơ dùng ảnh của bên thứ ba; kiểu logo chữ G lớn chưa rõ có trùng thiết kế đã bảo hộ."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Balo du lịch thông thường, không thuộc danh mục hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Sản phẩm cho người lớn, không nhắm trẻ em."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Hai phân loại là hai mẫu balo khác nhau: 3200 Đen (809.421₫, logo G) và 2056 Đen (564.068₫, nắp gập, logo weplus), trong khi toàn bộ ảnh mô tả là mẫu 3200 và giá hiển thị là mức thấp nhất.",
+    "rui_ro": "🟠",
+    "xu_ly": "Chỉ quay và dẫn mẫu 3200 Đen, chữ dựng nêu rõ tên phân loại và giá của mẫu đó, tránh khách mua mẫu 2056 rồi khiếu nại sai mô tả."
+   },
+   {
+    "van_de": "Tiêu đề ghi \"Da PU Chống Nước\" nhưng ảnh mô tả nói vải chống thấm và không nêu chất liệu.",
+    "rui_ro": "🟠",
+    "xu_ly": "Không nêu tên chất liệu trong lời; chỉ nói điều thấy được trong video thử nước thật."
+   },
+   {
+    "van_de": "Ảnh mô tả ghi \"giảm đau lưng\" và biểu tượng máy bay \"có thể mang lên máy bay\".",
+    "rui_ro": "🟠",
+    "xu_ly": "Không đưa hai cụm này vào lời, chữ dựng hay caption."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Giảm đau lưng, bảo vệ cột sống",
+    "goi_y": "Nói quai rộng 70 mm và nặng 0.95 kg theo số đo thật trên cân và thước."
+   },
+   {
+    "khong_nen": "Mang lên máy bay được, đạt chuẩn cabin",
+    "goi_y": "Nói gài lên vali kéo được, đặt cạnh vali để khách tự so cỡ."
+   },
+   {
+    "khong_nen": "Chống nước tuyệt đối, đổ nước không thấm",
+    "goi_y": "Chỉ nói kết quả thử nước đã quay, hoặc \"chống thấm\" nếu trang ghi vậy."
+   },
+   {
+    "khong_nen": "Bền, chính hãng, nhập khẩu",
+    "goi_y": "Chỉ tả điều nhìn thấy: khoá kéo, đường may, quai xách."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không có mô tả chữ, không có thương hiệu rõ ràng, chưa có review đào được, chưa biết hàng thật có khớp ảnh không, chưa có giấy ủy quyền hay đăng ký nhãn hiệu.",
+  "danh_gia_luc": "2026-12-08T18:31:38+07:00"
+ }
 }
