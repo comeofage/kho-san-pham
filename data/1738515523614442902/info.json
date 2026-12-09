@@ -34,5 +34,74 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-09T10:37:22+07:00"
+ "cap_nhat_luc": "2026-12-09T10:37:26+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Thông tin shop mâu thuẫn (bảo hành, lưỡi thay thế, kích thước) và thương hiệu CHIGO chưa thấy giấy tờ uỷ quyền.",
+   "khuyen_nghi": "Làm được với video demo thật; không nói bảo hành, chính hãng, lưỡi tặng kèm hay thông số chưa kiểm được."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Claim 'làm mới như mới', 'lực hút lớn', '85.000 vòng/phút', 'loại bỏ chỉ thừa' chưa kiểm chứng được."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Dùng tên CHIGO nhưng tên tổ chức chịu trách nhiệm hàng hoá chỉ ghi 'Gia dụng.DDC123', chưa thấy bằng chứng uỷ quyền."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop mang watermark của nhiều bên (Homelight, Steam House), không nên chèn vào video."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ gia dụng dùng pin sạc, theo hiểu biết hiện có không thuộc nhóm cấm."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không phải đồ cho trẻ em; không quay trẻ em cầm máy có lưỡi dao."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Ảnh ghi bảo hành 3 tháng, mô tả ghi 6 tháng 1 đổi 1.",
+    "rui_ro": "🟠",
+    "xu_ly": "Không nhắc bảo hành trong video, chữ và caption."
+   },
+   {
+    "van_de": "Tên và ảnh nhắc lưỡi thay thế nhưng bộ sản phẩm chỉ liệt kê thân máy và cáp sạc.",
+    "rui_ro": "🟠",
+    "xu_ly": "Chỉ nói có lưỡi dự phòng khi mở hộp thấy thật."
+   },
+   {
+    "van_de": "Ảnh so sánh với 'máy thế hệ cũ' và ảnh trước/sau có vẻ dựng.",
+    "rui_ro": "🟠",
+    "xu_ly": "Tự quay trước/sau thật trên cùng mảng vải, không so sánh với sản phẩm khác."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Áo cũ thành mới 100%",
+    "goi_y": "Mặt vải gọn hơn sau khi cắt xù"
+   },
+   {
+    "khong_nen": "Không bao giờ làm rách vải",
+    "goi_y": "Trải phẳng, lướt nhẹ, tránh vải mỏng và ren"
+   },
+   {
+    "khong_nen": "Hàng chính hãng bảo hành 6 tháng",
+    "goi_y": "Không nhắc bảo hành, mời xem thông tin ở giỏ hàng"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa đọc được nội dung đánh giá của người mua, chưa có giấy tờ thương hiệu hay chứng nhận pin/sạc, chưa có máy trên tay; chính sách TikTok Shop đánh giá theo hiểu biết sẵn có.",
+  "danh_gia_luc": "2026-12-09T10:37:26+07:00"
+ }
 }
