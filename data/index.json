@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-09T15:32:48+07:00",
+ "cap_nhat_luc": "2026-12-09T15:33:53+07:00",
  "san_pham": [
   {
    "id": "1738075477898135214",
@@ -9,11 +9,11 @@
    "gia": "",
    "shop": "",
    "anh_bia": "",
-   "trang_thai": "cho",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Nhân",
+    "luc": "2026-12-09T15:33:42+07:00"
    },
    "da_quay_review": {
     "xong": false,
@@ -26,7 +26,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-09T15:11:48+07:00",
-   "cap_nhat_luc": "2026-12-09T15:12:05+07:00",
+   "cap_nhat_luc": "2026-12-09T15:33:42+07:00",
    "so_caption": 0,
    "co_file01": false,
    "rui_ro": null
@@ -426,16 +426,16 @@
    "gia": "80.666₫",
    "shop": "Đồ chơi Hải Tử",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-09T15:32:30+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -443,7 +443,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-01T22:31:40+07:00",
-   "cap_nhat_luc": "2026-12-02T10:49:10+07:00",
+   "cap_nhat_luc": "2026-12-09T15:32:30+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
