@@ -1,14 +1,14 @@
 {
- "cap_nhat_luc": "2026-12-09T15:37:01+07:00",
+ "cap_nhat_luc": "2026-12-09T15:39:08+07:00",
  "san_pham": [
   {
    "id": "1738075477898135214",
    "uid": "1738075477898135214",
    "link": "https://vt.tiktok.com/ZS95buFYvCECc-zs0OY/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
+   "ten": "Thùng 6 Gói, 100% Bột Gỗ Nguyên Chất, Khăn Giấy Treo Tường Pulppy Cao Cấp 4 Lớp, Mềm Mịn & Dai Chắc",
+   "gia": "189.000₫",
+   "shop": "Pulppy.Vietnam",
+   "anh_bia": "bia.jpg",
    "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": true,
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-09T15:11:48+07:00",
-   "cap_nhat_luc": "2026-12-09T15:36:51+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-09T15:38:53+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
