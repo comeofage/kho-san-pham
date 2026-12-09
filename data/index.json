@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-09T10:34:35+07:00",
+ "cap_nhat_luc": "2026-12-09T10:37:24+07:00",
  "san_pham": [
   {
    "id": "1738515523614442902",
    "uid": "1738515523614442902",
    "link": "1738515523614442902",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "(Loại 1) Máy Cắt Lông Xù Quần Áo CHIGO Màn Hình LED Điện Tử 6 lưỡi, 3 Tốc Độ Quay Có lưỡi cắt thay thế , máy cắt lông áo",
+   "gia": "136.447₫",
+   "shop": "Gia dụng.homelight.888",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-09T10:34:25+07:00",
-   "cap_nhat_luc": "2026-12-09T10:34:25+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-09T10:37:11+07:00",
+   "so_caption": 99,
+   "co_file01": true,
    "rui_ro": null
   },
   {
