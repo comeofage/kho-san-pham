@@ -21,6 +21,21 @@ log = logging.getLogger(__name__)
 if TYPE_CHECKING:
     from .danh_muc import LoaiViec
 
+_RE_LINK_RUT_GON = re.compile(r"https://(?:vt|vm)\.tiktok\.com/[A-Za-z0-9_\-]+/?", re.ASCII)
+
+
+def _link_san_pham_trong_kho(mt: MoiTruong, uid: str) -> tuple[str, bool]:
+    """Link gốc chủ shop dán vào kho (data/<uid>/info.json → link). Link rút gọn vt/vm.tiktok.com trả đủ dữ liệu
+    còn pdp bị Security Check chập chờn (09/12/2026) → ưu tiên link rút gọn. Thiếu/hỏng/không hợp lệ → pdp, False."""
+    pdp = f"https://shop.tiktok.com/vn/pdp/{uid}"
+    try:
+        import json
+        info = json.loads((Path(mt.repo_kho) / "data" / uid / "info.json").read_text(encoding="utf-8"))
+        link = str(info.get("link") or "").strip()
+    except (OSError, ValueError, AttributeError):
+        return pdp, False
+    return (link, True) if _RE_LINK_RUT_GON.fullmatch(link) else (pdp, False)
+
 TRANG_THAI_AGENT = ("DONE", "DONE_WITH_CONCERNS", "BLOCKED", "NEEDS_CONTEXT", "NEEDS_APPROVAL", "CAN_USER", "KHONG_RO")
 GIA_TRI_VIEC_TAY = "da_lam_xong"
 GIA_TRI_KHONG_RO = "tiep_tuc"
@@ -109,9 +124,13 @@ def _noi_dung_loai(loai: "LoaiViec", viec: dict, mt: MoiTruong, hm: dict | None 
     if loai.ma == "phan_tich_uid":
         uid = kiem_uid(ts.get("uid"))
         thu_muc = (Path(mt.thu_muc_sp) / f"sp_{uid}").as_posix()
+        link, la_rut_gon = _link_san_pham_trong_kho(mt, uid)
+        ghi_chu_link = (" (link rút gọn gốc trong kho: truyền NGUYÊN link này cho --link của du_lieu_sp.py, "
+                        "KHÔNG đổi sang link pdp vì pdp bị Security Check chập chờn; script không dùng phiên Chrome nên "
+                        "giải captcha không có tác dụng, bị chặn thì hỏi chủ shop tên + giá + ảnh)") if la_rut_gon else ""
         return {
             "muc_tieu": f"chạy trọn quy trình phantichcanhquay Bước 0–8 cho đúng UID {uid}",
-            "dau_vao": f"UID {uid}; link https://shop.tiktok.com/vn/pdp/{uid}; thư mục làm việc {thu_muc}",
+            "dau_vao": f"UID {uid}; link {link}{ghi_chu_link}; thư mục làm việc {thu_muc}",
             "duoc_ghi": f"{thu_muc}/ và kho qua kho.py them/ghi/rui-ro cho đúng UID {uid}",
             "cam": "đụng thư mục sp_ khác, sửa kho-san-pham/web/ hoặc tools/, EchoTik, dịch vụ tốn phí, cài package",
             "xong_khi": "đủ điều kiện luật 4 trong file agent (kho.py ghi in ✓ đã đẩy lên GitHub, rủi ro được nhận)",
@@ -222,7 +241,10 @@ def _noi_dung_taovideo(viec: dict, mt: MoiTruong, hm: dict | None = None) -> dic
     wm_ghi = "không watermark" if wm == WM_KHONG else f"watermark {wm} (như lệnh \"wm-{wm}\")"
     # Số giá cố ý KHÔNG đưa vào phiếu: có số trong tay là agent đặt noi_gia=true (coconutsquidsy 20/11/2026).
     gia_ghi = ("mẻ KHÔNG nói giá: kịch bản/voice/phụ đề không có bất kỳ số tiền nào; ghi du_lieu "
-               "\"khong_noi_gia\": true, KHÔNG BAO GIỜ đặt noi_gia=true; không hỏi giá/deal ở C0 (TikTok quét gắt lời nói giá)")
+               "\"khong_noi_gia\": true, KHÔNG BAO GIỜ đặt noi_gia=true; không hỏi giá/deal ở C0 (TikTok quét gắt lời nói giá). "
+               "CHỈ áp cho thứ BẠN tạo ra (kịch bản/voice/phụ đề). Lời creator nói sẵn trong takes/ (Bước B) có nhắc giá "
+               "là do người cố tình nói → LUÔN PASS: không lọc/loại take, không bỏ video ra khỏi Poster, "
+               "không hỏi người dùng về chuyện này, cứ dựng và đẩy đủ")
     tran = _tran_taovideo(mt, hm)
     che_do = "\n".join((
         "CHẾ ĐỘ CHẠY: MỘT phiên sống (claude -p, stream-json). Runner giữ phiên tới khi bạn báo cáo cuối.",
