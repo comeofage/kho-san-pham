@@ -34,5 +34,74 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-09T23:21:34+07:00"
+ "cap_nhat_luc": "2026-12-09T23:21:51+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Tên và mô tả trang nêu con số lọc 99,9% tạp chất/vi khuẩn và nhắm trẻ nhỏ, bà bầu, người cao tuổi, dễ bị coi là claim y tế/an toàn chưa có chứng nhận.",
+   "khuyen_nghi": "Chỉ quay và nói về thao tác lắp, hai chế độ nước, lõi tháo rời; không lặp lại con số lọc, vi khuẩn, đối tượng nhạy cảm hay chuyện uống trực tiếp."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🔴",
+    "nhan_xet": "Tên trang ghi 'loại bỏ đến 99,9% tạp chất và vi khuẩn' và 10 tầng lọc, trong khi ảnh ghi 6 tầng và mô tả ghi 5 cấp, claim mâu thuẫn và chưa có kiểm nghiệm trên trang."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Không thấy logo thương hiệu bên thứ ba trên máy hay trong ảnh."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop là ảnh dựng AI, một tấm có chữ Thái, nên cần quay lại ảnh thật của mình, không dùng lại ảnh shop."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Thiết bị lọc nước dùng cho nước sinh hoạt, không hạn chế rõ nhưng ảnh 2 ghi nước không uống trực tiếp, cần nói đúng như vậy."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🔴",
+    "nhan_xet": "Tên trang nhắm đến trẻ nhỏ, phụ nữ mang thai, người cao tuổi kèm claim an toàn, là nhóm claim bị siết chặt."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim 99,9% tạp chất/vi khuẩn và 'phù hợp trẻ nhỏ, bà bầu' trong tên trang",
+    "rui_ro": "🔴",
+    "xu_ly": "Không đọc, không viết lên video/caption; chỉ mô tả hành động lắp và nước chảy."
+   },
+   {
+    "van_de": "Ba con số tầng lọc mâu thuẫn (10 tầng / 6 tầng / 5 cấp)",
+    "rui_ro": "🟠",
+    "xu_ly": "Không nêu số tầng trong video."
+   },
+   {
+    "van_de": "Ảnh shop dựng AI, chữ Thái và lỗi chính tả, màu máy không nhất quán",
+    "rui_ro": "🟠",
+    "xu_ly": "Chỉ dùng footage tự quay, không chèn ảnh shop."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Lọc đến 99,9% tạp chất và vi khuẩn",
+    "goi_y": "Máy gắn vào vòi, có công tắc chuyển nước thường và nước qua lõi."
+   },
+   {
+    "khong_nen": "Nước uống trực tiếp được, an toàn cho bà bầu, trẻ nhỏ, người cao tuổi",
+    "goi_y": "Dùng khi rửa rau, rửa chén (đúng như shop ghi: không uống trực tiếp)."
+   },
+   {
+    "khong_nen": "10 tầng lọc / 6 tầng lọc",
+    "goi_y": "Lõi lọc tháo rời, rửa được."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy chứng nhận kiểm nghiệm hay giấy công bố sản phẩm của shop trên trang; chưa xác nhận được đầu vòi nào lắp được; chưa đọc được đánh giá của khách (23 đánh giá, chưa có nội dung).",
+  "danh_gia_luc": "2026-12-09T23:21:51+07:00"
+ }
 }
