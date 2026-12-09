@@ -35,5 +35,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-09T15:38:53+07:00"
+ "cap_nhat_luc": "2026-12-09T15:39:03+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Dễ vi phạm khi nói claim an toàn/chất lượng của giấy, và trang ghi hạn dùng không thống nhất.",
+   "khuyen_nghi": "Làm được. Chỉ tả hình dáng, cách treo, cách rút, độ thấm thấy được trong video; không nói claim an toàn, không nhắc hạn dùng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Claim \"100% bột gỗ nguyên chất\", \"không huỳnh quang\", \"tiêu chuẩn dành cho mẹ và bé\" là lời của shop, tự nói thành lời dễ bị coi là cam kết chưa kiểm chứng."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Pulppy, shop Pulppy.Vietnam bán trực tiếp, không thấy dấu hiệu nhái."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Bao bì và ảnh là của shop, không dùng nhân vật hay hình ảnh có bản quyền của bên thứ ba."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Khăn giấy dùng một lần, không thuộc nhóm hàng hạn chế; trang ghi không chứa hàng nguy hiểm."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop có da em bé và câu \"dành cho mẹ và bé\"; không quay em bé và không nhắc an toàn cho bé."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói \"100% bột gỗ\", \"không huỳnh quang\", \"không phụ gia\", \"an toàn cho bé\".",
+    "goi_y": "Tả điều nhìn thấy: giấy 4 lớp, 300 tờ, rút đáy, treo móc dán."
+   },
+   {
+    "khong_nen": "Nhắc hạn dùng (trang ghi 36 tháng, ảnh ghi 5 năm).",
+    "goi_y": "Bỏ qua mục hạn dùng trong lời thoại."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa kiểm tra giấy phép/công bố chất lượng của nhà sản xuất; chỉ thấy 2 ảnh chứng nhận ISO trên trang.",
+  "danh_gia_luc": "2026-12-09T15:39:03+07:00"
+ }
 }
