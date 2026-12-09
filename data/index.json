@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-09T10:05:34+07:00",
+ "cap_nhat_luc": "2026-12-09T10:08:28+07:00",
  "san_pham": [
   {
    "id": "1729761370933725686",
    "uid": "1729761370933725686",
    "link": "https://shop.tiktok.com/vn/pdp/1729761370933725686",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Dây đèn trang trí ngoài trời, dây led đèn tròn trang trí quán café, trà sữa, decor, event… 5m 10đui 10m 20 đui",
+   "gia": "171.586₫",
+   "shop": "Đèn led trang trí ngoài trời",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-09T10:05:20+07:00",
-   "cap_nhat_luc": "2026-12-09T10:05:20+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-09T10:08:16+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
