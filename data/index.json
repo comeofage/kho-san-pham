@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-09T15:20:40+07:00",
+ "cap_nhat_luc": "2026-12-09T15:32:48+07:00",
  "san_pham": [
   {
    "id": "1738075477898135214",
@@ -393,16 +393,16 @@
    "gia": "186.513₫",
    "shop": "Đồ chơi Hải Tử",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-09T15:32:28+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -410,7 +410,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-01T22:33:07+07:00",
-   "cap_nhat_luc": "2026-12-01T23:43:05+07:00",
+   "cap_nhat_luc": "2026-12-09T15:32:28+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
