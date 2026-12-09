@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-09T13:43:10+07:00",
+ "cap_nhat_luc": "2026-12-09T15:03:09+07:00",
  "san_pham": [
   {
    "id": "1738515523614442902",
@@ -888,16 +888,16 @@
    "gia": "26.606₫",
    "shop": "Văn Phòng Phẩm iSelect",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-09T13:43:01+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -905,7 +905,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-25T10:36:02+07:00",
-   "cap_nhat_luc": "2026-11-25T11:23:44+07:00",
+   "cap_nhat_luc": "2026-12-09T13:43:01+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -1706,7 +1706,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-17T08:38:11+07:00",
-   "cap_nhat_luc": "2026-12-08T12:12:09+07:00",
+   "cap_nhat_luc": "2026-12-09T15:02:46+07:00",
    "so_caption": 100,
    "co_file01": false,
    "rui_ro": null
