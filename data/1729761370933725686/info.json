@@ -35,5 +35,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-09T10:08:16+07:00"
+ "cap_nhat_luc": "2026-12-09T10:08:41+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Claim chống nước/an toàn điện và vài chữ trong mô tả shop dễ bị coi là cam kết quá mức; hàng điện 220V.",
+   "khuyen_nghi": "Làm được nếu chỉ nói thông số có trong trang (IP65 theo shop, 3W, đui E27, 50cm) và cho thấy bằng hình ảnh thật; không dùng 'kín nước 100%', 'cam kết', 'an toàn tuyệt đối'."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả shop có 'kín nước 100%', 'cam kết' và 'mỗi đui tải 1–100W'; video không nên lặp lại các câu tuyệt đối này."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Weeled/WeeLed của chính shop, không mượn nhãn hiệu khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Dây đèn bóng tròn là kiểu dáng phổ thông, không thấy nhân vật hay bản quyền nào."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Thiết bị điện 220V; spec ghi 'Thiết bị thông minh' nhưng ảnh không có điều khiển, nên không quảng cáo tính năng thông minh."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không phải đồ dùng hay đồ chơi cho trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Kín nước 100%, an toàn tuyệt đối, cam kết bền",
+    "goi_y": "Chỉ nói 'đạt IP65 theo mô tả shop' hoặc cho xem hình quay thật."
+   },
+   {
+    "khong_nen": "Freeship toàn quốc (ảnh shop) khi trang freeship=False",
+    "goi_y": "Không nhắc phí vận chuyển trong video."
+   },
+   {
+    "khong_nen": "Dây đèn thông minh / điều khiển qua app",
+    "goi_y": "Chỉ nói cắm điện là sáng, đúng với ảnh."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy giấy chứng nhận IP65 hay chuẩn an toàn điện của shop; không đọc được trang chính sách TikTok bằng fetch nên đánh giá theo hiểu biết sẵn có.",
+  "danh_gia_luc": "2026-12-09T10:08:41+07:00"
+ }
 }
