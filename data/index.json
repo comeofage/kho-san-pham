@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-10T10:00:18+07:00",
+ "cap_nhat_luc": "2026-12-10T10:03:33+07:00",
  "san_pham": [
   {
    "id": "1737389429090387336",
    "uid": "1737389429090387336",
    "link": "https://shop.tiktok.com/vn/pdp/1737389429090387336",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "VEKO Dung dịch chăm sóc vùng kín nam giới với chiết xuất cỏ đuốc ngựa và vitamin kháng khuẩn mát mẻ pH 6-7 dịu nhẹ loại bỏ mùi",
+   "gia": "74.118₫",
+   "shop": "VEKO VIỆT NAM",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-10T10:00:06+07:00",
-   "cap_nhat_luc": "2026-12-10T10:00:06+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-10T10:03:21+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
