@@ -25,12 +25,25 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 14,
-  "luc": "2026-11-13T21:02:27+07:00",
-  "poster_folder": 335,
-  "duong_dan": "E:/oneshottramcanh/leupvc 1730273374820928510/output_poster"
+  "so_video": 46,
+  "luc": "2026-12-10T14:53:15+07:00",
+  "poster": [
+   {
+    "folder": 335,
+    "so_video": 14,
+    "duong_dan": "E:/oneshottramcanh/leupvc 1730273374820928510/output_poster"
+   },
+   {
+    "folder": 4,
+    "so_video": 32,
+    "duong_dan": "E:/oneshottramcanh/leupvc 1730273374820928510/output",
+    "nhan": "nha.cua.mit"
+   }
+  ],
+  "poster_folder": 4,
+  "duong_dan": "E:/oneshottramcanh/leupvc 1730273374820928510/output"
  },
- "cap_nhat_luc": "2026-11-16T08:46:08+07:00",
+ "cap_nhat_luc": "2026-12-10T14:53:15+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
