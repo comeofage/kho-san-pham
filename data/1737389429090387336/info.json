@@ -37,5 +37,82 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-10T10:03:21+07:00"
+ "cap_nhat_luc": "2026-12-10T10:04:01+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Sản phẩm vệ sinh vùng kín nam dễ bị gắn cờ nội dung nhạy cảm/khiêu dâm và claim y tế (kháng khuẩn 99.9%, khử mùi) nếu quay cơ thể hoặc nhắc lại lời shop.",
+   "khuyen_nghi": "Chỉ quay tay, chai, bọt, nước, kệ phòng tắm; lời và caption chỉ nói cảm giác sạch thoáng, dịu nhẹ, pH 6-7 theo nhãn, tránh mọi từ kháng khuẩn/khử mùi/chữa/trị và từ ngữ tình dục."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Tên và ảnh shop dùng claim 'kháng khuẩn', '99.9% kháng khuẩn', 'khử mùi', 'Probiotics', 'Hyaluronic Acid' chưa có giấy tờ, dễ bị coi là claim y tế/phóng đại với mỹ phẩm."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu VEKO do chính shop VEKO VIỆT NAM bán, logo VK trên chai khớp tên shop."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop là ảnh dựng có nhiều lỗi chính tả; tên listing ghi 'cỏ đuốc ngựa' lệch với nhãn Verbena/Vitex nên tránh dùng lại ảnh shop và tên thành phần chưa rõ."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟠",
+    "nhan_xet": "Dung dịch vệ sinh vùng kín thuộc nhóm sức khỏe/chăm sóc cá nhân nhạy cảm; video có cơ thể trần, ám chỉ tình dục hoặc từ 'vùng kín' nổi bật dễ bị hạn chế phân phối hoặc gỡ."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Sản phẩm dành cho nam giới trưởng thành, không nhắm trẻ em."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim kháng khuẩn/khử mùi/99.9% trên tên và ảnh shop",
+    "rui_ro": "🟠",
+    "xu_ly": "Không nhắc trong lời, chữ dựng, caption; thay bằng 'cảm giác sạch thoáng', 'bọt mịn dịu nhẹ', 'pH 6-7 theo nhãn'."
+   },
+   {
+    "van_de": "Nội dung nhạy cảm (ảnh shop mota_08 có thân nam cởi trần phủ bọt)",
+    "rui_ro": "🟠",
+    "xu_ly": "Không quay cơ thể, không dùng ảnh shop có người; demo chỉ trên bàn tay và bồn rửa."
+   },
+   {
+    "van_de": "Từ ngữ nhạy cảm 'vùng kín', ám chỉ sinh lý nam",
+    "rui_ro": "🟠",
+    "xu_ly": "Dùng 'vệ sinh riêng cho nam', 'chăm sóc cá nhân'; tuyệt đối không ám chỉ sinh lý, 'bản lĩnh', 'phái mạnh' theo nghĩa tình dục."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Kháng khuẩn 99.9%",
+    "goi_y": "Cảm giác sạch thoáng sau khi tắm"
+   },
+   {
+    "khong_nen": "Khử mùi, hết mùi hôi",
+    "goi_y": "Mùi thơm mát nhẹ, dễ chịu"
+   },
+   {
+    "khong_nen": "Ngừa viêm, ngứa, nấm",
+    "goi_y": "Bọt mịn dịu nhẹ, dùng hằng ngày"
+   },
+   {
+    "khong_nen": "Probiotics/Hyaluronic Acid dưỡng ẩm sâu",
+    "goi_y": "Chiết xuất thảo mộc Verbena theo nhãn"
+   },
+   {
+    "khong_nen": "Tăng bản lĩnh, tự tin chuyện ấy",
+    "goi_y": "Thói quen chăm sóc cá nhân gọn gàng"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy giấy công bố mỹ phẩm/phiếu kiểm nghiệm; trang không có mô tả chữ; thành phần thật (cỏ đuôi ngựa hay Verbena/Vitex) chưa rõ; không đọc được trang chính sách TikTok Shop VN (cần JS) nên đánh giá theo hiểu biết sẵn có.",
+  "danh_gia_luc": "2026-12-10T10:04:01+07:00"
+ }
 }
