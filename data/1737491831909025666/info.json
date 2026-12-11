@@ -32,12 +32,12 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 20,
-  "luc": "2026-11-21T23:03:01+07:00",
+  "so_video": 22,
+  "luc": "2026-12-11T09:49:36+07:00",
   "poster": [
    {
     "folder": 314,
-    "so_video": 20,
+    "so_video": 22,
     "duong_dan": "E:/oneshottramcanh/nhactrong-1737491831909025666/output",
     "nhan": "nha.cua.mit"
    }
@@ -45,7 +45,7 @@
   "poster_folder": 314,
   "duong_dan": "E:/oneshottramcanh/nhactrong-1737491831909025666/output"
  },
- "cap_nhat_luc": "2026-11-21T23:03:01+07:00",
+ "cap_nhat_luc": "2026-12-11T09:49:36+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "✅",
