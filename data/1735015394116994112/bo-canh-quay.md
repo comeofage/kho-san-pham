@@ -104,7 +104,7 @@ Toàn bộ 13 ảnh là ảnh tĩnh, nền vẽ, cùng 1 tư thế. Không ảnh
 
 | # | Tên shot | Hành động | Góc máy | Dùng cho |
 |---|---|---|---|---|
-| C1 | Lắc nhẹ, chân lắc lư | Hai ngón tay cầm vòng khoá, lắc nhẹ 2–3 nhịp, cả 8 chân và 2 càng đung đưa | Cận, 60fps, tripod | **Shot chủ đạo — cả 5 video, quay 6 bản**; hook mở video 1 |
+| C1 | Lắc nhẹ, chân lắc lư | Hai ngón tay cầm vòng khoá, lắc nhẹ 2–3 nhịp, toàn bộ chân và 2 càng đung đưa | Cận, 60fps, tripod | **Shot chủ đạo — cả 5 video, quay 6 bản**; hook mở video 1 |
 | C2 | Bẻ từng khớp chân | Ngón tay nhẹ nhàng gập 1 chân lên, gập tiếp chân bên cạnh, chân giữ nguyên tư thế | Macro, tripod | Video 1, 2, 3, 5 — chứng minh "cử động đa chiều" |
 | C3 | Cua "bò" trên bàn | Tay đẩy cua trượt chậm trên khăn, chân gõ lạch cạch theo | Ngang tầm bàn, 60fps | Video 1, 4 |
 | C4 | Xoay càng kẹp | Ngón tay xoay càng cua lên xuống như đang "vẫy" | Macro | Video 2, 4 (dự phòng thay C6 ở video 3) |
