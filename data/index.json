@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-11T22:50:05+07:00",
+ "cap_nhat_luc": "2026-12-11T23:14:44+07:00",
  "san_pham": [
   {
    "id": "1735015394116994112",
    "uid": "1735015394116994112",
    "link": "https://vt.tiktok.com/ZS95ctJkgs1S5-qdmO8/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "MEOCUTEEQUAS Móc Khoá Cua Mắt Tròn \"Ngơ Ngác\" In 3D - Đồ Chơi Móc Khoá Mô Hình Sinh Vật Biển Cử Động Đa Chiều - Quà Tặng Sáng Tạo",
+   "gia": "38.700₫",
+   "shop": "Meocuteequas",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-11T22:48:42+07:00",
-   "cap_nhat_luc": "2026-12-11T22:49:51+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-11T23:14:28+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
