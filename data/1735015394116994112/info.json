@@ -37,5 +37,62 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-11T23:14:28+07:00"
+ "cap_nhat_luc": "2026-12-11T23:15:11+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "✅",
+   "muc_do": "🟡",
+   "nguy_co": "Đồ chơi móc khoá có khớp và chi tiết nhỏ, có thể bị xếp vào nhóm đồ chơi liên quan trẻ em nếu nội dung nhắm tới trẻ nhỏ.",
+   "khuyen_nghi": "Quay và viết như phụ kiện/đồ decor cho người lớn và học sinh lớn, không nhắm trẻ nhỏ; không dùng claim giảm stress hay cam kết đổi trả trong caption."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả shop có hashtag #stressrelief; video và caption không được nói giảm stress/giảm lo âu, chỉ nói nghịch tay, dễ thương."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Brand MEOCUTEEQUAS của chính shop, sản phẩm không mang logo hay tên thương hiệu bên thứ ba."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Mẫu cua khớp in 3D (articulated crab) là kiểu thiết kế phổ biến trên kho mẫu in 3D, có thể là mẫu của nhà thiết kế khác; shop không ghi nguồn mẫu."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Móc khoá nhựa in 3D không thuộc nhóm hàng cấm hay hạn chế; bản có nam châm là nam châm nhỏ tích hợp bên trong theo ảnh shop."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Shop gọi là đồ chơi, có chi tiết nhỏ và bản chứa nam châm nhưng không ghi độ tuổi hay cảnh báo; nội dung không nên hướng tới trẻ dưới 3 tuổi."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Giảm stress, giảm lo âu, trị căng thẳng",
+    "goi_y": "Nghịch tay khi rảnh, nhìn là thấy vui"
+   },
+   {
+    "khong_nen": "Đổi mới 1:1, đồng kiểm, cam kết không gãy",
+    "goi_y": "Không nhắc chính sách đổi trả trong caption; chỉ quay sản phẩm thật"
+   },
+   {
+    "khong_nen": "Đồ chơi an toàn cho bé, cho trẻ em",
+    "goi_y": "Phụ kiện treo balo, chìa khoá, decor bàn học"
+   },
+   {
+    "khong_nen": "Có nam châm (khi không có bản nam châm trong tay hoặc phân loại đang hết hàng)",
+    "goi_y": "Chỉ nói nam châm khi quay đúng bản Cua Cam Gắn Nam Châm"
+   }
+  ],
+  "ket_luan_cuoi": "✅ Có thể làm Affiliate.",
+  "thieu_thong_tin": "Shop không ghi kích thước, chất liệu nhựa, độ tuổi khuyến nghị, cảnh báo chi tiết nhỏ; không rõ nguồn gốc mẫu thiết kế 3D.",
+  "danh_gia_luc": "2026-12-11T23:15:11+07:00"
+ }
 }
