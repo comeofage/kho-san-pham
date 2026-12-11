@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-11T10:49:53+07:00",
+ "cap_nhat_luc": "2026-12-11T10:57:10+07:00",
  "san_pham": [
   {
    "id": "1737389429090387336",
@@ -1533,16 +1533,16 @@
    "gia": "111.301₫",
    "shop": "BE LOVE baby shop",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-11T10:56:52+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -1550,7 +1550,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-18T11:05:48+07:00",
-   "cap_nhat_luc": "2026-11-18T12:32:33+07:00",
+   "cap_nhat_luc": "2026-12-11T10:56:52+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
