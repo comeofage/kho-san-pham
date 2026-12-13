@@ -34,5 +34,69 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-13T18:24:05+07:00"
+ "cap_nhat_luc": "2026-12-13T18:25:04+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Mặt lưng trong ảnh shop in hình nhân vật hoạt hình trông giống nhân vật có bản quyền, dễ bị báo vi phạm sở hữu trí tuệ nếu quay và nói đến hình đó.",
+   "khuyen_nghi": "Chỉ quay hàng thật, khung hình tập trung vào dáng ốp và nắp gập dựng máy, không cận hay nhắc tên nhân vật; nếu hàng về in nhân vật có bản quyền thì cân nhắc chọn mẫu trơn."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả hứa 'mềm chống sốc, bảo vệ khỏi trầy xước và va đập' chưa có kiểm chứng, không nói như cam kết."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟠",
+    "nhan_xet": "Thông số trang ghi thương hiệu Apple (chữ Thái) và tên iPhone trong tên sản phẩm; chỉ dùng 'tương thích iPhone', không nói chính hãng."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🔴",
+    "nhan_xet": "Ảnh shop in hình nhân vật hoạt hình giống nhân vật có bản quyền, nguồn gốc cấp phép không rõ."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Phụ kiện điện thoại thông thường, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Họa tiết dễ thương nhưng sản phẩm không nhắm trẻ em; không tả là đồ cho bé."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Hình nhân vật hoạt hình in trên mặt lưng ốp",
+    "rui_ro": "🔴",
+    "xu_ly": "Không cận mặt nhân vật, không nhắc tên nhân vật trong lời, caption và chữ dựng; nếu có thể chọn màu trơn hoặc hàng không in nhân vật."
+   },
+   {
+    "van_de": "Thông số ghi thương hiệu Apple (tiếng Thái) trên trang",
+    "rui_ro": "🟠",
+    "xu_ly": "Không dùng chữ 'chính hãng', 'của Apple'; chỉ nói ốp dành cho iPhone."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói 'chống sốc', 'chống va đập' hoặc 'bảo vệ tuyệt đối' như một cam kết",
+    "goi_y": "Chỉ nói 'ốp mềm ôm máy' và quay cảnh thả nhẹ xuống nệm, để khán giả tự xem."
+   },
+   {
+    "khong_nen": "Nói 'ốp chính hãng Apple' hoặc 'hàng hiệu'",
+    "goi_y": "Nói 'ốp lưng cho iPhone' kèm đời máy."
+   },
+   {
+    "khong_nen": "Nhắc tên hoặc cận mặt nhân vật hoạt hình trên ốp",
+    "goi_y": "Quay dáng ốp, nắp gập dựng máy và màu sắc."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có hàng thật nên chưa xác minh hình in có đúng nhân vật có bản quyền không, chưa có giấy tờ cấp phép của shop, chưa kiểm chứng độ vững của nắp dựng. Shop gửi từ nước ngoài, không bảo hành.",
+  "danh_gia_luc": "2026-12-13T18:25:04+07:00"
+ }
 }
