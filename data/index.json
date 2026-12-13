@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-13T16:07:16+07:00",
+ "cap_nhat_luc": "2026-12-13T16:10:48+07:00",
  "san_pham": [
   {
    "id": "1738601276288762991",
@@ -35,11 +35,11 @@
    "id": "1738860125313926899",
    "uid": "1738860125313926899",
    "link": "https://vt.tiktok.com/ZS95waeApsX76-X1fBH/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Tay Cầm Hút Chân Không 30cm, Tay Vịn Nhà Tắm Hỗ Trợ Giữ Thăng Bằng, Lắp Đặt Không Cần Khoan, Dùng Cho Cửa Kính Và Cửa Sổ",
+   "gia": "83.346₫",
+   "shop": "asdasdqweqwe12312",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +56,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-12T13:23:34+07:00",
-   "cap_nhat_luc": "2026-12-12T13:24:23+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-13T16:10:34+07:00",
+   "so_caption": 102,
+   "co_file01": true,
    "rui_ro": null
   },
   {
