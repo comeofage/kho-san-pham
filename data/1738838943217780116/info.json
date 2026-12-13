@@ -34,5 +34,50 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-13T16:29:07+07:00"
+ "cap_nhat_luc": "2026-12-13T16:29:20+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "✅",
+   "muc_do": "🟡",
+   "nguy_co": "Thương hiệu M&G của bên thứ ba: cần bán qua giỏ hàng của shop chủ thương hiệu, tránh ghi 'chính hãng'.",
+   "khuyen_nghi": "Có thể làm Affiliate. Chỉ tả đặc điểm thật (gập 15cm, mở 30cm, khuôn vẽ), không so sánh hơn kém, không nói chính hãng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Văn phòng phẩm, claim chỉ là kích thước và khuôn vẽ, đều có trong mô tả và ảnh."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Mang nhãn M&G và dòng So Many Cats; shop là Văn Phòng Phẩm M&G Hà Nội, nên chỉ nhắc tên như mô tả sản phẩm."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Không dùng ảnh/nhân vật có bản quyền ngoài họa tiết mèo in sẵn trên sản phẩm; footage tự quay."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Thước nhựa, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Dành cho học sinh nên không quay trẻ em, không dùng giọng/hình trẻ em trong video."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Chính hãng M&G, hàng chuẩn, cam kết chất lượng",
+    "goi_y": "Chỉ nói: gập còn 15cm, mở ra 30cm, có lỗ khuôn vẽ hình."
+   }
+  ],
+  "ket_luan_cuoi": "✅ Có thể làm Affiliate.",
+  "thieu_thong_tin": "Chưa có đánh giá khách chi tiết (16 đánh giá); chưa kiểm giấy chứng nhận thương hiệu của shop.",
+  "danh_gia_luc": "2026-12-13T16:29:20+07:00"
+ }
 }
