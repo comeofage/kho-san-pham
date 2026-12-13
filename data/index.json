@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-13T19:15:53+07:00",
+ "cap_nhat_luc": "2026-12-13T19:26:18+07:00",
  "san_pham": [
   {
    "id": "1738861734150834099",
@@ -1113,7 +1113,7 @@
    "gia": "11.789₫",
    "shop": "Văn Phòng Phẩm iSelect",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -1130,7 +1130,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-25T10:36:22+07:00",
-   "cap_nhat_luc": "2026-12-09T08:42:36+07:00",
+   "cap_nhat_luc": "2026-12-13T19:26:04+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
