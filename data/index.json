@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-13T18:17:23+07:00",
+ "cap_nhat_luc": "2026-12-13T18:24:40+07:00",
  "san_pham": [
   {
    "id": "1738861734150834099",
    "uid": "1738861734150834099",
    "link": "https://shop.tiktok.com/vn/pdp/1738861734150834099",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Ốp lưng từ tính gấp gọn hoàn toàn mới, tương thích các dòng iPhone  RLCXFG03",
+   "gia": "139.588₫",
+   "shop": "Tidal Shell Digita VN",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-13T18:17:09+07:00",
-   "cap_nhat_luc": "2026-12-13T18:17:09+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-13T18:24:05+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
