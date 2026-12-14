@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-14T17:11:30+07:00",
+ "cap_nhat_luc": "2026-12-14T17:33:23+07:00",
  "san_pham": [
   {
    "id": "tam-20261214171118617",
@@ -1821,7 +1821,7 @@
    "gia": "98.747₫",
    "shop": "Joymie Brand Store",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -1838,7 +1838,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-20T20:30:01+07:00",
-   "cap_nhat_luc": "2026-12-14T14:32:52+07:00",
+   "cap_nhat_luc": "2026-12-14T17:33:04+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": null
