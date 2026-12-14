@@ -1,6 +1,36 @@
 {
- "cap_nhat_luc": "2026-12-14T11:16:52+07:00",
+ "cap_nhat_luc": "2026-12-14T11:18:24+07:00",
  "san_pham": [
+  {
+   "id": "tam-20261214111644611",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9aRKFTJCKR7-hp3eN/",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-14T11:16:44+07:00",
+   "cap_nhat_luc": "2026-12-14T11:16:44+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
   {
    "id": "tam-20261214111628385",
    "uid": null,
@@ -35,11 +65,11 @@
    "id": "1738809704551253226",
    "uid": "1738809704551253226",
    "link": "https://vt.tiktok.com/ZS9aRwoYmt7Rc-mVplM/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bộ 34 chiếc kim thép đầu lớn dùng để may quần áo và chần chăn/giẻ, mắt kim lớn, kim thủ công đan tay, dáng dài mảnh, kiểu truyền thống, bền bỉ.",
+   "gia": "49.000₫",
+   "shop": "xlon1",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +86,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T11:16:02+07:00",
-   "cap_nhat_luc": "2026-12-14T11:16:08+07:00",
+   "cap_nhat_luc": "2026-12-14T11:18:11+07:00",
    "so_caption": 0,
-   "co_file01": false,
+   "co_file01": true,
    "rui_ro": null
   },
   {
