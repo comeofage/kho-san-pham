@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-14T18:22:28+07:00",
+ "cap_nhat_luc": "2026-12-14T18:25:33+07:00",
  "san_pham": [
   {
    "id": "1738440397322749469",
    "uid": "1738440397322749469",
    "link": "https://vt.tiktok.com/ZS9aL6oqgMvUq-TuGgm/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bịch 50 Miếng Băng Vệ Sinh Dạng Quần Enjoy Smile, Dùng Một Lần, Có Boc Riêng Từng Miếng, Size từ 35-80KG",
+   "gia": "96.500₫",
+   "shop": "Kho Bỉm Voi Xanh",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T18:15:15+07:00",
-   "cap_nhat_luc": "2026-12-14T18:16:25+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-14T18:25:19+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
