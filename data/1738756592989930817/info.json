@@ -35,5 +35,65 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T10:49:24+07:00"
+ "cap_nhat_luc": "2026-12-14T10:49:46+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Mô tả shop có claim diệt vi khuẩn/virus/ký sinh trùng và 99,9% trong ảnh; thông số khai báo chứa hàng hóa nguy hiểm; thông tin tổ chức chịu trách nhiệm hàng hóa chỉ ghi '1'.",
+   "khuyen_nghi": "Chỉ quay và nói điều nhìn thấy (viên tan, nước đổi màu, mùi chanh), tuyệt đối không nhắc diệt khuẩn, 99,9%, an toàn tuyệt đối. Kiểm tra lại danh mục hàng hóa nguy hiểm của shop trước khi gắn giỏ."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🔴",
+    "nhan_xet": "Mô tả và ảnh 7 claim diệt vi khuẩn/virus/ký sinh trùng và 99,9%, không có giấy kiểm nghiệm nên dễ bị gỡ nếu lặp lại."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Bao bì chỉ có chữ Trung Quốc, không thấy nhãn hiệu rõ; tên nhãn 'Rabito' trong phiếu không khớp ảnh trang."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh bìa 1 là thiết kế riêng, ảnh 6/9 là bao bì khác, chưa rõ nguồn ảnh có bản quyền hay không."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟠",
+    "nhan_xet": "Thông số ghi 'Có chứa hàng hóa nguy hiểm: Có', chất tẩy rửa hoạt tính; cần kiểm tra điều kiện bán và vận chuyển."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Chất tẩy rửa dạng viên bắt mắt có thể gây nguy hiểm nếu trẻ nhỏ cầm nuốt; không quay trẻ em, nên nhắc cất xa tầm tay."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim diệt khuẩn/virus/ký sinh trùng và 99,9% trong mô tả và ảnh 7",
+    "rui_ro": "🔴",
+    "xu_ly": "Không đọc, không dựng chữ các claim này; chỉ dùng mô tả hình ảnh nhìn thấy được."
+   },
+   {
+    "van_de": "Khai báo chứa hàng hóa nguy hiểm, tổ chức chịu trách nhiệm chỉ ghi '1'",
+    "rui_ro": "🟠",
+    "xu_ly": "Mở trang sản phẩm xem có bị TikTok Shop hạn chế/gắn cờ không trước khi đẩy video; nếu giỏ bị gỡ thì dừng."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Diệt tận gốc vi khuẩn, virus, ký sinh trùng; 99,9%",
+    "goi_y": "Nói 'nước đổi màu xanh, mùi chanh dễ chịu' theo ảnh quay thật."
+   },
+   {
+    "khong_nen": "Không gây xước men, bảo vệ men gốm",
+    "goi_y": "Bỏ, không có bằng chứng quay được."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa kiểm tra được danh mục hàng hóa nguy hiểm của TikTok Shop VN và giấy tờ công bố sản phẩm của shop 15De Home; chưa đối chiếu nhãn Rabito với bao bì thật.",
+  "danh_gia_luc": "2026-12-14T10:49:46+07:00"
+ }
 }
