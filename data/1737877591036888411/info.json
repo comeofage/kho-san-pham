@@ -35,5 +35,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T18:21:59+07:00"
+ "cap_nhat_luc": "2026-12-14T18:22:12+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Rủi ro thấp: thiết bị gia dụng nhỏ, chủ yếu cần tránh lời hứa tuyệt đối và dòng cam kết của shop.",
+   "khuyen_nghi": "Làm được; chỉ tả hành động demo thấy trong video, không lặp các dòng 'cam kết chính hãng', 'bảo hành đổi mới' trong ảnh shop, không nêu giá gốc/phần trăm giảm."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Chỉ nên nói đánh bọt, khuấy trộn như trang mô tả; tránh 'bọt hoàn hảo', 'không vón cục tuyệt đối'."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Dr.flash của shop; không có logo bên thứ ba trong ảnh."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Ảnh bìa là ảnh của shop; footage tự quay nên không vi phạm hình ảnh."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Thiết bị bếp chạy pin, không thuộc nhóm hạn chế; pin Li-ion nên kiểm shop có thông tin an toàn pin."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm tới trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói 'chính hãng 100%', 'cam kết', 'bảo hành đổi mới' như lời của mình",
+    "goi_y": "Chỉ nói chức năng thấy được trong video: 3 tốc độ, cốc 300ml, sạc Type-C."
+   },
+   {
+    "khong_nen": "Nêu giá gốc 399.000₫ hoặc 'giảm 75%'",
+    "goi_y": "Không nhắc giá, để người xem xem ở giỏ hàng."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không ghi thời lượng pin mỗi lần sạc và giấy chứng nhận an toàn pin; chưa kiểm hàng thật khớp mã MF-B50W hay SW-MFB50.",
+  "danh_gia_luc": "2026-12-14T18:22:12+07:00"
+ }
 }
