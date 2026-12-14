@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-14T14:33:02+07:00",
+ "cap_nhat_luc": "2026-12-14T14:50:37+07:00",
  "san_pham": [
   {
    "id": "1738499837786424463",
@@ -1731,7 +1731,7 @@
    "gia": "198.176₫",
    "shop": "POSE sandals",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -1748,7 +1748,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-20T20:32:18+07:00",
-   "cap_nhat_luc": "2026-12-14T11:56:03+07:00",
+   "cap_nhat_luc": "2026-12-14T14:50:25+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": null
