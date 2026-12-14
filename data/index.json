@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-13T19:26:18+07:00",
+ "cap_nhat_luc": "2026-12-14T10:46:00+07:00",
  "san_pham": [
   {
    "id": "1738861734150834099",
@@ -1308,7 +1308,7 @@
    "gia": "64.333₫",
    "shop": "DolPhinKid",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -1325,7 +1325,7 @@
    "the": [],
    "them_boi": "Linh",
    "them_luc": "2026-11-22T16:36:17+07:00",
-   "cap_nhat_luc": "2026-12-13T16:32:31+07:00",
+   "cap_nhat_luc": "2026-12-14T10:45:45+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
