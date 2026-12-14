@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-14T18:15:26+07:00",
+ "cap_nhat_luc": "2026-12-14T18:16:03+07:00",
  "san_pham": [
   {
    "id": "tam-20261214181515548",
@@ -95,11 +95,11 @@
    "id": "1737731286557689722",
    "uid": "1737731286557689722",
    "link": "https://vt.tiktok.com/ZS9aL6HFYrVkT-WkFp1/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Miếng dán chăm sóc vùng kín Ticcis , chất liệu cotton nguyên chất, kháng khuẩn, chăm sóc kín đáo, thoáng khí",
+   "gia": "53.999₫",
+   "shop": "Ticcis Breeze",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -116,9 +116,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T18:12:47+07:00",
-   "cap_nhat_luc": "2026-12-14T18:12:54+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-14T18:15:51+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
