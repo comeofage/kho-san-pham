@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-14T18:20:00+07:00",
+ "cap_nhat_luc": "2026-12-14T18:22:12+07:00",
  "san_pham": [
   {
    "id": "1738440397322749469",
@@ -68,11 +68,11 @@
    "id": "1737877591036888411",
    "uid": "1737877591036888411",
    "link": "https://vt.tiktok.com/ZS9aL6puKC4fN-ZrV8g/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Dr.flash máy tạo bọt sữa — gồm 1 đầu đánh và cốc đi kèm; thiết kế nhỏ gọn, không dây, hỗ trợ sạc USB-C.",
+   "gia": "99.000₫",
+   "shop": "Dr.flash Life-VN",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -89,9 +89,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T18:13:38+07:00",
-   "cap_nhat_luc": "2026-12-14T18:16:23+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-14T18:21:59+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
