@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-14T17:50:46+07:00",
+ "cap_nhat_luc": "2026-12-14T17:54:02+07:00",
  "san_pham": [
   {
    "id": "1732399877525177925",
    "uid": "1732399877525177925",
    "link": "https://vt.tiktok.com/ZS9aLeY2TCpdd-F4Ex1/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "[SSS] Tông Đơ Cắt Tóc Trẻ Em Tilux Tự Hút Tóc, Máy Cắt Tóc Cho Bé, Thiết Kế Êm Ái, Dễ Sử Dụng - Tông Đơ Cắt Tóc Tự Hút Tóc Cho Bé, Máy Cắt Tóc Trẻ Em Tiện Lợi, Hạn Chế Tóc Rơi Vãi",
+   "gia": "328.000₫",
+   "shop": "Deko Việt Nam Store",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T17:11:18+07:00",
-   "cap_nhat_luc": "2026-12-14T17:50:33+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-14T17:53:50+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
