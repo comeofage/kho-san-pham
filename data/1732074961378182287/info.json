@@ -36,5 +36,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T11:21:57+07:00"
+ "cap_nhat_luc": "2026-12-14T11:22:12+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Hàng văn phòng phẩm cho trẻ tiểu học, rủi ro chính là claim 'tẩy sạch' và khuyến mãi/freeship trong ảnh shop không khớp trang.",
+   "khuyen_nghi": "Chỉ chiếu kết quả tẩy thật quay được, không nói 'tẩy sạch hoàn toàn', không nhắc freeship (trang ghi phí từ 35.200₫). Kiểm tra mực ống không có chất nguy hại khi bán cho trẻ nhỏ."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Claim 'tẩy xoá sạch, không để lại vết' cần chứng minh bằng demo thật, tránh nói tuyệt đối."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Mô tả nhắc mực Cửu Long / Hồng Hà chỉ như loại mực tương thích, không gắn thương hiệu lên bút."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Kiểu dáng bút phổ thông, ảnh không có nhân vật hay logo bản quyền."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Bút và ống mực là văn phòng phẩm thông thường, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Sản phẩm dành cho học sinh lớp 1–5, không dùng trẻ em làm mẫu, không nêu công dụng y tế hay phát triển."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Tẩy sạch hoàn toàn, không để lại vết",
+    "goi_y": "Chiếu đúng kết quả quay thật, nói 'xem kết quả thật trên trang vở'."
+   },
+   {
+    "khong_nen": "Freeship / mua 1 tặng 1 / giảm 20% lấy từ ảnh shop",
+    "goi_y": "Không nhắc ưu đãi nếu trang không có; trang ghi freeship=False."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có chứng nhận an toàn cho mực ống dành cho trẻ nhỏ; xuất xứ Trung Quốc, chưa rõ thương hiệu bút.",
+  "danh_gia_luc": "2026-12-14T11:22:12+07:00"
+ }
 }
