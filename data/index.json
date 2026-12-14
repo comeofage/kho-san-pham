@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-14T11:19:38+07:00",
+ "cap_nhat_luc": "2026-12-14T11:22:08+07:00",
  "san_pham": [
   {
    "id": "1738499837786424463",
@@ -35,11 +35,11 @@
    "id": "1732074961378182287",
    "uid": "1732074961378182287",
    "link": "https://vt.tiktok.com/ZS9aRKdcoePTN-DdOYn/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "[ Xả Kho ] Bút Máy Tẩy Gôm - BC-03 ( Mực Xóa ) , viết êm trơn cho học sinh từ lớp 1-5 dùng cả mực ống và mực lọ.",
+   "gia": "56.250₫",
+   "shop": "VPP. KINH BẮC",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +56,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T11:16:28+07:00",
-   "cap_nhat_luc": "2026-12-14T11:19:11+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-14T11:21:57+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
