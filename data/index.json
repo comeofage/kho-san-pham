@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-14T17:54:02+07:00",
+ "cap_nhat_luc": "2026-12-14T17:56:47+07:00",
  "san_pham": [
   {
    "id": "1732399877525177925",
@@ -26,20 +26,23 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T17:11:18+07:00",
-   "cap_nhat_luc": "2026-12-14T17:53:50+07:00",
+   "cap_nhat_luc": "2026-12-14T17:53:57+07:00",
    "so_caption": 100,
    "co_file01": true,
-   "rui_ro": null
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🟡"
+   }
   },
   {
    "id": "1738809101552027028",
    "uid": "1738809101552027028",
    "link": "https://vt.tiktok.com/ZS9aL1QteBrrk-jW65y/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bộ ghim stapler M&G FBS916NW, ghim mini dễ mang theo, có nhíp gỡ đinh tích hợp sẵn, tặng kèm đinh ghim cho học sinh, nhân viên văn phòng",
+   "gia": "45.000₫",
+   "shop": "Văn Phòng Phẩm M&G Hà Nội",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +59,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T17:02:14+07:00",
-   "cap_nhat_luc": "2026-12-14T17:50:32+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-14T17:56:36+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
