@@ -35,5 +35,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T17:53:50+07:00"
+ "cap_nhat_luc": "2026-12-14T17:53:57+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Sản phẩm trẻ em có lưỡi cắt; dễ vướng claim an toàn/y tế và nội dung có hình trẻ nhỏ.",
+   "khuyen_nghi": "Làm affiliate bằng demo trên mannequin, không quay bé, không claim an toàn tuyệt đối hay không đau. Kiểm tra thêm chứng từ chất lượng của shop (điểm shop 3.7)."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Chỉ nói theo mô tả: hút tóc khi cắt, rửa được dưới vòi nước; tránh 'không đau', 'bé không giật mình'."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Brand trên trang là Tilux, mô tả nhắc tên Misuta, ảnh có logo DEKO; không quay hoặc đọc tên khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Chưa thấy dấu hiệu nhái thương hiệu lớn; xuất xứ Trung Quốc, đơn vị chịu trách nhiệm HKD LQT."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Tông đơ gia dụng, không thuộc nhóm hàng cấm."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Dành cho trẻ nhỏ; không đưa hình trẻ em vào video, không để bé cầm lưỡi."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "An toàn tuyệt đối, không đau, không làm tổn thương da bé",
+    "goi_y": "Nói 'lưỡi bo tròn góc R' và 'đọc hướng dẫn trước khi dùng'."
+   },
+   {
+    "khong_nen": "Cắt được cả khi bé đang ngủ, bé không bao giờ giật mình",
+    "goi_y": "Nói 'máy chạy êm' và cho thấy số dB đo thật."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có chứng nhận chất lượng/an toàn điện của sản phẩm; chưa đọc đánh giá khách (mới 20 đánh giá).",
+  "danh_gia_luc": "2026-12-14T17:53:57+07:00"
+ }
 }
