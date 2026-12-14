@@ -36,5 +36,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T17:56:36+07:00"
+ "cap_nhat_luc": "2026-12-14T17:56:48+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Sản phẩm mang nhân vật Miffy & Friends (bản quyền) và thương hiệu M&G, trang chưa có giấy tờ cấp phép.",
+   "khuyen_nghi": "Có thể làm affiliate, chỉ tả công năng thật (nhíp gỡ ghim, thân thép, 3 màu), không nói chính hãng/được cấp phép nếu shop chưa cung cấp giấy tờ; xác nhận với shop trước khi chạy lớn."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ văn phòng phẩm thông thường, claim chỉ về cấu tạo (nhíp gỡ ghim, thân thép, khay chứa 50 ghim), không có claim y tế."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Bao bì in MIFFY & FRIENDS và M&G; trang ghi brand M&G, shop tên Văn Phòng Phẩm M&G Hà Nội nhưng chưa thấy giấy ủy quyền."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Nhân vật Miffy là tài sản bản quyền; cần shop xác nhận hàng được cấp phép (licensed) mới yên tâm quảng bá."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Bấm kim mini là văn phòng phẩm không thuộc nhóm hàng hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Tiêu đề nhắm học sinh và có ghim kim loại sắc, không quay cảnh trẻ nhỏ dùng, không lộ mặt trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói 'chính hãng Miffy' hoặc 'bản quyền Miffy' khi chưa có giấy tờ",
+    "goi_y": "Nói 'họa tiết Miffy hoạt hình' như ảnh shop."
+   },
+   {
+    "khong_nen": "Nêu số tờ bấm tối đa khi chưa tự test",
+    "goi_y": "Chỉ đọc con số thật sau khi quay shot C8."
+   },
+   {
+    "khong_nen": "Nói an toàn cho trẻ em / trẻ nhỏ dùng được",
+    "goi_y": "Nói dùng cho học sinh, nhân viên văn phòng đúng tiêu đề."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang chưa có giấy ủy quyền thương hiệu M&G/Miffy, chưa có kích thước và số tờ bấm tối đa, mô tả trống, chưa có đánh giá nào.",
+  "danh_gia_luc": "2026-12-14T17:56:48+07:00"
+ }
 }
