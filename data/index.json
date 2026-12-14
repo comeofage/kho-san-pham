@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-14T11:22:32+07:00",
+ "cap_nhat_luc": "2026-12-14T11:25:17+07:00",
  "san_pham": [
   {
    "id": "1738499837786424463",
    "uid": "1738499837786424463",
    "link": "https://vt.tiktok.com/ZS9aRKFTJCKR7-hp3eN/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Cây Tẩy Mực Xoá và Tẩy Chì ( Chuyên Dùng Cho Mực Xoá , Chì )  Đa Năng Năm 2026 - Nhỏ Gọn - Tẩy Êm - Không Làm Bẩn Vở , Tiện Lợi Cho Bé",
+   "gia": "28.350₫",
+   "shop": "VPP. KINH BẮC",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T11:16:44+07:00",
-   "cap_nhat_luc": "2026-12-14T11:19:12+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-14T11:25:03+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
