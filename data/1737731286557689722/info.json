@@ -27,16 +27,16 @@
   "luc": ""
  },
  "da_quay_review": {
-  "xong": false,
-  "boi": "",
-  "luc": ""
+  "xong": true,
+  "boi": "Nhân",
+  "luc": "2026-12-14T18:45:36+07:00"
  },
  "da_lam_video": {
   "xong": false,
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T18:16:04+07:00",
+ "cap_nhat_luc": "2026-12-14T18:45:36+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
