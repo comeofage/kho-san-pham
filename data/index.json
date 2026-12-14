@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-14T18:16:58+07:00",
+ "cap_nhat_luc": "2026-12-14T18:19:04+07:00",
  "san_pham": [
   {
    "id": "1738440397322749469",
@@ -35,11 +35,11 @@
    "id": "1732199752647215590",
    "uid": "1732199752647215590",
    "link": "https://vt.tiktok.com/ZS9aL6Wk2AFeD-NEXFx/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "AN LỘC Ly Nhựa Meca Nguyên Sinh Bộ 10 Ly Dung Tích 450ml An Toàn Không BPA Thân Thiện Với Môi Trường",
+   "gia": "95.000₫",
+   "shop": "An Lộc Hoá Phẩm & Gia Dụng",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +56,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T18:14:16+07:00",
-   "cap_nhat_luc": "2026-12-14T18:16:24+07:00",
+   "cap_nhat_luc": "2026-12-14T18:18:50+07:00",
    "so_caption": 0,
-   "co_file01": false,
+   "co_file01": true,
    "rui_ro": null
   },
   {
