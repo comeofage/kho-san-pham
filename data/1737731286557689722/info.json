@@ -36,5 +36,60 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T18:15:51+07:00"
+ "cap_nhat_luc": "2026-12-14T18:16:04+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Mô tả shop có claim 'kháng khuẩn' và 'thảo dược' trong khi thông số ghi Phi y tế; hàng vùng kín dễ bị hạ nội dung nếu quay nhạy cảm.",
+   "khuyen_nghi": "Chỉ nói về kích thước, bề mặt cotton, gói riêng, tính nhỏ gọn; không lặp claim kháng khuẩn/thảo dược; quay kín đáo, không có người."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Mô tả có 'kháng khuẩn', 'bảo vệ khỏi vi khuẩn gây hại', 'thảo dược' nhưng sản phẩm khai Phi y tế."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Ticcis của shop, không thấy mượn nhãn khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Chưa rõ Ticcis đã đăng ký nhãn hiệu tại VN; hoa văn bao bì là của shop."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Đồ vệ sinh phụ nữ, thuộc nhóm nhạy cảm, cần giữ nội dung kín đáo; có giấy công bố tiêu chuẩn."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm trẻ em."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim kháng khuẩn/thảo dược/nguyên chất trong mô tả shop",
+    "rui_ro": "🟠",
+    "xu_ly": "Không đưa vào chữ dựng, voice hay caption; chỉ tả điều nhìn thấy được."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Kháng khuẩn, bảo vệ khỏi vi khuẩn, an toàn, bổ sung thảo dược",
+    "goi_y": "Nói mỏng, bề mặt cotton, dài 16cm, đóng gói riêng, nhỏ gọn mang theo."
+   },
+   {
+    "khong_nen": "Thấm hút, không bí bách, chống tràn",
+    "goi_y": "Shop không chứng minh; chỉ tả độ mỏng nhìn thấy."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa kiểm số giấy công bố tiêu chuẩn và nhãn hiệu Ticcis ngoài đời; chưa xem được nội dung đánh giá của khách.",
+  "danh_gia_luc": "2026-12-14T18:16:04+07:00"
+ }
 }
