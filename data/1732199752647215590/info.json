@@ -36,5 +36,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T18:19:24+07:00"
+ "cap_nhat_luc": "2026-12-14T18:19:37+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Poster shop có claim 'an toàn cho sức khỏe / không BPA' chưa có giấy kiểm nghiệm; tên thương hiệu trên ảnh và thông số không khớp.",
+   "khuyen_nghi": "Làm affiliate, chỉ tả hình dáng, độ trong, tay cầm, dung tích 450ml; không lặp lại claim an toàn/không BPA và không quay ảnh xưởng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Claim 'không BPA, không độc hại, an toàn cho sức khỏe' và 'chịu va đập tốt' là lời của shop, chưa có bằng chứng kiểm nghiệm trong trang."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Thông số ghi brand 'An Thiên Plastic', poster ghi logo 'AN LỘC CHEMICALS JSC', ảnh xưởng có thùng 'DUYTAN' — thương hiệu không thống nhất."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Ly nhựa trơn, kiểu dáng phổ thông, không có hình nhân vật hay logo bên thứ ba trên thân ly."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ gia dụng thông thường, không thuộc nhóm hạn chế; ly tiếp xúc thực phẩm nên cần giữ lời tả khiêm tốn."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm vào trẻ em, không có nội dung trẻ em trong ảnh."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "An toàn cho sức khỏe / không BPA / không độc hại",
+    "goi_y": "Chỉ nói: ly trong suốt, có tay cầm, dung tích 450ml, bộ 10 ly."
+   },
+   {
+    "khong_nen": "Không bao giờ vỡ / chịu va đập tuyệt đối",
+    "goi_y": "Chỉ nói 'em thả thử từ mặt bàn' nếu quay C5 và ly không nứt."
+   },
+   {
+    "khong_nen": "Rót nước sôi vào ly",
+    "goi_y": "Chỉ rót nước lạnh, trà nguội, đá."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giấy kiểm nghiệm vật liệu tiếp xúc thực phẩm; chưa kiểm được chịu nhiệt của ly.",
+  "danh_gia_luc": "2026-12-14T18:19:37+07:00"
+ }
 }
