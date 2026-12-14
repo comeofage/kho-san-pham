@@ -36,5 +36,59 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T11:18:43+07:00"
+ "cap_nhat_luc": "2026-12-14T11:18:58+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Số món trong tên/ảnh/phân loại mâu thuẫn (34 vs 41) và ảnh bìa trông như ảnh dựng, dễ bị khiếu nại hàng không đúng mô tả.",
+   "khuyen_nghi": "Đếm hàng thật rồi chỉ nói số đếm được; dùng cảnh quay thật, không dùng lại ảnh render của shop."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Chỉ là dụng cụ may vá thủ công, không có claim y tế; tránh tuyệt đối hoá như 'xỏ chỉ trong 1 giây'."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Ảnh và tên không có thương hiệu nổi tiếng nào."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Dụng cụ chung, không có hình ảnh bản quyền hay nhân vật."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Có kim nhọn và dao rọc chỉ, không thuộc nhóm cấm nhưng cần quay đúng cách, không cảnh vung dao."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Kim nhọn không phù hợp trẻ nhỏ; không đưa trẻ vào video và không nhắm đối tượng trẻ em."
+   },
+   {
+    "hang_muc": "Mô tả sản phẩm",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên ghi 34 chiếc, ảnh ghi 41 món, ảnh đếm được 36 món; ảnh bìa có dấu hiệu ảnh dựng."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói 'bộ 41 món' hoặc '34 món' khi chưa đếm khớp hàng thật",
+    "goi_y": "Chỉ nói số đếm được trong video, ví dụ '25 kim 5 cỡ'."
+   },
+   {
+    "khong_nen": "Hứa 'xỏ chỉ đúng 1 giây' cho mọi người dùng",
+    "goi_y": "Nói 'xỏ chỉ nhanh, không phải nheo mắt' và cho xem thao tác thật."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không có mô tả chữ và thông số; chưa có chất liệu, thương hiệu, xuất xứ; chỉ 8 đánh giá nên chưa biết độ bền kim.",
+  "danh_gia_luc": "2026-12-14T11:18:58+07:00"
+ }
 }
