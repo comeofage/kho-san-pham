@@ -35,5 +35,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-14T18:25:19+07:00"
+ "cap_nhat_luc": "2026-12-14T18:25:32+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Đồ vệ sinh phụ nữ nhạy cảm, nhãn thương hiệu không rõ nguồn gốc, dễ vướng claim y tế.",
+   "khuyen_nghi": "Chỉ tả hình dáng, bọc riêng, độ giãn cạp, không nói khả năng bảo vệ sức khoẻ; không đọc số kg vì ba nguồn trên trang mâu thuẫn nhau."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop ghi 'siêu thấm hút', 'an toàn cho da', 'an toàn suốt đêm'; không nên lặp lại như cam kết hoặc claim y tế."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên trên trang là Enjoy Smile, tem bịch ghi 'Enjoy Cull Girl', shop dùng hình voi xanh riêng; chưa xác minh quyền thương hiệu."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Xuất xứ Trung Quốc, ảnh thật cho thấy tem nhãn mờ chữ; chưa thấy giấy tờ nguồn gốc."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Băng vệ sinh thuộc nhóm chăm sóc cá nhân có thể cần giấy công bố chất lượng; trang không nêu hạn dùng hay số công bố."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Dành cho phụ nữ; size nhỏ nhất ghi từ 35KG nên không hướng nội dung vào trẻ nhỏ."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói 'kháng khuẩn', 'ngừa viêm', 'tốt cho sức khoẻ', 'an toàn tuyệt đối'",
+    "goi_y": "Tả cái nhìn thấy: bọc riêng từng miếng, cạp thun co giãn, lưới thoáng."
+   },
+   {
+    "khong_nen": "Nói số kg theo từng size",
+    "goi_y": "Chỉ nhắc 'xem bảng size ở trang'."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Số công bố chất lượng, hạn dùng, bảng size chuẩn (ba nguồn mâu thuẫn), thành phần vật liệu.",
+  "danh_gia_luc": "2026-12-14T18:25:32+07:00"
+ }
 }
