@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-15T12:15:37+07:00",
+ "cap_nhat_luc": "2026-12-15T12:19:27+07:00",
  "san_pham": [
   {
    "id": "1738451138920547636",
    "uid": "1738451138920547636",
    "link": "https://shop.tiktok.com/vn/pdp/1738451138920547636",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "[TẶNG 0Đ BÌNH 1000ML] MUA 1 THÙNG 4 BỊCH GIẤY RÚT TẶNG BÌNH NƯỚC 1000ML, khăn giấy cao cấp GIA GIA, 712 Lần Rút/4 Bịch Siêu Dai 170x130mm, giấy dai hơn bền chắc hơn mềm mịn hơn, khăn giấy vệ sinh ĐẠT QUY CHUẨN CỦA BỘ CÔNG THƯƠNG GG86",
+   "gia": "106.928₫",
+   "shop": "Gia Gia Việt Nam",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-15T12:15:24+07:00",
-   "cap_nhat_luc": "2026-12-15T12:15:24+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-15T12:19:14+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
