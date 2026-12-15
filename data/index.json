@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-15T10:56:17+07:00",
+ "cap_nhat_luc": "2026-12-15T10:58:01+07:00",
  "san_pham": [
   {
    "id": "1737444884591183501",
@@ -38,11 +38,11 @@
    "id": "1737701785290049165",
    "uid": "1737701785290049165",
    "link": "https://vt.tiktok.com/ZS9aYkMwBTpne-lAz3s/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Giá đỡ điện thoại cho xe máy VeryKing, chống rung chắc chắn, phù hợp với xe đạp & xe tay ga, dễ lắp đặt và bền bỉ -Veryking-VK-MS82",
+   "gia": "99.999₫",
+   "shop": "VerykingGlobal",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -59,9 +59,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-15T10:49:12+07:00",
-   "cap_nhat_luc": "2026-12-15T10:52:38+07:00",
+   "cap_nhat_luc": "2026-12-15T10:57:49+07:00",
    "so_caption": 0,
-   "co_file01": false,
+   "co_file01": true,
    "rui_ro": null
   },
   {
