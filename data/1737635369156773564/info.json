@@ -31,11 +31,19 @@
  "da_lam_video": {
   "xong": true,
   "so_video": 15,
-  "luc": "2026-11-11T10:27:34+07:00",
+  "luc": "2026-12-15T10:49:19+07:00",
+  "poster": [
+   {
+    "folder": 241,
+    "so_video": 15,
+    "duong_dan": "E:/oneshottramcanh/quatxit 1737635369156773564/output",
+    "nhan": "nha.cua.mit"
+   }
+  ],
   "poster_folder": 241,
   "duong_dan": "E:/oneshottramcanh/quatxit 1737635369156773564/output"
  },
- "cap_nhat_luc": "2026-11-16T08:34:59+07:00",
+ "cap_nhat_luc": "2026-12-15T10:49:19+07:00",
  "can_dang": true,
  "rui_ro": {
   "ket_luan": {
