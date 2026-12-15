@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-15T10:28:13+07:00",
+ "cap_nhat_luc": "2026-12-15T10:28:49+07:00",
  "san_pham": [
   {
    "id": "1738896885535901680",
    "uid": "1738896885535901680",
    "link": "https://vt.tiktok.com/ZS9aY6Jm4XoKy-8tLSz/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Life.V Loa Bluetooth từ tính, Loa Mini G200 với đèn nhiều màu RGB Hỗ trợ chế độ nối tiếp Hiển thị hiệu ứng âm thanh vòm 3D",
+   "gia": "94.990₫",
+   "shop": "Life.V",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-15T10:24:20+07:00",
-   "cap_nhat_luc": "2026-12-15T10:27:59+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-15T10:28:29+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": {
     "nen_lam": "⚠️",
     "muc_do": "🟡"
