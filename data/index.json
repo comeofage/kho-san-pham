@@ -1,9 +1,9 @@
 {
- "cap_nhat_luc": "2026-12-15T10:52:29+07:00",
+ "cap_nhat_luc": "2026-12-15T10:53:04+07:00",
  "san_pham": [
   {
-   "id": "tam-20261215104932157",
-   "uid": null,
+   "id": "1737444884591183501",
+   "uid": "1737444884591183501",
    "link": "https://vt.tiktok.com/ZS9aYkh85M7uA-7HnMK/",
    "ten": "",
    "gia": "",
@@ -26,14 +26,14 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-15T10:49:32+07:00",
-   "cap_nhat_luc": "2026-12-15T10:49:32+07:00",
+   "cap_nhat_luc": "2026-12-15T10:52:39+07:00",
    "so_caption": 0,
    "co_file01": false,
    "rui_ro": null
   },
   {
-   "id": "tam-20261215104912130",
-   "uid": null,
+   "id": "1737701785290049165",
+   "uid": "1737701785290049165",
    "link": "https://vt.tiktok.com/ZS9aYkMwBTpne-lAz3s/",
    "ten": "",
    "gia": "",
@@ -56,7 +56,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-15T10:49:12+07:00",
-   "cap_nhat_luc": "2026-12-15T10:49:12+07:00",
+   "cap_nhat_luc": "2026-12-15T10:52:38+07:00",
    "so_caption": 0,
    "co_file01": false,
    "rui_ro": null
@@ -86,10 +86,13 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-15T10:48:52+07:00",
-   "cap_nhat_luc": "2026-12-15T10:52:14+07:00",
+   "cap_nhat_luc": "2026-12-15T10:52:22+07:00",
    "so_caption": 100,
    "co_file01": true,
-   "rui_ro": null
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🔴"
+   }
   },
   {
    "id": "1738896885535901680",
