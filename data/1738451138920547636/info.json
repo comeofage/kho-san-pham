@@ -36,5 +36,62 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-15T12:19:14+07:00"
+ "cap_nhat_luc": "2026-12-15T12:19:42+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Tên listing và ảnh shop chứa claim chứng nhận/an toàn da chưa kiểm chứng; thời gian giao hiển thị 24–27 ngày dễ sinh khiếu nại.",
+   "khuyen_nghi": "Chỉ quay và nói điều thấy được (treo, rút đáy, thấm nước, lau vết bẩn); không lặp lại claim 'đạt quy chuẩn Bộ Công Thương', 'an toàn cho da', 'chính hãng'. Kiểm lại thời gian giao trước khi đẩy mạnh."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên và ảnh dùng 'đạt quy chuẩn Bộ Công Thương', 'không kích ứng da', 'không hoá chất độc hại', 'hỗ trợ vệ sinh cá nhân'; video chỉ nên tả cách dùng và kết quả nhìn thấy."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Thương hiệu GIA GIA là của shop; tên dòng 'Cappy' trùng tên một nhãn nước giải khát khác, không nên nhấn mạnh tên Cappy trong lời/chữ."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Mascot capybara trên bao bì và hoạ tiết bình CHILL là hình của shop/nhà cung cấp, chỉ quay trên sản phẩm thật, không tự vẽ hay dựng lại."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Khăn giấy là hàng thông dụng, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm trẻ em, không có cảnh trẻ em trong bộ cảnh quay."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Đạt quy chuẩn Bộ Công Thương, đã kiểm nghiệm, chính hãng",
+    "goi_y": "Chỉ nói thông số in trên bao bì (số tờ, 2 lớp, số lượt rút) và cảnh dùng thật."
+   },
+   {
+    "khong_nen": "An toàn cho da, không kích ứng, không hoá chất độc hại, lành tính",
+    "goi_y": "Nói 'mềm', 'dai' khi quay được cảnh kéo thử và lau thử."
+   },
+   {
+    "khong_nen": "Giá, giảm, tặng 0 đồng, quà giá trị 150K, số lượng có hạn trong caption",
+    "goi_y": "Caption chỉ tả cách dùng; thông tin quà tặng để trong trang sản phẩm."
+   },
+   {
+    "khong_nen": "Giao nhanh, nhận hàng trong ngày",
+    "goi_y": "Trang hiển thị giao 24–27 ngày, không hứa thời gian nhận."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giấy kiểm nghiệm gốc; ảnh pl_01 ghi thùng 6/10 bịch lệch với listing 4 bịch; thời gian giao 24–27 ngày chưa xác nhận.",
+  "danh_gia_luc": "2026-12-15T12:19:42+07:00"
+ }
 }
