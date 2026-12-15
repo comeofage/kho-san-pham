@@ -1,6 +1,36 @@
 {
- "cap_nhat_luc": "2026-12-15T10:49:35+07:00",
+ "cap_nhat_luc": "2026-12-15T10:52:29+07:00",
  "san_pham": [
+  {
+   "id": "tam-20261215104932157",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9aYkh85M7uA-7HnMK/",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-15T10:49:32+07:00",
+   "cap_nhat_luc": "2026-12-15T10:49:32+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
   {
    "id": "tam-20261215104912130",
    "uid": null,
@@ -35,11 +65,11 @@
    "id": "1736310751065900685",
    "uid": "1736310751065900685",
    "link": "https://vt.tiktok.com/ZS9aYkYH74RVR-YfQ9q/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Tai nghe chống ồn ANC ENC 2.0 - Nghe nhạc HiFi, gọi thoại siêu rõ ràng, pin 12 giờ siêu bền - veryking-VK-BT251/BT250/BT253",
+   "gia": "167.820₫",
+   "shop": "VerykingGlobal",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +86,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-15T10:48:52+07:00",
-   "cap_nhat_luc": "2026-12-15T10:49:01+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-15T10:52:14+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
