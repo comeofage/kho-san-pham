@@ -36,5 +36,69 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-15T10:52:14+07:00"
+ "cap_nhat_luc": "2026-12-15T10:52:22+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Kiểu dáng BT251/BT250 giống tai nghe Apple AirPods Pro (nguy cơ IPR) và có claim chống ồn 80%, pin 12 giờ chưa kiểm chứng, ảnh pin tự mâu thuẫn.",
+   "khuyen_nghi": "Chỉ quay và nói điều tự đo được, không nhắc AirPods/Apple, không nói con số chống ồn 80% hay pin 12 giờ; ưu tiên mã BT253 kiểu dáng riêng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Claim 'chặn tới 80% tiếng ồn', 'pin 12H', 'độ trễ 25ms' nằm trong ảnh shop nhưng không có bằng chứng, bảng thông số ghi 2–4h."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu VeryKing là nhãn của shop, không thấy logo hãng khác trên sản phẩm."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟠",
+    "nhan_xet": "Hộp và tai nghe BT251/BT250 trông giống kiểu AirPods Pro, có nguy cơ bị báo vi phạm kiểu dáng."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Thiết bị điện tử có pin lithium, cần giao đúng quy định; shop ghi bảo hành nhà cung cấp, chưa thấy chứng nhận."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không thấy yếu tố trẻ em trong ảnh hay mô tả."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Kiểu dáng BT251/BT250 giống AirPods Pro",
+    "rui_ro": "🟠",
+    "xu_ly": "Không nhắc tên hãng khác, ưu tiên quay mã BT253, không quay hộp trắng ở khoảng cách làm lộ nét giống."
+   },
+   {
+    "van_de": "Claim chống ồn 80%, pin 12 giờ, độ trễ 25ms không có bằng chứng, ảnh pin tự mâu thuẫn (12H và 2–4h)",
+    "rui_ro": "🟠",
+    "xu_ly": "Chỉ nói điều tự đo được, dùng chữ như 'có chế độ ANC' thay con số."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Chặn tới 80% tiếng ồn",
+    "goi_y": "Có chế độ chống ồn ANC, nghe thử trong phòng ồn"
+   },
+   {
+    "khong_nen": "Pin 12 giờ, tổng 30 giờ",
+    "goi_y": "Chỉ nêu thời gian anh tự đo được"
+   },
+   {
+    "khong_nen": "Giống/tương đương AirPods",
+    "goi_y": "Tai nghe Bluetooth 5.4 VeryKing"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có chứng nhận thiết bị điện tử, chưa có mô tả chữ ngoài ảnh, chưa xác minh kiểu dáng có đăng ký bảo hộ hay không.",
+  "danh_gia_luc": "2026-12-15T10:52:22+07:00"
+ }
 }
