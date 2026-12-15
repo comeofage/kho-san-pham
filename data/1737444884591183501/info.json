@@ -35,5 +35,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-15T10:55:23+07:00"
+ "cap_nhat_luc": "2026-12-15T10:55:38+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Số liệu công suất tự mâu thuẫn (120W / 60W / 20W) và claim so sánh 'tốt hơn hàng chính hãng' dễ bị coi là quảng cáo sai.",
+   "khuyen_nghi": "Chỉ dùng số đo thật tự quay (công suất kế, đồng hồ), không nhắc 120W/60% hay so với hàng chính hãng; kiểm tra thương hiệu VeryKing trước khi đẩy mạnh."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Claim '120W', '15 phút đạt 60%', 'không bị quá nhiệt' chưa kiểm chứng; ảnh shop ghi cả 60W và 20W."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu VeryKing của shop, không mượn tên hãng khác; ảnh có nhắc iPhone/MacBook chỉ ở mức tương thích."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Chưa thấy chứng nhận hay giấy tờ thương hiệu trong ảnh; ảnh dùng hình render có thể là ảnh của nhà sản xuất."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Thiết bị điện (củ sạc) cần nhãn hợp quy/CE; trang chưa thể hiện chứng nhận an toàn điện."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không có yếu tố trẻ em trong ảnh hay mô tả."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói 'tốt hơn hàng chính hãng' hoặc so sánh với củ sạc hãng khác",
+    "goi_y": "Chỉ so với củ cũ của chính mình bằng số đo thật."
+   },
+   {
+    "khong_nen": "Khẳng định 120W / 'đạt 60% trong 15 phút' khi chưa đo",
+    "goi_y": "Đọc số watt và % pin đo được trên màn hình."
+   },
+   {
+    "khong_nen": "Hứa 'không nóng', 'không bao giờ quá nhiệt', 'an toàn tuyệt đối'",
+    "goi_y": "Chỉ nói 'mình sờ vỏ sau 15 phút thấy ấm vừa phải' nếu đúng thực tế."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có chứng nhận an toàn điện, đánh giá người mua (đã bán 2, 1 đánh giá), số công suất thật của sản phẩm.",
+  "danh_gia_luc": "2026-12-15T10:55:38+07:00"
+ }
 }
