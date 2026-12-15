@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-15T10:17:47+07:00",
+ "cap_nhat_luc": "2026-12-15T10:20:50+07:00",
  "san_pham": [
   {
    "id": "1735466593967572781",
    "uid": "1735466593967572781",
    "link": "https://vt.tiktok.com/ZS9aY2t5hphfR-pdcXH/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "UGREEN Máy Bơm Lốp Xe Hơi 12V 10A, Cắm Tẩu Sạc Ô Tô, Ống Bơm 17cm, 3 Chế Độ Chiếu Sáng, Dùng Cho Ô Tô, Mẫu 35573",
+   "gia": "679.000₫",
+   "shop": "UGREEN Vietnam Shop",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-15T10:17:14+07:00",
-   "cap_nhat_luc": "2026-12-15T10:17:26+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-15T10:20:35+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
