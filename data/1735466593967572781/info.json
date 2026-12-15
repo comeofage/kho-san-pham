@@ -36,5 +36,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-15T10:20:35+07:00"
+ "cap_nhat_luc": "2026-12-15T10:20:50+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Sản phẩm liên quan an toàn xe cộ và có điện 12V, dễ bị bắt lỗi nếu hứa hẹn an toàn hoặc tốc độ quá mức.",
+   "khuyen_nghi": "Chỉ tả tính năng có trong mô tả (cài sẵn áp suất, tự ngắt, đèn SOS), không hứa an toàn tuyệt đối, không nhắc bảo hành 24 tháng; nên kiểm giấy tờ chất lượng của shop."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tránh nói 'an toàn tuyệt đối', 'đầy lốp trong đúng 10 phút' như cam kết; chỉ dẫn số liệu shop ghi 8–10 phút kèm 'tham khảo'."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu UGREEN, shop tự ghi là cửa hàng chính thức; vẫn không dùng từ 'chính hãng' trong caption."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Không thấy dấu hiệu hàng nhái; ảnh xe trong ảnh shop có thể có logo hãng xe, không quay lại."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Thiết bị điện cắm nguồn 12V ô tô; nên có thông tin chứng nhận/CO-CQ, trang sản phẩm không hiển thị."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm tới trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Bảo hành 24 tháng, cửa hàng chính thức, chính hãng",
+    "goi_y": "Không nhắc trong caption; nói về tính năng thấy được trong video."
+   },
+   {
+    "khong_nen": "Tuyệt đối an toàn, không bao giờ nổ lốp, cứu hộ được mọi tình huống",
+    "goi_y": "Nói 'máy tự ngắt khi đủ áp đã cài' đúng như mô tả."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy giấy chứng nhận chất lượng/an toàn điện và chưa đọc được chính sách TikTok Shop hiện hành (trang cần JS).",
+  "danh_gia_luc": "2026-12-15T10:20:50+07:00"
+ }
 }
