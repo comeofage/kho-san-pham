@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-15T10:53:04+07:00",
+ "cap_nhat_luc": "2026-12-15T10:55:43+07:00",
  "san_pham": [
   {
    "id": "1737444884591183501",
    "uid": "1737444884591183501",
    "link": "https://vt.tiktok.com/ZS9aYkh85M7uA-7HnMK/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bộ sạc nhanh GaN 120W VeryKing VK-3636 - Sạc siêu tốc, chỉ 15 phút đạt 60%, 2 cổng, tương thích với iPhone, Android và laptop",
+   "gia": "144.999₫",
+   "shop": "VerykingGlobal",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-15T10:49:32+07:00",
-   "cap_nhat_luc": "2026-12-15T10:52:39+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-15T10:55:23+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
