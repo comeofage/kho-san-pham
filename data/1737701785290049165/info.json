@@ -28,5 +28,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-15T10:58:06+07:00"
+ "cap_nhat_luc": "2026-12-15T10:58:27+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Chưa rõ nguồn gốc/chất liệu (ảnh ghi EVA/kim loại, bảng ghi ABS+PC), claim 'chạy không rung/không gây hại điện thoại' dễ bị xem là claim tuyệt đối.",
+   "khuyen_nghi": "Chỉ quay bằng chứng thử tại chỗ, không hứa chạy không rung hay bảo vệ điện thoại; không nói chất liệu kim loại khi chưa xác nhận."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Claim 'chạy không rung', 'không gây hại điện thoại' là tuyệt đối, cần tránh lặp lại."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu VeryKing của chính sản phẩm, không thấy thương hiệu khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh có chữ 'QFP' không rõ nghĩa; chưa kiểm tra bản quyền kiểu dáng."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Phụ kiện xe, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không liên quan trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Chạy không rung / chống rung tuyệt đối / không bao giờ rơi",
+    "goi_y": "Nói 'em lắc thử tại chỗ thấy điện thoại vẫn giữ chắc'"
+   },
+   {
+    "khong_nen": "Không gây hại điện thoại",
+    "goi_y": "Chỉ tả miếng đệm silicone ở càng kẹp"
+   },
+   {
+    "khong_nen": "Chất liệu kim loại",
+    "goi_y": "Nói đúng theo bảng thông số: ABS+PC"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa rõ giấy tờ nhập khẩu/xuất xứ, mô tả trang không có chữ, chỉ có 1 đánh giá.",
+  "danh_gia_luc": "2026-12-15T10:58:27+07:00"
+ }
 }
