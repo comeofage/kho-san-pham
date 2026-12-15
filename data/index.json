@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-15T09:49:21+07:00",
+ "cap_nhat_luc": "2026-12-15T09:55:41+07:00",
  "san_pham": [
   {
    "id": "1738897237319059440",
    "uid": "1738897237319059440",
    "link": "https://vt.tiktok.com/ZS9aN1u1wnptx-ximCQ/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Life.V Loa Bluetooth (3 trong 1) Chân Đế Đa Chức Năng + Loa Bluetooth + Sạc Dự Phòng, Phù hợp với iOS và Android",
+   "gia": "94.990₫",
+   "shop": "Life.V",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-14T22:26:16+07:00",
-   "cap_nhat_luc": "2026-12-15T09:49:03+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-15T09:55:23+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
