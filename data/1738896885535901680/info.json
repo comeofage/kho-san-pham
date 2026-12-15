@@ -28,5 +28,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-15T10:25:06+07:00"
+ "cap_nhat_luc": "2026-12-15T10:27:59+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Trang ghi nhận bằng chứng chưa đủ (đã bán 0, 0 đánh giá), thông số tự mâu thuẫn và ảnh có claim không khớp trang.",
+   "khuyen_nghi": "Có thể làm nếu không dùng chữ 'Miễn phí vận chuyển', 'Bảo hành 12 tháng' và các con số mâu thuẫn; chỉ nói điều quay được. Kiểm tra giấy chứng nhận hợp quy loa Bluetooth/pin trước khi đẩy mạnh."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Claim âm thanh vòm 3D, bass mạnh, Bluetooth 5.0/5.3 và đèn 7/16/16,8 triệu màu không nhất quán; chỉ nên nói điều thấy được trong video."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Nhãn Life.V / G200 là nhãn riêng của shop, chưa thấy dấu hiệu nhái thương hiệu lớn."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Kiểu dáng loa trong suốt phổ biến trên thị trường, mặt cười ở bản tím cần kiểm tra không trùng hình ảnh có bản quyền; chưa có tài liệu ủy quyền."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Loa Bluetooth có pin lithium 500mAh tích hợp, thường cần chứng nhận hợp quy và nhãn thông tin; trang chưa hiển thị giấy chứng nhận."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm trẻ em, không có hình trẻ em trong ảnh."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Miễn phí vận chuyển / Bảo hành 12 tháng (chữ trong ảnh bìa)",
+    "goi_y": "Trang ghi freeship=False; không dựng chữ này trong video hay caption."
+   },
+   {
+    "khong_nen": "Nói số phiên bản Bluetooth, số màu đèn, công suất 5W như cam kết",
+    "goi_y": "Chỉ nói 'Bluetooth', 'đèn nhiều màu', và cho xem demo thật."
+   },
+   {
+    "khong_nen": "Hứa dính chắc trên mọi điện thoại",
+    "goi_y": "Nói rõ cần điện thoại/ốp có vòng từ tính hoặc dán vòng kim loại."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giấy chứng nhận hợp quy/an toàn pin; trang ghi 'Tổ chức chịu trách nhiệm hàng hóa: 1' (chưa có thông tin thật); chưa có đánh giá khách.",
+  "danh_gia_luc": "2026-12-15T10:27:59+07:00"
+ }
 }
