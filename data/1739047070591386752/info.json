@@ -35,5 +35,65 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-16T11:26:50+07:00"
+ "cap_nhat_luc": "2026-12-16T11:27:03+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Thương hiệu Acer do shop tên AcerUniSound bán, giảm 52%, 0 đơn, dễ bị coi là vi phạm nhãn hiệu/hàng không rõ nguồn gốc.",
+   "khuyen_nghi": "Chỉ làm khi shop xuất được giấy ủy quyền/nguồn gốc của Acer. Video chỉ tả công dụng thấy được, không nói chính hãng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tiêu đề có chống nước, pin siêu dài, độ trễ thấp mà không chứng minh được trong video; chỉ nói theo shop ghi."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟠",
+    "nhan_xet": "Logo Acer trên sản phẩm và tên shop AcerUniSound, chưa thấy ủy quyền thương hiệu trên trang."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟠",
+    "nhan_xet": "Ảnh shop dùng chữ lỗi và ký tự Trung, giá gốc 560.000₫ giảm 52% còn 269.589₫ cho hàng mang tên Acer, có nguy cơ hàng nhái."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Tai nghe Bluetooth thông thường, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm trẻ em."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Thương hiệu Acer, shop AcerUniSound, 0 đơn, 0 đánh giá",
+    "rui_ro": "🟠",
+    "xu_ly": "Xin giấy ủy quyền hoặc hóa đơn nhập; không dùng từ chính hãng, không nhấn mạnh logo."
+   },
+   {
+    "van_de": "Giá gốc 560.000₫ giảm 52% có thể bị xem là so sánh giá không đúng",
+    "rui_ro": "🟠",
+    "xu_ly": "Không nhắc giá gốc/phần trăm giảm trong caption và lời thoại."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Chính hãng Acer, Acer phân phối",
+    "goi_y": "Gọi là tai nghe Acer OHR666 như ghi trên sản phẩm."
+   },
+   {
+    "khong_nen": "Chống nước, pin 35 giờ, độ trễ thấp (khi chưa kiểm)",
+    "goi_y": "Nói theo shop ghi hoặc bỏ qua, không demo té nước."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy giấy ủy quyền thương hiệu Acer, chứng nhận pin/IPX4 và nguồn gốc xuất xứ trên trang.",
+  "danh_gia_luc": "2026-12-16T11:27:03+07:00"
+ }
 }
