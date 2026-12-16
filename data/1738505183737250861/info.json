@@ -36,5 +36,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-16T11:17:02+07:00"
+ "cap_nhat_luc": "2026-12-16T11:17:06+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Sản phẩm liên quan an toàn trẻ em và điện; dễ vướng claim tuyệt đối (chống giật, an toàn tuyệt đối, chống cháy) và ảnh shop có trẻ em, logo NYOCAN.",
+   "khuyen_nghi": "Chỉ quay và nói thao tác thật (xoay mở, rút ra tự đóng, keo 3M); bỏ mọi câu cam kết an toàn, không quay trẻ em, không lộ logo NYOCAN."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Shop dùng 'an toàn tuyệt đối', 'chống cháy, chống nước', 'tương thích 99%' chưa có chứng nhận; không lặp lại các câu này."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop có logo NYOCAN không thuộc tên shop Gia Dụng Xanh68; không quay và không nhắc tên này."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Nắp nhựa trơn màu be, không có nhân vật hay bản quyền hình ảnh rõ ràng."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Phụ kiện điện dân dụng; thông số tổ chức chịu trách nhiệm hàng hóa trên trang chỉ ghi '1' (thiếu thông tin), không nói chính hãng."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Sản phẩm bảo vệ trẻ nhưng không được dùng hình ảnh trẻ em thao tác ổ điện hay hù dọa nguy hiểm điện giật."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "An toàn tuyệt đối / chống giật điện 100% / chống cháy chống nước",
+    "goi_y": "Nói 'nắp xoay ẩn, rút ra tự đóng lại, có keo 3M dán sẵn'."
+   },
+   {
+    "khong_nen": "Quay hoặc dựng cảnh trẻ em chạm ổ điện, tia sét hù dọa",
+    "goi_y": "Dùng đồ chơi và tay người lớn thao tác."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Không có chứng nhận chất lượng/an toàn điện của sản phẩm; tổ chức chịu trách nhiệm hàng hóa chỉ ghi '1'.",
+  "danh_gia_luc": "2026-12-16T11:17:06+07:00"
+ }
 }
