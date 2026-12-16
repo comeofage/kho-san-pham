@@ -35,5 +35,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-16T11:12:02+07:00"
+ "cap_nhat_luc": "2026-12-16T11:13:19+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Đồ chơi trẻ em có nhân vật hoạt hình không rõ bản quyền và chữ Trung trên bao bì, dễ vướng khiếu nại nếu claim sai.",
+   "khuyen_nghi": "Chỉ nêu đúng công năng thấy được (gạt cho quay, kẻ vở, móc ba lô), không nhắc tên nhân vật/game, không claim tác dụng tinh thần. Quay góc không lộ chữ Trung."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả shop nói 'giải tỏa căng thẳng' — không nên lặp lại, chỉ tả thao tác thấy được."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Chỉ có logo W nhỏ của shop trên hộp, không thấy thương hiệu lớn."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Nhân vật lính Q và chữ Trung trên hộp có thể là hình ảnh có bản quyền, chưa xác minh được nguồn."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Thước nhựa/đồ chơi, không thấy lưỡi sắc hay tính năng giống vũ khí; nhân vật cầm súng chỉ là hình in."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Bán cho trẻ em đi học; không có chứng nhận an toàn đồ chơi trên trang, không quay trẻ em, không ghi độ tuổi nếu shop chưa nêu."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Giải tỏa căng thẳng / trị stress / giúp tập trung (mô tả shop có ý này)",
+    "goi_y": "Nói 'nghịch giờ giải lao cho vui', 'gạt nhẹ là con quay xoay'"
+   },
+   {
+    "khong_nen": "Cam kết đúng màu / đúng nhân vật",
+    "goi_y": "Nói rõ màu gửi ngẫu nhiên"
+   },
+   {
+    "khong_nen": "Nhắc tên nhân vật game/anime hay thương hiệu",
+    "goi_y": "Gọi chung là 'nhân vật lính hoạt hình Q'"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không có thông số vật liệu, chứng nhận an toàn đồ chơi, độ tuổi khuyến nghị hay thương hiệu/nhà sản xuất; không xác minh được bản quyền nhân vật.",
+  "danh_gia_luc": "2026-12-16T11:13:19+07:00"
+ }
 }
