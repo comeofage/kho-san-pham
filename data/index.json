@@ -1,6 +1,96 @@
 {
- "cap_nhat_luc": "2026-12-16T11:09:55+07:00",
+ "cap_nhat_luc": "2026-12-16T11:10:35+07:00",
  "san_pham": [
+  {
+   "id": "tam-20261216111010366",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9aMtuq9w7F7-He6Zn/",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-16T11:10:10+07:00",
+   "cap_nhat_luc": "2026-12-16T11:10:10+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
+  {
+   "id": "tam-20261216110957997",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9aMtHPU6wLN-Zcwvn/",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-16T11:09:57+07:00",
+   "cap_nhat_luc": "2026-12-16T11:09:57+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
+  {
+   "id": "tam-20261216110944255",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9aMt5adCCxd-L6exL/",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-16T11:09:44+07:00",
+   "cap_nhat_luc": "2026-12-16T11:09:44+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
   {
    "id": "tam-20261216110920356",
    "uid": null,
