@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T15:01:17+07:00",
+ "cap_nhat_luc": "2026-12-16T15:22:47+07:00",
  "san_pham": [
   {
    "id": "tam-20261216135550549",
@@ -2127,7 +2127,7 @@
    "gia": "74.926₫",
    "shop": "Hearttex & Space7",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -2144,7 +2144,7 @@
    "the": [],
    "them_boi": "Linh",
    "them_luc": "2026-11-22T16:34:04+07:00",
-   "cap_nhat_luc": "2026-12-16T13:54:57+07:00",
+   "cap_nhat_luc": "2026-12-16T15:22:33+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
