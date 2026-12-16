@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T11:10:35+07:00",
+ "cap_nhat_luc": "2026-12-16T11:12:07+07:00",
  "san_pham": [
   {
    "id": "tam-20261216111010366",
@@ -125,11 +125,11 @@
    "id": "1737933370109036333",
    "uid": "1737933370109036333",
    "link": "https://vt.tiktok.com/ZS9aMtkGnC7KA-09x5A/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Thước con quay mới, đồ chơi thước treo tiện dụng",
+   "gia": "23.500₫",
+   "shop": "WangLiIei toys",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -146,9 +146,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:01+07:00",
-   "cap_nhat_luc": "2026-12-16T11:09:31+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-16T11:11:54+07:00",
+   "so_caption": 96,
+   "co_file01": true,
    "rui_ro": null
   },
   {
