@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-16T15:59:54+07:00",
+ "cap_nhat_luc": "2026-12-16T16:04:48+07:00",
  "san_pham": [
   {
    "id": "1738645793681081872",
    "uid": "1738645793681081872",
    "link": "https://vt.tiktok.com/ZS9ark9eSdHTV-D5Tc0/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bộ mô hình động cơ V8 Twin-Turbo - Mô hình cơ khí tương thích với Lego, quà tặng dành cho nam giới",
+   "gia": "77.635₫",
+   "shop": "NEXO TOYS1",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T13:55:50+07:00",
-   "cap_nhat_luc": "2026-12-16T15:59:33+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-16T16:04:25+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
