@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T11:14:14+07:00",
+ "cap_nhat_luc": "2026-12-16T11:17:18+07:00",
  "san_pham": [
   {
    "id": "1739047070591386752",
@@ -95,11 +95,11 @@
    "id": "1738505183737250861",
    "uid": "1738505183737250861",
    "link": "https://vt.tiktok.com/ZS9aMtDknGwJa-QyrOz/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Combo Nắp Đậy Ổ Điện Chống Giật An Toàn Cho Bé Tự Động Khóa Kèm Keo Dán",
+   "gia": "10.720₫",
+   "shop": "Gia Dụng Xanh68",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -116,9 +116,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:20+07:00",
-   "cap_nhat_luc": "2026-12-16T11:13:53+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-16T11:17:02+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
