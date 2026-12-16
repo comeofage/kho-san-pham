@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T11:17:18+07:00",
+ "cap_nhat_luc": "2026-12-16T11:20:54+07:00",
  "san_pham": [
   {
    "id": "1739047070591386752",
@@ -65,11 +65,11 @@
    "id": "1739007200085050496",
    "uid": "1739007200085050496",
    "link": "https://vt.tiktok.com/ZS9aMt5adCCxd-L6exL/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Tai nghe Bluetooth Acer801 - Thiết kế nhẹ, kết nối Bluetooth 6.0, âm thanh toàn cảnh ACS, âm thanh độ phân giải cao, chống nước và mồ hôi, thời lượng pin lâu dài, tai nghe nhét tai không dây",
+   "gia": "170.888₫",
+   "shop": "AcerUniSound",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -86,9 +86,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:44+07:00",
-   "cap_nhat_luc": "2026-12-16T11:13:57+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-16T11:20:37+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
@@ -116,10 +116,13 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:20+07:00",
-   "cap_nhat_luc": "2026-12-16T11:17:02+07:00",
+   "cap_nhat_luc": "2026-12-16T11:17:06+07:00",
    "so_caption": 100,
    "co_file01": true,
-   "rui_ro": null
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🟡"
+   }
   },
   {
    "id": "1737933370109036333",
