@@ -35,5 +35,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-16T16:04:25+07:00"
+ "cap_nhat_luc": "2026-12-16T16:04:45+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Tên trang dùng cụm \"tương thích Lego\" (rủi ro nhãn hiệu) và hộp ghi 6+ (liên quan trẻ em); hàng gửi từ nước ngoài 5–8 ngày.",
+   "khuyen_nghi": "Làm được nhưng không nhắc tên thương hiệu khác trong video/caption, không nhắm trẻ em, nói rõ thời gian giao."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ chơi lắp ráp, không có claim y tế hay hiệu quả."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên trang nhắc \"tương thích với Lego\"; chỉ nên gọi là mô hình lắp ráp, không dùng tên thương hiệu khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Kiểu dáng động cơ GTE/4G63T mô phỏng xe thật, thương hiệu NEXO; chưa có giấy tờ bản quyền trên trang."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Mảnh ghép nhựa, không thuộc nhóm hạn chế; mô tơ sạc điện (190.000₫) chưa rõ thông số pin."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Hộp có nhãn 6+ và mảnh nhỏ; nội dung nhắm người lớn mê xe, tránh hình ảnh trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói \"tương thích Lego\" hoặc nhắc tên thương hiệu khác",
+    "goi_y": "Gọi là mô hình động cơ lắp ráp, khối xếp hình."
+   },
+   {
+    "khong_nen": "Nói mô tơ sạc điện chạy được mô hình khi chưa thử thật",
+    "goi_y": "Chỉ quay và nói điều đã thử thật."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không có mô tả chữ, không ghi chất liệu, thông số pin mô tơ, giấy chứng nhận an toàn đồ chơi.",
+  "danh_gia_luc": "2026-12-16T16:04:45+07:00"
+ }
 }
