@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T14:04:40+07:00",
+ "cap_nhat_luc": "2026-12-16T15:01:17+07:00",
  "san_pham": [
   {
    "id": "tam-20261216135550549",
@@ -1440,7 +1440,7 @@
    "gia": "135.949₫",
    "shop": "Gumimall",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -1457,7 +1457,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-01T15:59:24+07:00",
-   "cap_nhat_luc": "2026-12-16T14:01:04+07:00",
+   "cap_nhat_luc": "2026-12-16T15:01:01+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
