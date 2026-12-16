@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T11:21:14+07:00",
+ "cap_nhat_luc": "2026-12-16T11:24:14+07:00",
  "san_pham": [
   {
    "id": "1739047070591386752",
@@ -35,11 +35,11 @@
    "id": "1739008227384853632",
    "uid": "1739008227384853632",
    "link": "https://vt.tiktok.com/ZS9aMtHPU6wLN-Zcwvn/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Tai nghe thể thao không dây Acer OHR660, âm thanh HiFi với hiệu ứng âm thanh không gian 3D, thiết kế đeo sau tai, thoải mái khi đeo khi vận động và không rơi ra, thời lượng pin bền lâu, chống nước và mồ hôi.",
+   "gia": "199.600₫",
+   "shop": "AcerUniSound",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +56,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:57+07:00",
-   "cap_nhat_luc": "2026-12-16T11:13:57+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-16T11:23:58+07:00",
+   "so_caption": 98,
+   "co_file01": true,
    "rui_ro": null
   },
   {
