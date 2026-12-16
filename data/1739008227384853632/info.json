@@ -35,5 +35,62 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-16T11:24:08+07:00"
+ "cap_nhat_luc": "2026-12-16T11:24:22+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Dễ vi phạm khi nhắc 'không gây hại cho tai', 'chính hãng Acer' hoặc con số pin/độ trễ mâu thuẫn giữa các ảnh shop.",
+   "khuyen_nghi": "Chỉ tả công năng quan sát được (đeo vòng tai, nhẹ, 3 màu), không hứa con số pin/độ trễ, không nói chính hãng; hỏi shop giấy uỷ quyền Acer trước khi đẩy mạnh."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả có 'không gây hại cho tai', 'không đau tai' mang sắc thái sức khoẻ; ảnh ghi pin 50h/12h/24h mâu thuẫn nhau."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Logo Acer trên sản phẩm, shop AcerUniSound chưa thấy dấu hiệu cửa hàng chính thức của Acer."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Không thấy dấu hiệu sao chép thiết kế đặc thù; chưa có thông tin chứng nhận."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Tai nghe Bluetooth thông thường, không thuộc nhóm hạn chế; cần có chứng nhận hợp quy thiết bị vô tuyến nếu platform yêu cầu."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm tới trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Không gây hại cho tai / không đau tai / bảo vệ thính lực",
+    "goi_y": "Chỉ nói 'thiết kế tai mở, không nhét vào ống tai'"
+   },
+   {
+    "khong_nen": "Chính hãng Acer / hàng hãng",
+    "goi_y": "Chỉ nói tên model Acer OHR660 như trên trang"
+   },
+   {
+    "khong_nen": "Pin 50 giờ / giảm độ trễ 42% / chất lượng âm thanh tăng 87%",
+    "goi_y": "Không nêu con số này, vì chưa kiểm chứng và các ảnh shop ghi mâu thuẫn"
+   },
+   {
+    "khong_nen": "Chống nước 100%",
+    "goi_y": "Chỉ nói 'chuẩn IPX5 theo thông tin shop'"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giấy uỷ quyền/chứng nhận hợp quy; sản phẩm mới đã bán 1, 0 đánh giá nên chưa có phản hồi người mua.",
+  "danh_gia_luc": "2026-12-16T11:24:22+07:00"
+ }
 }
