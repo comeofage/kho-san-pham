@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T11:09:31+07:00",
+ "cap_nhat_luc": "2026-12-16T11:09:55+07:00",
  "san_pham": [
   {
    "id": "tam-20261216110920356",
@@ -32,8 +32,8 @@
    "rui_ro": null
   },
   {
-   "id": "tam-20261216110901625",
-   "uid": null,
+   "id": "1737933370109036333",
+   "uid": "1737933370109036333",
    "link": "https://vt.tiktok.com/ZS9aMtkGnC7KA-09x5A/",
    "ten": "",
    "gia": "",
@@ -56,7 +56,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:01+07:00",
-   "cap_nhat_luc": "2026-12-16T11:09:01+07:00",
+   "cap_nhat_luc": "2026-12-16T11:09:31+07:00",
    "so_caption": 0,
    "co_file01": false,
    "rui_ro": null
