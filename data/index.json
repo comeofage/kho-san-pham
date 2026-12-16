@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T11:27:21+07:00",
+ "cap_nhat_luc": "2026-12-16T13:55:09+07:00",
  "san_pham": [
   {
    "id": "1739047070591386752",
@@ -2099,9 +2099,9 @@
    "anh_bia": "bia.jpg",
    "trang_thai": "da_quay",
    "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Nhân",
+    "luc": "2026-12-16T13:54:57+07:00"
    },
    "da_quay_review": {
     "xong": true,
@@ -2114,7 +2114,7 @@
    "the": [],
    "them_boi": "Linh",
    "them_luc": "2026-11-22T16:34:04+07:00",
-   "cap_nhat_luc": "2026-12-10T14:03:57+07:00",
+   "cap_nhat_luc": "2026-12-16T13:54:57+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
