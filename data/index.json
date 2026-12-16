@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-16T11:24:43+07:00",
+ "cap_nhat_luc": "2026-12-16T11:27:03+07:00",
  "san_pham": [
   {
    "id": "1739047070591386752",
    "uid": "1739047070591386752",
    "link": "https://vt.tiktok.com/ZS9aMtuq9w7F7-He6Zn/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Tai nghe Bluetooth đeo đầu Acer 666 – Bluetooth 6.0, có thể gập và xoay; âm thanh bao quanh toàn cảnh; trường âm thanh 3D; vỏ bọc da protein mềm mại; không gây áp lực khi đeo lâu; thời lượng pin siêu dài; chống nước, chống mồ hôi; độ trễ thấp.",
+   "gia": "269.589₫",
+   "shop": "AcerUniSound",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:10:10+07:00",
-   "cap_nhat_luc": "2026-12-16T11:13:59+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-16T11:26:50+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
