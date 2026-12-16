@@ -36,5 +36,60 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-16T11:20:37+07:00"
+ "cap_nhat_luc": "2026-12-16T11:20:59+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Thương hiệu Acer do gian hàng AcerUniSound bán, chưa xác minh được quyền bán; tài liệu chứng nhận chưa thấy trên trang.",
+   "khuyen_nghi": "Chỉ làm nếu kiểm tra được giấy uỷ quyền/nguồn hàng; nội dung bám đúng thông số trên trang, không dùng từ chính hãng, không nêu giá."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Các claim khử ồn AI, IPX5, pin 24 giờ là của shop; chỉ nêu những gì shot chứng minh được, không hứa số dB hay thời gian sạc."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟠",
+    "nhan_xet": "Sản phẩm gắn thương hiệu Acer, shop tên AcerUniSound, chưa rõ có uỷ quyền của chủ nhãn hiệu."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟠",
+    "nhan_xet": "Giá 170.888₫ so với giá gốc 420.000₫ và chưa có đánh giá, cần cảnh giác nguy cơ hàng không phải của hãng."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Tai nghe Bluetooth thông thường, không thuộc nhóm bị hạn chế bán."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm trẻ em, không có người mẫu trẻ em trong ảnh."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Thương hiệu Acer bán bởi AcerUniSound, đã bán 4, 0 đánh giá, giảm 59%",
+    "rui_ro": "🟠",
+    "xu_ly": "Xin giấy uỷ quyền/hoá đơn nhập hàng từ shop trước khi đăng; không dùng chữ chính hãng trong caption/voice."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Chính hãng Acer, bảo hành hãng, rẻ nhất, giảm 59%",
+    "goi_y": "Nói tính năng nhìn thấy được: nhẹ, ghép Bluetooth khi mở hộp, xịt nước thử IPX5."
+   },
+   {
+    "khong_nen": "Chống nước tuyệt đối, ngâm được, khử ồn hoàn toàn, dùng bảo vệ thính giác",
+    "goi_y": "Nói chống nước IPX5 chống tia nước/mồ hôi, không ngâm."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giấy uỷ quyền thương hiệu Acer, chưa có đánh giá khách hàng (đã bán 4).",
+  "danh_gia_luc": "2026-12-16T11:20:59+07:00"
+ }
 }
