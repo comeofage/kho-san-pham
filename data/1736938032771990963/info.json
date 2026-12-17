@@ -19,14 +19,14 @@
   "luc": "2026-12-17T14:54:51+07:00"
  },
  "da_quay_review": {
-  "xong": false,
-  "boi": "",
-  "luc": ""
+  "xong": true,
+  "boi": "Nhân",
+  "luc": "2026-12-17T14:54:54+07:00"
  },
  "da_lam_video": {
   "xong": false,
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-17T14:54:51+07:00"
+ "cap_nhat_luc": "2026-12-17T14:54:54+07:00"
 }
