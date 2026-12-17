@@ -1,10 +1,10 @@
 {
- "cap_nhat_luc": "2026-12-17T20:55:16+07:00",
+ "cap_nhat_luc": "2026-12-17T20:56:59+07:00",
  "san_pham": [
   {
-   "id": "1737956649917908758",
-   "uid": "1737956649917908758",
-   "link": "https://vt.tiktok.com/ZS9aDJj9fHh8F-fcqKQ/",
+   "id": "tam-20261217205515441",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9aDJBLBmx2N-iArFZ/",
    "ten": "",
    "gia": "",
    "shop": "",
@@ -25,10 +25,40 @@
    "ngung_dang": false,
    "the": [],
    "them_boi": "Nhân",
-   "them_luc": "2026-12-17T20:54:37+07:00",
-   "cap_nhat_luc": "2026-12-17T20:54:58+07:00",
+   "them_luc": "2026-12-17T20:55:15+07:00",
+   "cap_nhat_luc": "2026-12-17T20:55:15+07:00",
    "so_caption": 0,
    "co_file01": false,
+   "rui_ro": null
+  },
+  {
+   "id": "1737956649917908758",
+   "uid": "1737956649917908758",
+   "link": "https://vt.tiktok.com/ZS9aDJj9fHh8F-fcqKQ/",
+   "ten": "Một thước kẻ sáng tạo dài 20 cm hình dáng như chiếc IPhone, với bề mặt nhám đẹp; phù hợp để học sinh đo lường và kiểm tra; thước kẻ thẳng; món đồ văn phòng phẩm dễ thương.",
+   "gia": "21.000₫",
+   "shop": "BILUO",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-17T20:54:37+07:00",
+   "cap_nhat_luc": "2026-12-17T20:56:29+07:00",
+   "so_caption": 0,
+   "co_file01": true,
    "rui_ro": null
   },
   {
