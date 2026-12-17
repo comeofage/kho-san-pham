@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-17T13:29:27+07:00",
+ "cap_nhat_luc": "2026-12-17T13:31:45+07:00",
  "san_pham": [
   {
-   "id": "tam-20261217132910054",
-   "uid": null,
+   "id": "1733943540984284605",
+   "uid": "1733943540984284605",
    "link": "https://vt.tiktok.com/ZS9aS4pqhdLGb-aGy2m/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bộ thẻ học thông minh Flashcard Glenndoman, đồ chơi giáo dục sớm Annambooks tặng video tráo thẻ tiếng Anh & tiếng Trung",
+   "gia": "150.000₫",
+   "shop": "Annambooks.vn",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-17T13:29:10+07:00",
-   "cap_nhat_luc": "2026-12-17T13:29:10+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-17T13:31:27+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
