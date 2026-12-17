@@ -30,11 +30,21 @@
   "luc": "2026-11-17T15:16:45+07:00"
  },
  "da_lam_video": {
-  "xong": false,
-  "so_video": 0,
-  "luc": ""
+  "xong": true,
+  "so_video": 18,
+  "luc": "2026-12-17T12:05:44+07:00",
+  "poster": [
+   {
+    "folder": 455,
+    "so_video": 18,
+    "duong_dan": "E:/oneshottramcanh/daugoiheger-1737128468075546450/output_poster",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 455,
+  "duong_dan": "E:/oneshottramcanh/daugoiheger-1737128468075546450/output_poster"
  },
- "cap_nhat_luc": "2026-11-17T15:16:45+07:00",
+ "cap_nhat_luc": "2026-12-17T12:05:44+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
