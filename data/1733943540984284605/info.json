@@ -35,5 +35,69 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-17T13:31:27+07:00"
+ "cap_nhat_luc": "2026-12-17T13:31:41+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Mô tả shop có claim tăng IQ, kích hoạt não phải, trẻ học nhanh; đồ dùng cho trẻ em.",
+   "khuyen_nghi": "Chỉ quay và nói về thẻ hình thật, khổ A5, tập thơ kèm, cách dùng; tuyệt đối không nhắc IQ, não, kết quả học của trẻ."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🔴",
+    "nhan_xet": "Mô tả có 'tăng chỉ số IQ', 'kích hoạt não phải', 'học mọi thứ chỉ với 3-5 phút một ngày' là claim hiệu quả phát triển không có bằng chứng."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên và hộp có 'Glenn Doman', 'Shichida' là tên phương pháp; shop không nêu giấy phép dùng tên."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Hình động vật/quả trên thẻ và nội dung video/sách nói đi kèm chưa rõ nguồn bản quyền."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Thẻ giấy giáo dục, không thuộc nhóm hạn chế; xuất xứ Việt Nam, có tên tổ chức chịu trách nhiệm."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟠",
+    "nhan_xet": "Dành cho bé 0–6 tuổi; không quay trẻ thật, không đưa lời hứa về phát triển trí tuệ."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim 'tăng IQ', 'não phải', 'học nhanh' trong mô tả",
+    "rui_ro": "🔴",
+    "xu_ly": "Không đọc, không đưa vào lời thoại/chữ dựng/caption; chỉ mô tả vật thật."
+   },
+   {
+    "van_de": "Đồ dùng cho trẻ nhỏ",
+    "rui_ro": "🟠",
+    "xu_ly": "Chỉ quay tay người lớn và sản phẩm, không quay mặt trẻ."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Tăng IQ, kích hoạt não phải, giúp con ghi nhớ vượt trội",
+    "goi_y": "Nói 'thẻ A5 hình thật, chữ to có phiên âm, mỗi chủ đề 10 thẻ'."
+   },
+   {
+    "khong_nen": "Học mọi thứ chỉ 3-5 phút một ngày",
+    "goi_y": "Nói 'bố mẹ cầm thẻ chỉ cho con xem từng hình'."
+   },
+   {
+    "khong_nen": "Chuẩn/chính hãng Glenn Doman",
+    "goi_y": "Chỉ nêu tên bộ thẻ như trên hộp, không khẳng định chuẩn hay chính hãng."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giấy phép dùng tên Glenn Doman/Shichida, chưa rõ nguồn bản quyền hình ảnh và video đi kèm.",
+  "danh_gia_luc": "2026-12-17T13:31:41+07:00"
+ }
 }
