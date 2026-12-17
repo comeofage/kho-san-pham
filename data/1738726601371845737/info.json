@@ -35,5 +35,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-17T21:00:31+07:00"
+ "cap_nhat_luc": "2026-12-17T21:00:44+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Đồ chơi trẻ em nhập từ nước ngoài, tên có chữ khó hiểu và claim 'AI', 'biết nói' chưa kiểm chứng; kiểu dáng giống robot hình người thương mại.",
+   "khuyen_nghi": "Test thực tế trước khi quay, chỉ nói điều robot làm được, không dùng 'AI/thông minh', không nêu thương hiệu robot khác."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên có 'AI', 'biến hình', 'biết nói Anh yêu em' — cần quay đúng thực tế, không hứa tương tác thông minh."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Thương hiệu Mingmiu của shop; chữ 'tôn nhận' trong tên không rõ nghĩa, không dùng trong nội dung."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Dáng robot hình người xám bạc có thể gần với mô hình robot thương mại; thiếu thông tin về nguồn thiết kế."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ chơi nhựa, không thuộc nhóm hạn chế; cần pin (mô tả không nói rõ)."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Gắn 'quà tặng cho bé trai' — đồ chơi trẻ em cần giấy tờ an toàn đồ chơi; trang không nêu độ tuổi, cảnh báo, chứng nhận."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói robot 'AI', 'thông minh', 'trò chuyện được' khi chỉ phát câu thu sẵn",
+    "goi_y": "Chỉ nói 'có âm thanh và đèn', thu tiếng thật như quay được"
+   },
+   {
+    "khong_nen": "Nói an toàn tuyệt đối cho trẻ nhỏ hoặc gắn độ tuổi cụ thể",
+    "goi_y": "Chỉ nói 'quà cho bạn nhỏ thích robot', không nêu độ tuổi nếu shop không ghi"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa rõ độ tuổi khuyến nghị, chứng nhận an toàn đồ chơi, loại pin, cách kích hoạt âm thanh; kích thước mâu thuẫn (22 cm mô tả, 25.5 cm ảnh hộp).",
+  "danh_gia_luc": "2026-12-17T21:00:44+07:00"
+ }
 }
