@@ -28,5 +28,69 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-17T14:54:54+07:00"
+ "cap_nhat_luc": "2026-12-17T14:54:55+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Bìa gói in nhân vật hoạt hình có bản quyền (Hello Kitty, My Melody, Kuromi, Pochacco...) nhưng hàng từ shop Yiwu, không thấy giấy phép; sản phẩm dành cho trẻ em có chữ 'an toàn, không độc hại' không kèm chứng nhận.",
+   "khuyen_nghi": "Chỉ làm khi chấp nhận rủi ro IPR ở cấp listing; video quay tập trung vào móng và cách dán, không đọc tên nhân vật hay hãng, không dùng claim an toàn/không độc hại, không quay trẻ em."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop ghi 'an toàn, không độc hại', 'không mùi', 'thân thiện môi trường' mà không có chứng nhận trong dữ liệu; không được lặp lại các claim này."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🔴",
+    "nhan_xet": "Tên và hình nhân vật in rõ trên bìa gói (HELLO KITTY, HELLO MELODY, HELLO KUROMI, Pochacco), là nhãn hiệu có chủ."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🔴",
+    "nhan_xet": "Họa tiết nhân vật có bản quyền in trên móng và bìa, xuất xứ Trung Quốc (Yiwu), không thấy dấu hiệu được cấp phép; dễ bị báo vi phạm."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Mỹ phẩm/phụ kiện móng dùng cho trẻ em, keo dán tiếp xúc da; thiếu thông tin thành phần keo và nhãn tiếng Việt."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟠",
+    "nhan_xet": "Sản phẩm cho bé gái; ảnh shop có bé gái làm mẫu, nội dung video không được quay hay nhắm tới trẻ em dùng thử, không hứa an toàn cho da bé."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Nhân vật có bản quyền in trên bìa và móng",
+    "rui_ro": "🔴",
+    "xu_ly": "Quay góc macro vào móng, không để tên nhân vật đọc rõ, không nhắc tên nhân vật hay hãng trong caption, voice, chữ dựng."
+   },
+   {
+    "van_de": "Sản phẩm cho trẻ em kèm keo dán",
+    "rui_ro": "🟠",
+    "xu_ly": "Không quay trẻ em, không claim an toàn/không độc hại/không mùi; nói rõ 'dán lên ngón, tháo ra khi không dùng' đúng mô tả shop."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "An toàn, không độc hại, không mùi, thân thiện môi trường",
+    "goi_y": "Chỉ tả điều nhìn thấy: họa tiết nổi, có keo thạch ở mặt sau, kèm dụng cụ dán."
+   },
+   {
+    "khong_nen": "Nhắc tên nhân vật (Hello Kitty, Kuromi, My Melody...) hoặc nói hàng 'chính hãng'",
+    "goi_y": "Gọi chung là 'móng dán hoạt hình', 'mẫu hồng, mẫu đen, mẫu xanh'."
+   },
+   {
+    "khong_nen": "Hứa bám lâu, không đau, không hại móng",
+    "goi_y": "Chỉ quay cảnh dán và tháo, không kết luận về độ bền."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Không có giấy phép bản quyền nhân vật, thành phần keo thạch, chứng nhận an toàn đồ chơi/mỹ phẩm trẻ em, độ tuổi khuyến nghị.",
+  "danh_gia_luc": "2026-12-17T14:54:55+07:00"
+ }
 }
