@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-17T20:57:51+07:00",
+ "cap_nhat_luc": "2026-12-17T21:00:45+07:00",
  "san_pham": [
   {
-   "id": "tam-20261217205515441",
-   "uid": null,
+   "id": "1738726601371845737",
+   "uid": "1738726601371845737",
    "link": "https://vt.tiktok.com/ZS9aDJBLBmx2N-iArFZ/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Đồ chơi robot Ming Miu AI “tôn nhận”, có âm thanh và ánh sáng, có thể biến hình, biết nói “Anh yêu em”; mô hình trang trí bàn làm việc, quà tặng cho bé trai",
+   "gia": "83.300₫",
+   "shop": "MingMiu",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-17T20:55:15+07:00",
-   "cap_nhat_luc": "2026-12-17T20:55:15+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-17T21:00:31+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
