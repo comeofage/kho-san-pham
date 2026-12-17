@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-17T14:51:37+07:00",
+ "cap_nhat_luc": "2026-12-17T14:54:29+07:00",
  "san_pham": [
   {
    "id": "1736938032771990963",
    "uid": "1736938032771990963",
    "link": "1736938032771990963",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bộ Móng Tay Giả Hoạt Hình Cho Bé Gái Dễ Thương Tháo Rời Nail Art Nhiều Mẫu Màu Sắc Tươi Sáng Phù Hợp Đi Chơi Chụp Ảnh Sinh Nhật Hóa Trang",
+   "gia": "19.315₫",
+   "shop": "ST Stationery Office Supplies",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-17T14:51:26+07:00",
-   "cap_nhat_luc": "2026-12-17T14:51:26+07:00",
+   "cap_nhat_luc": "2026-12-17T14:54:16+07:00",
    "so_caption": 0,
-   "co_file01": false,
+   "co_file01": true,
    "rui_ro": null
   },
   {
