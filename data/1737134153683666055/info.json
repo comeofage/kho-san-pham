@@ -35,5 +35,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-18T16:33:39+07:00"
+ "cap_nhat_luc": "2026-12-18T16:33:59+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Đồ chơi trẻ em có nam châm và chi tiết nhỏ; ảnh shop có trẻ em và dòng \"an toàn cho bé\"; chưa thấy chứng nhận/kiểm định trong dữ liệu trang.",
+   "khuyen_nghi": "Làm được nếu không quay trẻ em, không nói 'an toàn tuyệt đối/không độc', chỉ tả cách chơi và kích thước; nhắc người lớn giám sát bé theo khuyến cáo độ tuổi 3–6."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả có 'luyện sự tập trung và thao tác tay', không nên nói như cam kết phát triển/điều trị cho bé."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Fungus (brand 'FUNGUS so good'), tổ chức chịu trách nhiệm tại Hà Nội, không thấy thương hiệu lớn bị mạo."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Cá/máy dạng hình khối đơn giản, không thấy nhân vật bản quyền trong ảnh."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ chơi thông thường, không thuộc nhóm cấm; có nam châm nhỏ và cá nhỏ cần lưu ý an toàn."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Đối tượng 3–6 tuổi; nội dung không được quay trẻ em hay hướng dẫn trẻ tự chơi không giám sát; chưa rõ chứng nhận an toàn đồ chơi."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "An toàn tuyệt đối, không độc, đạt chuẩn quốc tế cho bé",
+    "goi_y": "Chỉ nói chất liệu nhựa ABS theo mô tả shop và khuyến cáo độ tuổi 3–6, cần người lớn bên cạnh."
+   },
+   {
+    "khong_nen": "Giúp bé phát triển trí tuệ/chữa hiếu động",
+    "goi_y": "Nói 'bé vừa chơi vừa tập thao tác khéo tay' như mô tả shop, không hứa kết quả."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có chứng nhận/kiểm định an toàn đồ chơi, chưa thấy cảnh báo chi tiết nhỏ trên mô tả trang (chỉ thấy ô cảnh báo nhỏ trên vỉ trong ảnh).",
+  "danh_gia_luc": "2026-12-18T16:33:59+07:00"
+ }
 }
