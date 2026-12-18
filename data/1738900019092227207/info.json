@@ -34,5 +34,65 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-18T16:41:44+07:00"
+ "cap_nhat_luc": "2026-12-18T16:41:49+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Hình dán nhân vật có bản quyền trên thân máy (ảnh shop và thông số ghi Disney, DC, hoạt hình Nhật) và đồ chơi trẻ em dùng pin dễ bị gỡ/khiếu nại.",
+   "khuyen_nghi": "Chỉ làm khi quay không nhấn mạnh tên nhân vật; không claim phát triển trẻ; kiểm tra pin kèm và chứng nhận an toàn đồ chơi trước khi đăng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Thông số ghi 'Sự phát triển của trẻ, Tăng cường cơ' — không được lặp lại claim này, chỉ nói bóp cò ra bong bóng và đèn LED."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🔴",
+    "nhan_xet": "Hình dán trên máy là nhân vật hoạt hình có bản quyền, thông số ghi Disney/DC/Nhật; không rõ shop có giấy phép."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🔴",
+    "nhan_xet": "Nguy cơ bị báo cáo vi phạm bản quyền hình ảnh nhân vật; thương hiệu shop 'FUNGUS so good' chưa thấy giấy uỷ quyền nhân vật."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Đồ chơi dùng pin, xà phòng; thông số ghi 'Pin trong sản phẩm: Không' nhưng tiêu đề ghi tặng pin — dễ sai mô tả."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟠",
+    "nhan_xet": "Đồ chơi cho bé, mô tả nhắc bé dưới 3 tuổi cần người lớn trông nhưng mục 'Cảnh báo tuổi' ghi Không; chưa thấy chứng nhận an toàn đồ chơi."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Nhân vật có bản quyền trên thân máy",
+    "rui_ro": "🔴",
+    "xu_ly": "Quay cận hình dán không nêu tên nhân vật, không dùng chữ tên nhân vật; đổi sang màu/kiểu dáng khi nói."
+   },
+   {
+    "van_de": "Đồ chơi trẻ em, cảnh báo tuổi không nhất quán",
+    "rui_ro": "🟠",
+    "xu_ly": "Không quay trẻ em; ghi 'người lớn ở cạnh khi chơi'; xin shop chứng nhận an toàn đồ chơi."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Giúp phát triển trí não, tăng cường cơ cho bé",
+    "goi_y": "Chỉ nói 'bóp cò là bong bóng bay ra, đèn LED xanh dương'."
+   },
+   {
+    "khong_nen": "Tặng pin (nếu hàng không kèm pin)",
+    "goi_y": "Kiểm tra hộp trước; không có pin thì chỉ nói 'dùng 4 pin AA'."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa thấy giấy uỷ quyền nhân vật, chứng nhận an toàn đồ chơi và chính sách đổi trả của shop; chưa kiểm tra hàng thật.",
+  "danh_gia_luc": "2026-12-18T16:41:49+07:00"
+ }
 }
