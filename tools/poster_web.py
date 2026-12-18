@@ -43,7 +43,7 @@ BANG_TOI_DA = 50
 GIU_KET_QUA = 15 * 60
 BODY_TOI_DA = 256 * 1024
 XA_TOI_DA = 1024 * 1024                         # body bị từ chối nhưng ≤ mức này thì đọc bỏ (client nhận được mã lỗi)
-TRA_TOI_DA = 4 * 1024 * 1024
+TRA_TOI_DA = 16 * 1024 * 1024
 NHAT_KY_TOI_DA = 5 * 1024 * 1024
 XOAY_CHO = (0.05, 0.1, 0.2)                     # giây chờ trước mỗi lần thử lại đổi tên nhật ký (NTFS khoá)
 XOAY_NGHI = 60.0                                # đổi tên hỏng hẳn → không thử lại trong chừng này giây
@@ -432,7 +432,7 @@ def _goi_mot_lan(method: str, pq: str, body: bytes | None, token: str, port: int
                 phan.append(c)
                 tong += len(c)
                 if tong > TRA_TOI_DA:
-                    return 502, {"loi": "Phản hồi Poster V2 quá 4 MB"}
+                    return 502, {"loi": "Phản hồi Poster V2 quá 16 MB"}
             if het_han.is_set():  # bị cắt giữa chừng mà read1 trả rỗng (EOF giả)
                 return 504, {"loi": _cau_qua_gio(method, han)}
         except (TimeoutError, socket.timeout):
