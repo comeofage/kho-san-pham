@@ -1,10 +1,10 @@
 {
- "cap_nhat_luc": "2026-12-18T09:59:36+07:00",
+ "cap_nhat_luc": "2026-12-18T10:32:25+07:00",
  "san_pham": [
   {
-   "id": "tam-20261218095925737",
-   "uid": null,
-   "link": "https://vt.tiktok.com/ZS9ayfER7XsPj-OxfbK/",
+   "id": "1736772272281519652",
+   "uid": "1736772272281519652",
+   "link": "https://shop.tiktok.com/vn/pdp/1736772272281519652",
    "ten": "",
    "gia": "",
    "shop": "",
@@ -24,9 +24,9 @@
    "can_dang": false,
    "ngung_dang": false,
    "the": [],
-   "them_boi": "Nhân",
-   "them_luc": "2026-12-18T09:59:25+07:00",
-   "cap_nhat_luc": "2026-12-18T09:59:25+07:00",
+   "them_boi": "máy nhà",
+   "them_luc": "2026-12-18T10:32:07+07:00",
+   "cap_nhat_luc": "2026-12-18T10:32:07+07:00",
    "so_caption": 0,
    "co_file01": false,
    "rui_ro": null
@@ -977,7 +977,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-13T16:25:53+07:00",
-   "cap_nhat_luc": "2026-12-13T16:29:20+07:00",
+   "cap_nhat_luc": "2026-12-18T09:59:30+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
