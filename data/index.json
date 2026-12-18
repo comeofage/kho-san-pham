@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-18T16:38:38+07:00",
+ "cap_nhat_luc": "2026-12-18T16:42:01+07:00",
  "san_pham": [
   {
    "id": "1738836098174190804",
@@ -26,20 +26,23 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-18T16:29:40+07:00",
-   "cap_nhat_luc": "2026-12-18T16:38:13+07:00",
+   "cap_nhat_luc": "2026-12-18T16:38:30+07:00",
    "so_caption": 100,
    "co_file01": true,
-   "rui_ro": null
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🟡"
+   }
   },
   {
    "id": "1738900019092227207",
    "uid": "1738900019092227207",
    "link": "https://vt.tiktok.com/ZS9af4dHR1ktJ-vklQ1/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "[Tặng Pin] Máy Thổi Bong Bóng Có Đèn LED Cho Bé, Bóp Cò Ra Bong Bóng Liên Tục, Kèm Bình + Gói Xà Phòng Pha",
+   "gia": "79.000₫",
+   "shop": "FUNGUSVN",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +59,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-18T16:29:18+07:00",
-   "cap_nhat_luc": "2026-12-18T16:34:12+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-18T16:41:44+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
