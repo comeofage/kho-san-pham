@@ -34,5 +34,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-18T16:38:13+07:00"
+ "cap_nhat_luc": "2026-12-18T16:38:30+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Sách văn khấn/cầu tài lộc/giải hạn và đồng xu âm dương dễ bị xem là nội dung mê tín nếu video hứa hẹn kết quả tâm linh.",
+   "khuyen_nghi": "Chỉ mô tả sách có bài khấn gì, trình bày ra sao, dùng làm quà biếu; không hứa tài lộc, may mắn, hóa giải. Kiểm tra đồng xu thật khi nhận hàng trước khi nhắc 'tặng kèm'."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tiêu đề ảnh có 'Cầu tài lộc', 'cầu an, giải hạn'; không được nói khấn theo sách sẽ có tài lộc/hết hạn."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Bìa và ảnh có logo Nhà xuất bản Văn học, 'Thanh Bình', 'Tiệm Sách Nhà Ún'; chỉ quay sách thật, không dùng lại ảnh render của shop."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Thông số ghi tổ chức chịu trách nhiệm hàng hóa là 'Không có'; chưa kiểm chứng nguồn xuất bản và quyền phát hành của sách."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Xuất bản phẩm và vật phẩm tín ngưỡng (đồng xu âm dương) có thể bị rà soát; không đề cập bói toán, phong thủy hứa hẹn."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Sản phẩm hướng tới người lớn, không liên quan trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Khấn theo sách sẽ được tài lộc, may mắn, giải hạn, hóa giải vận xui",
+    "goi_y": "Nói sách tổng hợp bài khấn cho từng dịp lễ, có hướng dẫn đồ cần sắm và lưu ý."
+   },
+   {
+    "khong_nen": "Đồng xu âm dương mang lại may mắn / phong thủy",
+    "goi_y": "Chỉ nói shop ghi kèm 2 đồng xu âm dương, sau khi đã kiểm tra hàng thật."
+   },
+   {
+    "khong_nen": "Giảm 71% / giá gốc 200.000₫ trong caption",
+    "goi_y": "Không đưa giá, khuyến mãi vào caption; nếu nhắc giá chỉ ở lời/chữ dựng video."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có review chữ của khách (9 đánh giá); chưa rõ giấy phép xuất bản của lô sách; mô tả trang bị cắt ở giữa mục 2; chưa xác nhận đồng xu có trong hàng thật.",
+  "danh_gia_luc": "2026-12-18T16:38:30+07:00"
+ }
 }
