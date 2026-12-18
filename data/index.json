@@ -1,6 +1,36 @@
 {
- "cap_nhat_luc": "2026-12-18T16:29:51+07:00",
+ "cap_nhat_luc": "2026-12-18T16:33:54+07:00",
  "san_pham": [
+  {
+   "id": "tam-20261218162940922",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9af48TVGc4e-Yuq16/",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-18T16:29:40+07:00",
+   "cap_nhat_luc": "2026-12-18T16:29:40+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
   {
    "id": "tam-20261218162918825",
    "uid": null,
@@ -35,11 +65,11 @@
    "id": "1737134153683666055",
    "uid": "1737134153683666055",
    "link": "https://vt.tiktok.com/ZS9afXoo2ff41-WQDHM/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "[Fungus] Đồ Chơi Câu Cá Mini Chạy Cót Cho Bé 3–6 Tuổi, 5 Cá Nam Châm, Nhỏ Gọn Không Cần Pin",
+   "gia": "38.000₫",
+   "shop": "FUNGUSVN",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +86,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-18T16:29:04+07:00",
-   "cap_nhat_luc": "2026-12-18T16:29:24+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-18T16:33:39+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
