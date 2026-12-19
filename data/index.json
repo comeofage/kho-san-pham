@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T16:37:59+07:00",
+ "cap_nhat_luc": "2026-12-19T16:40:03+07:00",
  "san_pham": [
   {
    "id": "tam-20261219163428323",
@@ -95,11 +95,11 @@
    "id": "1737679484003648644",
    "uid": "1737679484003648644",
    "link": "https://vt.tiktok.com/ZS9audvJdgcgk-DwiR1/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Móc khóa đồng hồ điện tử mini hình móng mèo, hiển thị thời gian kỹ thuật số, kèm móc carabiner; mặt treo hình móng mèo dễ thương, trang trí túi xách và balo; quà tặng cho các cô gái, thiếu niên và phụ nữ",
+   "gia": "18.830₫",
+   "shop": "Hairacc",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -116,9 +116,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T16:29:43+07:00",
-   "cap_nhat_luc": "2026-12-19T16:34:40+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-19T16:39:49+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
