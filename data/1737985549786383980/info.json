@@ -36,5 +36,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-19T16:43:00+07:00"
+ "cap_nhat_luc": "2026-12-19T16:43:12+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Hình dáng mô phỏng một nhân vật mèo nổi tiếng trên mạng (nguy cơ IP) và shop nhỏ giao hàng từ nước ngoài 14–15 ngày.",
+   "khuyen_nghi": "Chỉ nói đặc điểm nhìn thấy (28cm, khung uốn dáng, 2 mẫu), không nhắc tên nhân vật/meme. Không hứa thời gian giao."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ sưu tầm/trang trí, không có claim y tế hay công dụng đặc biệt."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Không thấy logo/nhãn hiệu trên ảnh hay tên sản phẩm."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Dáng mèo vest/đốm đen mô phỏng hình mèo nổi tiếng trên mạng; chưa xác định được chủ sở hữu nên cần tránh nhắc tên nhân vật."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ chơi bông, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Tiêu đề ghi quà cho trẻ em; trang chỉ ghi chủ đề sưu tầm/trang trí, không thấy chứng nhận an toàn đồ chơi, nên không quay trẻ em và không hứa an toàn cho trẻ nhỏ."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói \"an toàn cho trẻ nhỏ\" hoặc nhắc tên nhân vật/meme mèo nổi tiếng",
+    "goi_y": "Tả đặc điểm nhìn thấy: cao 28cm, khung bên trong uốn dáng, hai mẫu vest và đốm bò sữa"
+   },
+   {
+    "khong_nen": "Hứa thời gian giao hoặc freeship",
+    "goi_y": "Không nhắc thời gian giao; trang ghi gửi từ nước ngoài 14–15 ngày, không freeship"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có hàng thật để kiểm khung bên trong; shop 3.2 điểm, 7 đánh giá; không rõ chứng nhận an toàn đồ chơi.",
+  "danh_gia_luc": "2026-12-19T16:43:12+07:00"
+ }
 }
