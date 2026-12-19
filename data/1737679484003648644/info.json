@@ -36,5 +36,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-19T16:39:49+07:00"
+ "cap_nhat_luc": "2026-12-19T16:40:03+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Phụ kiện thời trang ít nhạy cảm, nhưng chưa rõ pin/cách bật số, hàng gửi overseas, phân loại Kiểu 5 lệch sản phẩm.",
+   "khuyen_nghi": "Thử máy thật trước khi quay, không claim chống nước/pin/độ chính xác giờ, không nêu giá; quay đúng Kiểu 1–4 hoặc combo."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Chỉ nói móc khoá có mặt số hiển thị giờ, không hứa chống nước, độ bền pin hay chính xác nếu chưa thử."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Chữ trên mặt là 'Good luck' kèm cỏ bốn lá, không thấy thương hiệu nổi tiếng; hình mèo vẽ chung chung."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Kiểu móng mèo/kawaii phổ biến, chưa thấy nhân vật bản quyền; kiểm lại hình mèo cartoon trên ảnh shop, không dùng ảnh người mẫu của shop."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Phụ kiện thời trang/móc khoá, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả nhắm 'thiếu niên' và có pin nhỏ trong đồng hồ; không đưa trẻ em vào video, không nhắm đối tượng dưới 13 tuổi."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Chống nước, pin bền, giờ chính xác tuyệt đối, chính hãng, 100% hài lòng",
+    "goi_y": "Chỉ tả điều nhìn thấy: mặt số hiển thị giờ, móng mèo pastel, kẹp carabiner."
+   },
+   {
+    "khong_nen": "Nêu giá 18.830₫/khuyến mãi 30%",
+    "goi_y": "Để giá ở giỏ hàng, dùng chữ 'xem giỏ hàng góc trái'."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa rõ loại pin, cách bật hiển thị, chống nước, chất liệu cụ thể phần móng; Kiểu 5 (18.830₫) có phải đồng hồ không.",
+  "danh_gia_luc": "2026-12-19T16:40:03+07:00"
+ }
 }
