@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T18:49:18+07:00",
+ "cap_nhat_luc": "2026-12-19T18:54:10+07:00",
  "san_pham": [
   {
    "id": "1738774931132810849",
@@ -426,7 +426,7 @@
    "gia": "21.000₫",
    "shop": "BILUO",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -443,7 +443,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-17T20:54:37+07:00",
-   "cap_nhat_luc": "2026-12-19T17:26:59+07:00",
+   "cap_nhat_luc": "2026-12-19T18:53:54+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
