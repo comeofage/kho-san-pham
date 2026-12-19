@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T16:32:27+07:00",
+ "cap_nhat_luc": "2026-12-19T16:32:48+07:00",
  "san_pham": [
   {
    "id": "tam-20261219163018010",
@@ -125,11 +125,11 @@
    "id": "1738791071988549398",
    "uid": "1738791071988549398",
    "link": "https://vt.tiktok.com/ZS9audqaxGpXU-Vb01x/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "[BST TẾT 2027] Đầm công chúa bé gái Rabity 953.053",
+   "gia": "643.080₫",
+   "shop": "RABITY",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -146,9 +146,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T16:28:41+07:00",
-   "cap_nhat_luc": "2026-12-19T16:32:10+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-19T16:32:28+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": {
     "nen_lam": "⚠️",
     "muc_do": "🟡"
