@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T21:20:13+07:00",
+ "cap_nhat_luc": "2026-12-19T21:21:04+07:00",
  "san_pham": [
   {
    "id": "1738629437106914888",
@@ -3228,7 +3228,7 @@
    "gia": "129.000₫",
    "shop": "Nhà Của Mít",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -3245,7 +3245,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-17T08:38:47+07:00",
-   "cap_nhat_luc": "2026-12-19T19:50:23+07:00",
+   "cap_nhat_luc": "2026-12-19T21:20:49+07:00",
    "so_caption": 100,
    "co_file01": false,
    "rui_ro": null
