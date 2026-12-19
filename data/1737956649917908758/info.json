@@ -21,9 +21,9 @@
  "them_luc": "2026-12-17T20:54:37+07:00",
  "da_phan_tich": true,
  "da_quay_oneshot": {
-  "xong": false,
-  "boi": "",
-  "luc": ""
+  "xong": true,
+  "boi": "Nhân",
+  "luc": "2026-12-19T17:26:56+07:00"
  },
  "da_quay_review": {
   "xong": false,
@@ -35,7 +35,7 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-17T20:57:12+07:00",
+ "cap_nhat_luc": "2026-12-19T17:26:56+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
