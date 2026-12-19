@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T17:31:53+07:00",
+ "cap_nhat_luc": "2026-12-19T17:36:29+07:00",
  "san_pham": [
   {
    "id": "tam-20261219163428323",
@@ -664,9 +664,9 @@
     "luc": "2026-12-19T17:31:38+07:00"
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Nhân",
+    "luc": "2026-12-19T17:31:52+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -674,7 +674,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:20+07:00",
-   "cap_nhat_luc": "2026-12-19T17:31:38+07:00",
+   "cap_nhat_luc": "2026-12-19T17:31:52+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -690,11 +690,11 @@
    "gia": "23.500₫",
    "shop": "WangLiIei toys",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Nhân",
+    "luc": "2026-12-19T17:36:14+07:00"
    },
    "da_quay_review": {
     "xong": false,
@@ -707,7 +707,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:01+07:00",
-   "cap_nhat_luc": "2026-12-16T11:13:19+07:00",
+   "cap_nhat_luc": "2026-12-19T17:36:14+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
