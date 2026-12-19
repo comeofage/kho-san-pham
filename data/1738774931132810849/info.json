@@ -28,5 +28,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-19T18:49:03+07:00"
+ "cap_nhat_luc": "2026-12-19T18:54:43+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "✅",
+   "muc_do": "🟡",
+   "nguy_co": "Rủi ro chính là họa tiết/chữ của bên thứ ba khi người làm in hoặc vẽ lên phôi, và hàng gửi từ nước ngoài 4–7 ngày.",
+   "khuyen_nghi": "Chỉ quay họa tiết tự vẽ hoặc ảnh của mình, không quay lại chữ, tranh trong ảnh shop; nói rõ thời gian giao và không hứa lực hít."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Công dụng chỉ là trang trí và ghim giấy lên tủ lạnh, không có claim y tế."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Phôi trơn không logo; ảnh shop không có thương hiệu nổi tiếng trên sản phẩm."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop có chữ tiếng Anh, chữ Trung và tranh thuộc bên khác, không được quay lại hay vẽ nhân vật có bản quyền lên phôi."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Acrylic và tấm từ dẻo không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không quảng bá cho trẻ em, nhưng không quay cảnh trẻ em chơi hay nuốt phải."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói nam châm hít rất mạnh, chịu được X kg",
+    "goi_y": "Chỉ nói hít được giấy note và ảnh nhẹ, vì shop không có thông số lực."
+   },
+   {
+    "khong_nen": "Nói bộ đã kèm sơn, giấy in hay keo",
+    "goi_y": "Nói rõ gói gồm 5 phôi và tấm từ, họa tiết tự chuẩn bị."
+   }
+  ],
+  "ket_luan_cuoi": "✅ Có thể làm Affiliate.",
+  "thieu_thong_tin": "Chưa rõ lực hít, loại keo mặt sau, và bản phôi (Round/Square/Rectangle) gói 5 cái gồm đủ cả ba loại hay chỉ một. Đã bán 1, chưa có đánh giá thật.",
+  "danh_gia_luc": "2026-12-19T18:54:43+07:00"
+ }
 }
