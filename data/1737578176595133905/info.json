@@ -34,12 +34,12 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 18,
-  "luc": "2026-12-04T10:36:00+07:00",
+  "so_video": 16,
+  "luc": "2026-12-19T18:05:07+07:00",
   "poster": [
    {
     "folder": 196,
-    "so_video": 18,
+    "so_video": 16,
     "duong_dan": "E:/oneshottramcanh/phomai 1736503520640665350/output_poster",
     "nhan": "Adam"
    }
@@ -47,5 +47,5 @@
   "poster_folder": 196,
   "duong_dan": "E:/oneshottramcanh/phomai 1736503520640665350/output_poster"
  },
- "cap_nhat_luc": "2026-12-04T10:36:00+07:00"
+ "cap_nhat_luc": "2026-12-19T18:05:07+07:00"
 }
