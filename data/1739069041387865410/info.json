@@ -35,5 +35,69 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-19T18:56:09+07:00"
+ "cap_nhat_luc": "2026-12-19T18:56:37+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Tên sản phẩm có chữ \"thông tắc cống\" dễ bị hiểu là claim công dụng vượt thực tế; shop mới, ít đơn, hàng gửi từ nước ngoài.",
+   "khuyen_nghi": "Chỉ nói kẹp gắp tóc và rác ở cống, không nói thông cống; ghi rõ thời gian giao 4–7 ngày để tránh khiếu nại giao chậm."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Kẹp chỉ gắp tóc/rác, không thông tắc đường ống; ảnh shop có chữ \"Healthier, More Hygienic\" dễ kéo thành claim vệ sinh."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Thương hiệu Xinpujia Home, chữ \"Cleaning Clip\" mang tính mô tả, chưa thấy dấu hiệu nhái thương hiệu lớn."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Kiểu dáng kẹp gia dụng phổ biến; không dùng ảnh shop làm hình video, chỉ footage tự quay."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Dụng cụ vệ sinh nhựa ABS, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm đến trẻ em, nhưng đầu kẹp có răng cưa nên không đưa trẻ em vào video."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Shop mới: đã bán 4, 0 đánh giá, gửi từ nước ngoài 4–7 ngày, phí vận chuyển từ 17.000₫",
+    "rui_ro": "🟠",
+    "xu_ly": "Không hứa thời gian giao; xem kỹ tỉ lệ đơn giao chậm trước khi đẩy nhiều video."
+   },
+   {
+    "van_de": "Mô tả ghi bộ gồm 1 kẹp nhưng ảnh có giá dán tường",
+    "rui_ro": "🟠",
+    "xu_ly": "Kiểm hàng thật có giá hay không trước khi đưa cảnh giá vào video, tránh quảng cáo sai so với hàng nhận."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Thông tắc cống, thông cống",
+    "goi_y": "Nói \"gắp tóc ở cống, gắp rác ở lỗ thoát\"."
+   },
+   {
+    "khong_nen": "Diệt khuẩn, vệ sinh hơn, tốt cho sức khoẻ",
+    "goi_y": "Nói \"tay không phải chạm vào tóc ướt\"."
+   },
+   {
+    "khong_nen": "Lực kẹp mạnh, không bao giờ tuột, chịu lực tuyệt đối",
+    "goi_y": "Chỉ cho xem cảnh gắp thật, không hứa."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không có thông số chi tiết, không rõ loại keo giá dán, không có đánh giá khách thật, không rõ giá có kèm hàng hay không.",
+  "danh_gia_luc": "2026-12-19T18:56:37+07:00"
+ }
 }
