@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T17:27:12+07:00",
+ "cap_nhat_luc": "2026-12-19T17:28:49+07:00",
  "san_pham": [
   {
    "id": "tam-20261219163428323",
@@ -433,9 +433,9 @@
     "luc": "2026-12-19T17:26:56+07:00"
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Nhân",
+    "luc": "2026-12-19T17:26:59+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -443,7 +443,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-17T20:54:37+07:00",
-   "cap_nhat_luc": "2026-12-19T17:26:56+07:00",
+   "cap_nhat_luc": "2026-12-19T17:26:59+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -1523,7 +1523,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-09T15:11:48+07:00",
-   "cap_nhat_luc": "2026-12-09T17:59:56+07:00",
+   "cap_nhat_luc": "2026-12-19T17:28:33+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
