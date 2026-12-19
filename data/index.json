@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T16:43:31+07:00",
+ "cap_nhat_luc": "2026-12-19T16:46:03+07:00",
  "san_pham": [
   {
    "id": "tam-20261219163428323",
@@ -86,10 +86,13 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T16:30:18+07:00",
-   "cap_nhat_luc": "2026-12-19T16:43:00+07:00",
+   "cap_nhat_luc": "2026-12-19T16:43:12+07:00",
    "so_caption": 100,
    "co_file01": true,
-   "rui_ro": null
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🟡"
+   }
   },
   {
    "id": "1737679484003648644",
@@ -161,11 +164,11 @@
    "id": "1738642672371730405",
    "uid": "1738642672371730405",
    "link": "https://vt.tiktok.com/ZS9audpjFDMTj-nCfyo/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Móc Khoá Mũ Bảo Hiểm Mini Có Đèn LED 3D Chi Tiết Nhựa Cao Cấp 4 Màu Sắc Dây Kéo 6 Ống Điều Chỉnh Lực Kéo Sang Trọng Nhẹ Nhàng Dễ Phối Đồ",
+   "gia": "46.468₫",
+   "shop": "POPO VN",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -182,9 +185,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T16:28:59+07:00",
-   "cap_nhat_luc": "2026-12-19T16:34:37+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-19T16:45:47+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
