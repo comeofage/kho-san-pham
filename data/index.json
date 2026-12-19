@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T17:41:36+07:00",
+ "cap_nhat_luc": "2026-12-19T17:46:20+07:00",
  "san_pham": [
   {
    "id": "tam-20261219163428323",
@@ -1407,7 +1407,7 @@
    "gia": "38.700₫",
    "shop": "Meocuteequas",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -1424,7 +1424,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-11T22:48:42+07:00",
-   "cap_nhat_luc": "2026-12-19T17:17:30+07:00",
+   "cap_nhat_luc": "2026-12-19T17:45:53+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
