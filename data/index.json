@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T19:22:30+07:00",
+ "cap_nhat_luc": "2026-12-19T19:26:28+07:00",
  "san_pham": [
   {
    "id": "tam-20261219192206270",
@@ -693,7 +693,7 @@
    "gia": "10.720₫",
    "shop": "Gia Dụng Xanh68",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -710,7 +710,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:20+07:00",
-   "cap_nhat_luc": "2026-12-19T17:31:52+07:00",
+   "cap_nhat_luc": "2026-12-19T19:26:11+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
