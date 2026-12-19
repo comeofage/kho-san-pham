@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-19T18:05:23+07:00",
+ "cap_nhat_luc": "2026-12-19T18:19:46+07:00",
  "san_pham": [
   {
    "id": "tam-20261219163428323",
@@ -1314,7 +1314,7 @@
    "gia": "19.000₫",
    "shop": "Văn Phòng Phẩm M&G Hà Nội",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -1331,7 +1331,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-13T16:25:53+07:00",
-   "cap_nhat_luc": "2026-12-19T17:21:32+07:00",
+   "cap_nhat_luc": "2026-12-19T18:19:28+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
