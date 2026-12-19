@@ -31,9 +31,19 @@
   "luc": "2026-11-23T08:44:18+07:00"
  },
  "da_lam_video": {
-  "xong": false,
-  "so_video": 0,
-  "luc": ""
+  "xong": true,
+  "so_video": 14,
+  "luc": "2026-12-19T21:20:49+07:00",
+  "poster": [
+   {
+    "folder": 472,
+    "so_video": 14,
+    "duong_dan": "E:/oneshottramcanh/contugiac-1738100992145392775/output_poster",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 472,
+  "duong_dan": "E:/oneshottramcanh/contugiac-1738100992145392775/output_poster"
  },
- "cap_nhat_luc": "2026-12-19T19:50:23+07:00"
+ "cap_nhat_luc": "2026-12-19T21:20:49+07:00"
 }
