@@ -36,5 +36,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-19T16:45:47+07:00"
+ "cap_nhat_luc": "2026-12-19T16:46:00+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Mũ bảo hiểm mini có thể bị hiểu nhầm là đồ bảo hộ thật và hoạ tiết/chữ HELMET gần giống logo hãng mũ.",
+   "khuyen_nghi": "Gọi rõ là móc khoá/phụ kiện trang trí, không nói bảo vệ hay an toàn giao thông; không khoe logo giống thương hiệu."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Chỉ là móc khoá trang trí có đèn LED, không có claim y tế; tránh nói thay mũ bảo hiểm hay bảo vệ đầu."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Chữ HELMET và hoạ tiết in trên mũ chưa rõ thương hiệu, nên tránh quay cận hoạ tiết giống logo hãng."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Kiểu dáng mũ thể thao có thể giống mẫu của hãng; shop không nêu thương hiệu hay giấy phép."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Trang ghi không chứa hàng hoá nguy hiểm; pin LED chưa rõ loại nên cần kiểm khi nhận hàng."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm trẻ em, nhưng chi tiết nhỏ có thể gây hóc nếu trẻ nhỏ ngậm; không quảng cáo cho trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói thay được mũ bảo hiểm thật hoặc bảo vệ khi đi xe",
+    "goi_y": "Gọi là móc khoá mũ bảo hiểm mini để trang trí, treo balo, chìa khoá."
+   },
+   {
+    "khong_nen": "Nói hàng chính hãng hoặc của thương hiệu mũ cụ thể",
+    "goi_y": "Chỉ tả hình dáng và màu sắc đang thấy."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa rõ loại pin/cách bật đèn, thương hiệu in trên mũ và giấy chứng nhận chất lượng; trang chỉ ghi xuất xứ Trung Quốc.",
+  "danh_gia_luc": "2026-12-19T16:46:00+07:00"
+ }
 }
