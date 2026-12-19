@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-19T20:34:59+07:00",
+ "cap_nhat_luc": "2026-12-19T20:37:46+07:00",
  "san_pham": [
   {
    "id": "1738629437106914888",
    "uid": "1738629437106914888",
    "link": "https://vt.tiktok.com/ZS9auCeyhPCus-5aGEl/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "MÁY MÀI GÓT CHÂN ĐIỆN MINI – TẨY DA CHẾT, CHÀ GÓT CHÂN CHAI SẦN, SẠC USB, 2 TỐC ĐỘ, 3 ĐẦU MÀI THAY THẾ  CHĂM SÓC ĐÔI CHÂN MỀM MẠI – MỊN MÀNG NGAY TẠI NHÀ",
+   "gia": "106.920₫",
+   "shop": "LushBeautyStore",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T19:22:06+07:00",
-   "cap_nhat_luc": "2026-12-19T20:34:26+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-19T20:37:30+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
