@@ -35,5 +35,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-19T16:36:54+07:00"
+ "cap_nhat_luc": "2026-12-19T16:37:13+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "✅",
+   "muc_do": "🟡",
+   "nguy_co": "Đồ phụ kiện nhỏ, không có claim y tế; chỉ cần để ý chữ/hình tạ nhái thương hiệu và tem logo lạ trên sản phẩm.",
+   "khuyen_nghi": "Có thể làm affiliate; chỉ tả hình dáng và cách dùng, không nói chất liệu, bảo hành hay độ bền tuyệt đối."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Phụ kiện trang trí, không có công dụng y tế hay hiệu quả cần chứng minh."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh có tem logo tròn nhỏ ở đầu dây chưa rõ thương hiệu; nên quay không lộ chữ trên tem."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Chữ FITNESS 45 LB và hình tạ là kiểu chung, nhưng chưa xác minh được thiết kế có sao chép mẫu có bản quyền hay không."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Không thuộc nhóm hàng cấm/hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm trẻ em; có chi tiết nhỏ nhưng trang không ghi đối tượng trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói bảo hành, đổi trả miễn phí hoặc 'bền không hỏng'",
+    "goi_y": "Trang ghi không bảo hành; chỉ cho xem cảnh kéo dây, tháo lắp thật."
+   },
+   {
+    "khong_nen": "Nói chất liệu cụ thể (silicon, PVC, thép) khi trang không ghi",
+    "goi_y": "Chỉ nói thấy gì: dây dù, khuyên kim loại đen, đĩa tạ nhỏ."
+   }
+  ],
+  "ket_luan_cuoi": "✅ Có thể làm Affiliate.",
+  "thieu_thong_tin": "Trang không có mô tả chữ, không có chất liệu; chưa xác minh được nguồn thiết kế/tem logo.",
+  "danh_gia_luc": "2026-12-19T16:37:13+07:00"
+ }
 }
