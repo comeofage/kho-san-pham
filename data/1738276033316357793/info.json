@@ -32,12 +32,12 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 17,
-  "luc": "2026-12-13T19:26:04+07:00",
+  "so_video": 16,
+  "luc": "2026-12-19T17:41:05+07:00",
   "poster": [
    {
     "folder": 433,
-    "so_video": 17,
+    "so_video": 16,
     "duong_dan": "E:/oneshottramcanh/chimau-1738276033316357793/output_poster",
     "nhan": "Adam"
    }
@@ -45,7 +45,7 @@
   "poster_folder": 433,
   "duong_dan": "E:/oneshottramcanh/chimau-1738276033316357793/output_poster"
  },
- "cap_nhat_luc": "2026-12-13T19:26:04+07:00",
+ "cap_nhat_luc": "2026-12-19T17:41:05+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
