@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-21T10:26:16+07:00",
+ "cap_nhat_luc": "2026-12-21T10:27:40+07:00",
  "san_pham": [
   {
    "id": "1737184051849299082",
@@ -35,11 +35,11 @@
    "id": "1736130153688106684",
    "uid": "1736130153688106684",
    "link": "https://vt.tiktok.com/ZS9axHutN8fn6-xHuTb/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bàn chải đánh răng Minecraft sáng tạo dành cho trẻ em, có thể thu gọn và biến dạng, lông bàn chải siêu mềm mại, quà tặng cho bé từ 3 đến 6 tuổi",
+   "gia": "53.855₫",
+   "shop": "Home Goods Studio",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +56,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-20T11:16:14+07:00",
-   "cap_nhat_luc": "2026-12-21T10:25:46+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-21T10:26:50+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": {
     "nen_lam": "❌",
     "muc_do": "🔴"
