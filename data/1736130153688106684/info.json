@@ -28,5 +28,69 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-21T10:19:45+07:00"
+ "cap_nhat_luc": "2026-12-21T10:25:46+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "❌",
+   "muc_do": "🔴",
+   "nguy_co": "Nhân vật và tên gọi lấy từ game Minecraft (Steve, Creeper, Alex) trên sản phẩm gửi từ nước ngoài, không thấy giấy phép; dễ bị gỡ listing/video vì vi phạm IPR và thương hiệu.",
+   "khuyen_nghi": "Không nên làm Affiliate. Nếu vẫn làm, không nói/không viết tên game, không để logo/chữ Trung trong khung, và không mua số lượng lớn để quay."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Chỉ nói lông mềm, nắp đậy, dễ cầm; tránh nói bảo vệ răng, ngừa sâu răng hay làm sạch như claim y tế."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🔴",
+    "nhan_xet": "Tên sản phẩm có chữ Minecraft và 3 nhân vật nhận ra ngay là Steve, Creeper, Alex; hộp in chữ Trung, không thấy dấu hiệu được cấp phép."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🔴",
+    "nhan_xet": "Hình dáng nhân vật pixel là tác phẩm có bản quyền của chủ game; bán và quảng bá có rủi ro bị khiếu nại IPR."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Bàn chải đánh răng không thuộc nhóm cấm, nhưng đồ dùng chăm sóc răng miệng cho trẻ em có thể cần giấy tờ chất lượng, trang không hiển thị."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟠",
+    "nhan_xet": "Đối tượng 3–6 tuổi, đầu khối rời là chi tiết nhỏ; trang không nêu chứng nhận an toàn, chất liệu, cảnh báo độ tuổi."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Tên game và nhân vật trong tên sản phẩm, trong ảnh và trên hộp",
+    "rui_ro": "🔴",
+    "xu_ly": "Không nhắc tên game, không quay rõ logo/chữ trên hộp, gọi chung là 'nhân vật khối vuông'."
+   },
+   {
+    "van_de": "Chi tiết nhỏ (đầu khối rời) với trẻ nhỏ, chưa có chứng nhận an toàn trên trang",
+    "rui_ro": "🟠",
+    "xu_ly": "Không quay trẻ em; không nói 'an toàn cho bé'; chỉ nói đúng độ tuổi shop ghi và không để trẻ nhỏ ngậm đầu khối."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói tên game, 'chính hãng', 'bản quyền', 'licensed'",
+    "goi_y": "Gọi là bàn chải nhân vật khối vuông/pixel."
+   },
+   {
+    "khong_nen": "Bảo vệ răng, ngừa sâu răng, diệt khuẩn",
+    "goi_y": "Nói lông mềm, hình nhân vật dễ thương, nắp đậy gọn."
+   },
+   {
+    "khong_nen": "An toàn tuyệt đối cho trẻ",
+    "goi_y": "Chỉ nói đúng độ tuổi shop ghi (3–6 tuổi), không cam kết an toàn."
+   }
+  ],
+  "ket_luan_cuoi": "❌ Không nên làm Affiliate.",
+  "thieu_thong_tin": "Trang không có mô tả chữ, không có thông số chất liệu, không có chứng nhận an toàn hay giấy phép sử dụng nhân vật; hàng gửi từ nước ngoài 4–7 ngày.",
+  "danh_gia_luc": "2026-12-21T10:25:46+07:00"
+ }
 }
