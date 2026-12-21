@@ -28,5 +28,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-21T13:58:40+07:00"
+ "cap_nhat_luc": "2026-12-21T14:01:21+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Đồ chơi có bi thép nhỏ, nhãn từ 3 tuổi trở lên, ảnh shop dùng trẻ em làm người mẫu; hàng gửi từ nước ngoài.",
+   "khuyen_nghi": "Chỉ quay tay người lớn, không quay trẻ; không nêu công dụng y tế/phát triển trí tuệ như cam kết; nhắc thời gian giao 5–8 ngày."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop nói rèn tư duy, giảm căng thẳng, phát triển trí tuệ; chỉ nên nói là đồ chơi giải trí, không hứa hiệu quả."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Dùng từ 'Rubik' mô tả kiểu khối xoay; trên khối không thấy logo thương hiệu rõ ràng, tránh nêu tên hãng."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Thông số ảnh bị cắt, không rõ thương hiệu/nguồn; kiểu khối mê cung phổ biến nên khó xác minh bản quyền thiết kế."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ chơi nhựa ABS, không thuộc nhóm hạn chế; có bi thép nhỏ nên lưu ý an toàn."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Ghi từ 3 tuổi trở lên và có bi thép nhỏ (nguy cơ nuốt); cần tránh quay/ghi hình trẻ em và tránh claim an toàn tuyệt đối."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Giúp bé phát triển trí tuệ/giảm căng thẳng, chữa tăng động",
+    "goi_y": "Nói 'đồ chơi giải đố mê cung, xoay xem bi lăn'."
+   },
+   {
+    "khong_nen": "An toàn tuyệt đối cho bé / chống vỡ chắc chắn",
+    "goi_y": "Chỉ nói điều quay được: 'thả xuống thảm thử' kèm cảnh thật."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Thương hiệu, chứng nhận an toàn đồ chơi và thông số đầy đủ không đọc được (ảnh thông số bị cắt); mô tả trang không có chữ.",
+  "danh_gia_luc": "2026-12-21T14:01:21+07:00"
+ }
 }
