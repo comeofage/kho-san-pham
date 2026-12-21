@@ -28,5 +28,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-21T10:33:22+07:00"
+ "cap_nhat_luc": "2026-12-21T10:34:04+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Claim chống nước/chống sốc/nhỏ hơn đồng xu của shop chưa kiểm chứng, claim cuối lệch ảnh thực tế.",
+   "khuyen_nghi": "Chỉ nói điều quay thật thấy (kéo 2m, đo, móc khóa); test nước/thả rơi trước khi dùng claim; bỏ câu 'nhỏ hơn đồng xu'."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Mô tả nêu chống thấm nước, chống sốc, 'nhỏ hơn một đồng xu' — ảnh cho thấy to hơn đồng xu, tránh claim tuyệt đối."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Không thấy thương hiệu lớn; chỉ có mã DC-02A và tên xưởng nhỏ trên ảnh."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Kiểu dáng thước móc khóa phổ biến, không thấy nhân vật/logo bản quyền."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Dụng cụ đo thông thường, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không phải đồ trẻ em; ảnh shop có bé gái đo chiều cao nhưng mình không quay lại."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nhỏ hơn một đồng xu",
+    "goi_y": "Nói 'vừa lòng bàn tay' theo cảnh quay thật."
+   },
+   {
+    "khong_nen": "Chống nước/chống va đập tuyệt đối",
+    "goi_y": "Chỉ nói nếu đã quay test thật thành công."
+   },
+   {
+    "khong_nen": "Chính xác tuyệt đối / bảo hành",
+    "goi_y": "Chỉ cho xem đối chiếu thước chuẩn; trang ghi không bảo hành."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa kiểm chứng chống nước/va đập và độ chính xác thật; hàng gửi từ nước ngoài 9–10 ngày, không bảo hành.",
+  "danh_gia_luc": "2026-12-21T10:34:04+07:00"
+ }
 }
