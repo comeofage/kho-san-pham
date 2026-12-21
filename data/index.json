@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-21T10:27:40+07:00",
+ "cap_nhat_luc": "2026-12-21T10:32:46+07:00",
  "san_pham": [
   {
    "id": "1737184051849299082",
    "uid": "1737184051849299082",
    "link": "https://vt.tiktok.com/ZS9a4tfEvhkg3-hL49o/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Thước cuộn mini nhỏ gọn kiểu móc khóa, chống nước và chống va đập",
+   "gia": "28.000₫",
+   "shop": "Treehouse 09",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-21T10:18:09+07:00",
-   "cap_nhat_luc": "2026-12-21T10:19:45+07:00",
+   "cap_nhat_luc": "2026-12-21T10:32:25+07:00",
    "so_caption": 0,
-   "co_file01": false,
+   "co_file01": true,
    "rui_ro": null
   },
   {
@@ -56,7 +56,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-20T11:16:14+07:00",
-   "cap_nhat_luc": "2026-12-21T10:26:50+07:00",
+   "cap_nhat_luc": "2026-12-21T10:27:29+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
