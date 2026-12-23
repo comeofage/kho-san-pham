@@ -33,12 +33,20 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 12,
-  "luc": "2026-10-15T16:19:19+07:00",
+  "so_video": 16,
+  "luc": "2026-12-23T14:06:02+07:00",
+  "poster": [
+   {
+    "folder": 192,
+    "so_video": 16,
+    "duong_dan": "E:/oneshottramcanh/văn 6 -1731365843556599677/output_poster",
+    "nhan": "Adam"
+   }
+  ],
   "poster_folder": 192,
-  "duong_dan": "F:\\2010\\văn 6 2010 1731365843556599677\\output_poster"
+  "duong_dan": "E:/oneshottramcanh/văn 6 -1731365843556599677/output_poster"
  },
- "cap_nhat_luc": "2026-11-16T08:46:08+07:00",
+ "cap_nhat_luc": "2026-12-23T14:06:02+07:00",
  "can_dang": true,
  "rui_ro": {
   "ket_luan": {
