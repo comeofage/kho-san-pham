@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-24T10:07:39+07:00",
+ "cap_nhat_luc": "2026-12-24T11:05:44+07:00",
  "san_pham": [
   {
    "id": "1729785543011240594",
@@ -297,7 +297,7 @@
    "gia": "52.000₫",
    "shop": "Hi Miko Toys",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -314,7 +314,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T16:30:18+07:00",
-   "cap_nhat_luc": "2026-12-24T10:00:58+07:00",
+   "cap_nhat_luc": "2026-12-24T11:05:26+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
