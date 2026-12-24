@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-24T13:12:06+07:00",
+ "cap_nhat_luc": "2026-12-24T13:12:47+07:00",
  "san_pham": [
   {
    "id": "1729785543011240594",
@@ -165,16 +165,16 @@
    "gia": "53.855₫",
    "shop": "Home Goods Studio",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-24T13:11:35+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -182,7 +182,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-20T11:16:14+07:00",
-   "cap_nhat_luc": "2026-12-21T10:27:29+07:00",
+   "cap_nhat_luc": "2026-12-24T13:11:35+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -198,16 +198,16 @@
    "gia": "106.920₫",
    "shop": "LushBeautyStore",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-24T13:11:42+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -215,7 +215,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T19:22:06+07:00",
-   "cap_nhat_luc": "2026-12-19T20:37:44+07:00",
+   "cap_nhat_luc": "2026-12-24T13:11:42+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -231,16 +231,16 @@
    "gia": "38.236₫",
    "shop": "Clivi",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-24T13:11:38+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -248,7 +248,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T16:34:28+07:00",
-   "cap_nhat_luc": "2026-12-19T18:58:08+07:00",
+   "cap_nhat_luc": "2026-12-24T13:11:38+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -330,16 +330,16 @@
    "gia": "18.830₫",
    "shop": "Hairacc",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-24T13:11:51+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -347,7 +347,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T16:29:43+07:00",
-   "cap_nhat_luc": "2026-12-19T16:40:03+07:00",
+   "cap_nhat_luc": "2026-12-24T13:11:51+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -753,16 +753,16 @@
    "gia": "77.635₫",
    "shop": "NEXO TOYS1",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-24T13:12:16+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -770,7 +770,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T13:55:50+07:00",
-   "cap_nhat_luc": "2026-12-16T16:04:45+07:00",
+   "cap_nhat_luc": "2026-12-24T13:12:16+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
