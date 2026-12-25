@@ -34,5 +34,69 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-25T14:17:47+07:00"
+ "cap_nhat_luc": "2026-12-25T14:17:54+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Ảnh shop dùng claim hiệu quả mạnh (giảm 68% rụng tóc sau 7 ngày, 24H giảm gàu, ảnh trước/sau) chưa kiểm chứng.",
+   "khuyen_nghi": "Chỉ quay tuýp, chất và cách dùng, không nhắc hiệu quả; kiểm số công bố mỹ phẩm và nhãn phụ trước khi quay, đăng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🔴",
+    "nhan_xet": "Claim rụng tóc, gàu, nấm Malassezia có số liệu và ảnh trước/sau dễ bị coi là tuyên bố điều trị, gây gỡ video hoặc phạt."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Thương hiệu Chang Fa Xiao Zhai / C Lab trên ảnh chưa xác minh được chủ sở hữu hay uỷ quyền; ảnh bìa gắn logo TikTok Shop."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh người mẫu và ảnh dựng thuộc shop, không nên đưa vào video."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟠",
+    "nhan_xet": "Mỹ phẩm cần có số tiếp nhận công bố và nhãn phụ tiếng Việt; dữ liệu hiện có chưa cho thấy."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Ảnh và tên sản phẩm không nhắm tới trẻ em."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim giảm rụng tóc, giảm gàu, phục hồi, ảnh trước/sau",
+    "rui_ro": "🔴",
+    "xu_ly": "Không đưa vào lời thoại, chữ trên video, caption; không dùng ảnh shop."
+   },
+   {
+    "van_de": "Chưa thấy số công bố mỹ phẩm, nhãn phụ, hạn dùng",
+    "rui_ro": "🟠",
+    "xu_ly": "Kiểm trên hàng thật (shot B5); thiếu thì không quay, không đăng."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Giảm 68% rụng tóc sau 7 ngày",
+    "goi_y": "Trên vỏ tuýp ghi gừng, nhân sâm, hà thủ ô"
+   },
+   {
+    "khong_nen": "24H giảm gàu nhanh chóng, trị nấm Malassezia",
+    "goi_y": "Xem cách gội và xả thật"
+   },
+   {
+    "khong_nen": "Trả lại mái tóc khỏe từ bên trong, phục hồi hư tổn",
+    "goi_y": "Tuýp 50g gọn tay, dễ cất trên kệ"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giá, mô tả, tên 3 phân loại, đã bán, tên shop, bảng thành phần, số công bố mỹ phẩm, nhãn phụ, giấy uỷ quyền thương hiệu; đánh giá theo hiểu biết sẵn có về chính sách TikTok Shop VN, không đọc được trang chính sách hiện hành.",
+  "danh_gia_luc": "2026-12-25T14:17:54+07:00"
+ }
 }
