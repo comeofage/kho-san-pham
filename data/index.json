@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-25T09:46:16+07:00",
+ "cap_nhat_luc": "2026-12-25T09:51:09+07:00",
  "san_pham": [
   {
    "id": "1729785543011240594",
@@ -3387,16 +3387,16 @@
    "gia": "624.242₫",
    "shop": "VerykingGlobal",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-25T09:50:55+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -3404,7 +3404,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-11-17T12:26:27+07:00",
-   "cap_nhat_luc": "2026-11-18T06:29:42+07:00",
+   "cap_nhat_luc": "2026-12-25T09:50:55+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": null
