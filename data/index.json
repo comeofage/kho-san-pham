@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-25T14:18:06+07:00",
+ "cap_nhat_luc": "2026-12-25T14:35:15+07:00",
  "san_pham": [
   {
    "id": "1729785543011240594",
@@ -56,10 +56,13 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-23T10:49:53+07:00",
-   "cap_nhat_luc": "2026-12-25T14:17:47+07:00",
+   "cap_nhat_luc": "2026-12-25T14:18:02+07:00",
    "so_caption": 100,
    "co_file01": true,
-   "rui_ro": null
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🔴"
+   }
   },
   {
    "id": "1730589740749589469",
@@ -99,7 +102,7 @@
    "gia": "120.000₫",
    "shop": "cjyuan1",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -116,7 +119,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-21T13:58:09+07:00",
-   "cap_nhat_luc": "2026-12-24T13:50:05+07:00",
+   "cap_nhat_luc": "2026-12-25T14:34:56+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
