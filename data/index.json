@@ -1,40 +1,10 @@
 {
- "cap_nhat_luc": "2026-12-25T14:05:42+07:00",
+ "cap_nhat_luc": "2026-12-25T14:18:06+07:00",
  "san_pham": [
-  {
-   "id": "tam-20261225140525630",
-   "uid": null,
-   "link": "https://vt.tiktok.com/ZS9aojcFGry1x-o1D47/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "Nhân",
-   "them_luc": "2026-12-25T14:05:25+07:00",
-   "cap_nhat_luc": "2026-12-25T14:05:25+07:00",
-   "so_caption": 0,
-   "co_file01": false,
-   "rui_ro": null
-  },
   {
    "id": "1729785543011240594",
    "uid": "1729785543011240594",
-   "link": "https://shop.tiktok.com/vn/pdp/1729785543011240594",
+   "link": "https://vt.tiktok.com/ZS9aojcFGry1x-o1D47/",
    "ten": "",
    "gia": "",
    "shop": "",
@@ -56,7 +26,7 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-24T09:17:59+07:00",
-   "cap_nhat_luc": "2026-12-24T09:17:59+07:00",
+   "cap_nhat_luc": "2026-12-25T14:05:31+07:00",
    "so_caption": 0,
    "co_file01": false,
    "rui_ro": null
@@ -65,11 +35,11 @@
    "id": "1736746630625265657",
    "uid": "1736746630625265657",
    "link": "https://shop.tiktok.com/vn/pdp/1736746630625265657",
-   "ten": "",
+   "ten": "Dầu gội thảo dược phục hồi, kiểm soát dầu nhờn, tăng cường sức khỏe tóc, giảm rụng tóc – 50 g",
    "gia": "",
    "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -86,9 +56,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-23T10:49:53+07:00",
-   "cap_nhat_luc": "2026-12-23T10:49:53+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-25T14:17:47+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
