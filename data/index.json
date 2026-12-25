@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-25T08:51:37+07:00",
+ "cap_nhat_luc": "2026-12-25T09:46:16+07:00",
  "san_pham": [
   {
    "id": "1729785543011240594",
@@ -819,16 +819,16 @@
    "gia": "199.600₫",
    "shop": "AcerUniSound",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-25T08:51:25+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -836,7 +836,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:57+07:00",
-   "cap_nhat_luc": "2026-12-16T11:24:22+07:00",
+   "cap_nhat_luc": "2026-12-25T08:51:25+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -2220,16 +2220,16 @@
    "gia": "47.019₫",
    "shop": "Gumimall",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-25T09:46:01+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -2237,7 +2237,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-01T15:59:10+07:00",
-   "cap_nhat_luc": "2026-12-02T12:59:13+07:00",
+   "cap_nhat_luc": "2026-12-25T09:46:01+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
