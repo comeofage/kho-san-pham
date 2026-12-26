@@ -33,12 +33,12 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 17,
-  "luc": "2026-12-19T21:52:01+07:00",
+  "so_video": 34,
+  "luc": "2026-12-27T00:44:01+07:00",
   "poster": [
    {
     "folder": 473,
-    "so_video": 17,
+    "so_video": 34,
     "duong_dan": "E:/oneshottramcanh/biasomi-1738421330610063009/output_poster",
     "nhan": "Adam"
    }
@@ -46,7 +46,7 @@
   "poster_folder": 473,
   "duong_dan": "E:/oneshottramcanh/biasomi-1738421330610063009/output_poster"
  },
- "cap_nhat_luc": "2026-12-19T21:52:01+07:00",
+ "cap_nhat_luc": "2026-12-27T00:44:01+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "✅",
