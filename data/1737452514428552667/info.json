@@ -36,5 +36,60 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-26T09:23:02+07:00"
+ "cap_nhat_luc": "2026-12-26T09:23:15+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Ảnh shop in kiểu áo đấu CLB và logo nhà tài trợ, nguy cơ vi phạm nhãn hiệu/IPR cao.",
+   "khuyen_nghi": "Chỉ làm nếu mẫu trong tay là mẫu trơn/không logo CLB; quay không thấy logo, không nhắc tên đội, không claim giữ ấm hay y tế."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Chỉ nói thoáng mát, thấm hút, co giãn như ảnh shop; không nói giữ ấm hay chống mùi vì ảnh không có."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🔴",
+    "nhan_xet": "Ảnh có tên/logo kiểu CLB, giải đấu và nhà tài trợ (Etihad, Emirates, Qatar Airways, Snapdragon...)."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🔴",
+    "nhan_xet": "Họa tiết áo giống áo đấu đội thật, có nguy cơ hàng nhái/bản quyền thiết kế; chưa rõ nguồn gốc."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Quần áo thể thao thường, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên ghi trẻ em và người lớn nhưng bảng size chỉ S-3XL; không quay trẻ em, không nói size trẻ em khi chưa rõ."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Ảnh shop in logo/tên CLB và nhà tài trợ trên áo",
+    "rui_ro": "🔴",
+    "xu_ly": "Chọn mẫu trơn khi mua mẫu, quay góc không thấy logo, không đọc tên CLB trong lời thoại, không dùng ảnh shop."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Giữ ấm, chống lạnh",
+    "goi_y": "Nói thoáng mát, thấm hút mồ hôi, co giãn 4 chiều theo ảnh shop."
+   },
+   {
+    "khong_nen": "Áo đấu đội/CLB, tên cầu thủ, tên nhà tài trợ",
+    "goi_y": "Nói bộ đồ thể thao dài tay, nhiều màu."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Dữ liệu từ giỏ video: chưa có giá, mô tả, tên phân loại, tên shop, đã bán, chất liệu thật, giấy tờ/nguồn gốc hàng.",
+  "danh_gia_luc": "2026-12-26T09:23:15+07:00"
+ }
 }
