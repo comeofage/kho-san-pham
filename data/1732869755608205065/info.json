@@ -25,12 +25,20 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 19,
-  "luc": "2026-10-20T13:46:21+07:00",
+  "so_video": 18,
+  "luc": "2026-12-26T08:02:06+07:00",
+  "poster": [
+   {
+    "folder": 5,
+    "so_video": 18,
+    "duong_dan": "E:/oneshottramcanh/leubeige 1732869755608205065/output_poster",
+    "nhan": "Adam"
+   }
+  ],
   "poster_folder": 5,
-  "duong_dan": "E:\\oneshottramcanh\\leubeige 1732869755608205065\\output_poster"
+  "duong_dan": "E:/oneshottramcanh/leubeige 1732869755608205065/output_poster"
  },
- "cap_nhat_luc": "2026-11-16T08:46:09+07:00",
+ "cap_nhat_luc": "2026-12-26T08:02:06+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
