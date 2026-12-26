@@ -1,6 +1,36 @@
 {
- "cap_nhat_luc": "2026-12-26T08:06:30+07:00",
+ "cap_nhat_luc": "2026-12-26T09:20:31+07:00",
  "san_pham": [
+  {
+   "id": "1737452514428552667",
+   "uid": "1737452514428552667",
+   "link": "https://shop.tiktok.com/vn/pdp/1737452514428552667",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "máy nhà",
+   "them_luc": "2026-12-26T09:20:15+07:00",
+   "cap_nhat_luc": "2026-12-26T09:20:15+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
   {
    "id": "1729785543011240594",
    "uid": "1729785543011240594",
