@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-26T09:20:31+07:00",
+ "cap_nhat_luc": "2026-12-26T09:23:21+07:00",
  "san_pham": [
   {
    "id": "1737452514428552667",
    "uid": "1737452514428552667",
    "link": "https://shop.tiktok.com/vn/pdp/1737452514428552667",
-   "ten": "",
+   "ten": "[DAI TAY] BỘ QUẦN ÁO THỂ THAO TRẺ EM & NGƯỜI LỚN NAM NỮ CHẤT VẢI THUN LANH THẤM HÚT MỒ HÔI THOÁNG MÁT",
    "gia": "",
    "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-26T09:20:15+07:00",
-   "cap_nhat_luc": "2026-12-26T09:20:15+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-26T09:23:02+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
