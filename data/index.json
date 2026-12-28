@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-27T22:26:04+07:00",
+ "cap_nhat_luc": "2026-12-28T08:46:22+07:00",
  "san_pham": [
   {
    "id": "1736949681529980030",
@@ -1899,16 +1899,16 @@
    "gia": "21.320₫",
    "shop": "Gia Dụng DTA-999",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-28T08:46:06+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -1916,7 +1916,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-08T16:53:47+07:00",
-   "cap_nhat_luc": "2026-12-08T18:45:48+07:00",
+   "cap_nhat_luc": "2026-12-28T08:46:06+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
