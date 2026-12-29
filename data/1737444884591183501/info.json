@@ -31,11 +31,21 @@
   "luc": "2026-12-28T16:52:34+07:00"
  },
  "da_lam_video": {
-  "xong": false,
-  "so_video": 0,
-  "luc": ""
+  "xong": true,
+  "so_video": 17,
+  "luc": "2026-12-29T13:46:39+07:00",
+  "poster": [
+   {
+    "folder": 490,
+    "so_video": 17,
+    "duong_dan": "E:/oneshottramcanh/sacveryking120w-1737444884591183501/output_poster",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 490,
+  "duong_dan": "E:/oneshottramcanh/sacveryking120w-1737444884591183501/output_poster"
  },
- "cap_nhat_luc": "2026-12-28T16:52:34+07:00",
+ "cap_nhat_luc": "2026-12-29T13:46:39+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
