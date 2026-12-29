@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-29T08:51:42+07:00",
+ "cap_nhat_luc": "2026-12-29T08:53:10+07:00",
  "san_pham": [
   {
    "id": "1738625800879245156",
@@ -101,11 +101,11 @@
    "id": "1729785543011240594",
    "uid": "1729785543011240594",
    "link": "https://vt.tiktok.com/ZS9aojcFGry1x-o1D47/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Compo Tết 2027 -  1Kg 99K { Tổng có 10 Vị Kẹo} - Không có Kẹo Dừa",
+   "gia": "99.000₫",
+   "shop": "Hương Bến Tre 71",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -122,9 +122,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-24T09:17:59+07:00",
-   "cap_nhat_luc": "2026-12-25T14:05:31+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-29T08:52:38+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
