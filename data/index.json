@@ -1,6 +1,36 @@
 {
- "cap_nhat_luc": "2026-12-29T08:59:20+07:00",
+ "cap_nhat_luc": "2026-12-29T09:00:10+07:00",
  "san_pham": [
+  {
+   "id": "tam-20261229085934974",
+   "uid": null,
+   "link": "https://vt.tiktok.com/ZS9mk189RrR44-Y3S5f/",
+   "ten": "",
+   "gia": "",
+   "shop": "",
+   "anh_bia": "",
+   "trang_thai": "cho",
+   "da_quay_oneshot": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "da_quay_review": {
+    "xong": false,
+    "boi": "",
+    "luc": ""
+   },
+   "yeu_thich": false,
+   "can_dang": false,
+   "ngung_dang": false,
+   "the": [],
+   "them_boi": "Nhân",
+   "them_luc": "2026-12-29T08:59:34+07:00",
+   "cap_nhat_luc": "2026-12-29T08:59:34+07:00",
+   "so_caption": 0,
+   "co_file01": false,
+   "rui_ro": null
+  },
   {
    "id": "tam-20261229085905879",
    "uid": null,
@@ -60,159 +90,6 @@
    "so_caption": 0,
    "co_file01": false,
    "rui_ro": null
-  },
-  {
-   "id": "tam-20261229085828152",
-   "uid": null,
-   "link": "https://vt.tiktok.com/ZS9mho3KUBNYJ-jfIlS/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "Nhân",
-   "them_luc": "2026-12-29T08:58:28+07:00",
-   "cap_nhat_luc": "2026-12-29T08:58:28+07:00",
-   "so_caption": 0,
-   "co_file01": false,
-   "rui_ro": null
-  },
-  {
-   "id": "tam-20261229085812825",
-   "uid": null,
-   "link": "https://vt.tiktok.com/ZS9mhocS4jd3n-1lAig/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "Nhân",
-   "them_luc": "2026-12-29T08:58:12+07:00",
-   "cap_nhat_luc": "2026-12-29T08:58:12+07:00",
-   "so_caption": 0,
-   "co_file01": false,
-   "rui_ro": null
-  },
-  {
-   "id": "tam-20261229085751141",
-   "uid": null,
-   "link": "https://vt.tiktok.com/ZS9mhoWeGQBfs-CqCcQ/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "Nhân",
-   "them_luc": "2026-12-29T08:57:51+07:00",
-   "cap_nhat_luc": "2026-12-29T08:57:51+07:00",
-   "so_caption": 0,
-   "co_file01": false,
-   "rui_ro": null
-  },
-  {
-   "id": "tam-20261229085736511",
-   "uid": null,
-   "link": "https://vt.tiktok.com/ZS9mhos2g8Fjo-4O7dW/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "Nhân",
-   "them_luc": "2026-12-29T08:57:36+07:00",
-   "cap_nhat_luc": "2026-12-29T08:57:36+07:00",
-   "so_caption": 0,
-   "co_file01": false,
-   "rui_ro": null
-  },
-  {
-   "id": "1738625800879245156",
-   "uid": "1738625800879245156",
-   "link": "https://shop.tiktok.com/vn/pdp/1738625800879245156",
-   "ten": "MAKE SENSE Xịt Nền Tạo Phồng Tóc Trước Khi Tạo Kiểu 100ml Tạo Phồng Chân Tóc Tức Thì Cho Tóc Mỏng Mềm Dễ Xẹp Kiểm Soát Dầu Khô Thoáng Không Bết Dính Dễ Tạo Kiểu Dễ Gội Sạch Hương Tuyết Tùng Xanh và Biển Sâu",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "máy nhà",
-   "them_luc": "2026-12-28T10:30:57+07:00",
-   "cap_nhat_luc": "2026-12-29T08:50:44+07:00",
-   "so_caption": 100,
-   "co_file01": true,
-   "rui_ro": {
-    "nen_lam": "⚠️",
-    "muc_do": "🔴"
-   }
   },
   {
    "id": "1736949681529980030",
@@ -278,39 +155,6 @@
    }
   },
   {
-   "id": "1729785543011240594",
-   "uid": "1729785543011240594",
-   "link": "https://vt.tiktok.com/ZS9aojcFGry1x-o1D47/",
-   "ten": "Compo Tết 2027 -  1Kg 99K { Tổng có 10 Vị Kẹo} - Không có Kẹo Dừa",
-   "gia": "99.000₫",
-   "shop": "Hương Bến Tre 71",
-   "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "máy nhà",
-   "them_luc": "2026-12-24T09:17:59+07:00",
-   "cap_nhat_luc": "2026-12-29T08:52:53+07:00",
-   "so_caption": 100,
-   "co_file01": true,
-   "rui_ro": {
-    "nen_lam": "⚠️",
-    "muc_do": "🔴"
-   }
-  },
-  {
    "id": "1736746630625265657",
    "uid": "1736746630625265657",
    "link": "https://shop.tiktok.com/vn/pdp/1736746630625265657",
@@ -336,39 +180,6 @@
    "them_boi": "máy nhà",
    "them_luc": "2026-12-23T10:49:53+07:00",
    "cap_nhat_luc": "2026-12-25T14:18:02+07:00",
-   "so_caption": 100,
-   "co_file01": true,
-   "rui_ro": {
-    "nen_lam": "⚠️",
-    "muc_do": "🔴"
-   }
-  },
-  {
-   "id": "1730589740749589469",
-   "uid": "1730589740749589469",
-   "link": "https://shop.tiktok.com/vn/pdp/1730589740749589469",
-   "ten": "Lavado Áo Sơ Mi Dài Tay Nam Nữ Kẻ Caro Mix Túi Ngực Form Regular Menswear Phong Cách Thời Trang Trẻ Trung Năng Động Màu Sắc Đa Dạng Size M L XL 2XL Vải Flannel Cao Cấp Thoáng Khí",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "máy nhà",
-   "them_luc": "2026-12-22T10:03:25+07:00",
-   "cap_nhat_luc": "2026-12-29T08:55:07+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -740,39 +551,6 @@
    }
   },
   {
-   "id": "1739082690480277410",
-   "uid": "1739082690480277410",
-   "link": "https://shop.tiktok.com/vn/pdp/1739082690480277410",
-   "ten": "Ốp lưng siêu mỏng, tối giản, vân vải, hút từ tính, nhám, không bám vân tay, không ố vàng, phù hợp cho iPhone 13 Pro Max, iPhone 14 Pro Max, iPhone 15 Pro Max, iPhone 16 Pro Max",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "máy nhà",
-   "them_luc": "2026-12-19T09:30:26+07:00",
-   "cap_nhat_luc": "2026-12-29T08:53:03+07:00",
-   "so_caption": 100,
-   "co_file01": true,
-   "rui_ro": {
-    "nen_lam": "⚠️",
-    "muc_do": "🟡"
-   }
-  },
-  {
    "id": "1738836098174190804",
    "uid": "1738836098174190804",
    "link": "https://vt.tiktok.com/ZS9af48TVGc4e-Yuq16/",
@@ -869,39 +647,6 @@
    "rui_ro": {
     "nen_lam": "⚠️",
     "muc_do": "🟡"
-   }
-  },
-  {
-   "id": "1736772272281519652",
-   "uid": "1736772272281519652",
-   "link": "https://shop.tiktok.com/vn/pdp/1736772272281519652",
-   "ten": "【KOL 120g/tuýp 】Kem Đánh Răng PAPOO Hương Hoa Nhài & Hương Bạc Hà-Cao Cấp Chính Hãng -Làm Sạch Sâu, Loại Bỏ Vệt Ố Vàng Răng Chăm Sóc Nướu,Chống Sâu Răng, Loại Bỏ Hôi Miệng, Cho Hơi Thở Thơm Mát, Kem đánh răng Trắng Bật Tông từ Công nghệ Ánh Sáng Xanh",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
-   "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
-   },
-   "yeu_thich": false,
-   "can_dang": false,
-   "ngung_dang": false,
-   "the": [],
-   "them_boi": "máy nhà",
-   "them_luc": "2026-12-18T10:32:07+07:00",
-   "cap_nhat_luc": "2026-12-29T08:54:43+07:00",
-   "so_caption": 100,
-   "co_file01": true,
-   "rui_ro": {
-    "nen_lam": "⚠️",
-    "muc_do": "🔴"
    }
   },
   {
@@ -1094,7 +839,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:10:10+07:00",
-   "cap_nhat_luc": "2026-12-28T13:03:14+07:00",
+   "cap_nhat_luc": "2026-12-29T08:58:43+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -1127,7 +872,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:57+07:00",
-   "cap_nhat_luc": "2026-12-25T08:51:25+07:00",
+   "cap_nhat_luc": "2026-12-29T08:58:45+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -1160,7 +905,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-16T11:09:44+07:00",
-   "cap_nhat_luc": "2026-12-25T08:51:23+07:00",
+   "cap_nhat_luc": "2026-12-29T08:58:44+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -1358,7 +1103,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-15T10:48:52+07:00",
-   "cap_nhat_luc": "2026-12-28T15:29:30+07:00",
+   "cap_nhat_luc": "2026-12-29T08:58:43+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
