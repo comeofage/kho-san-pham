@@ -37,5 +37,82 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-29T08:52:38+07:00"
+ "cap_nhat_luc": "2026-12-29T08:52:53+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Tên ghi 1kg nhưng ảnh bìa ghi túi 500g, và thông tin dị ứng khai không dù ảnh thấy hạt và mè.",
+   "khuyen_nghi": "Mua mẫu, cân và đọc nhãn trước khi quay; chưa xác minh thì không nói khối lượng, không nói gì về dị ứng hay chất lượng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Khối lượng mâu thuẫn (1kg so với 500g), hạn dùng lệch 2 và 3 tháng, số vị và số món dễ nói sai."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Tên shop Hương Bến Tre 71, không thấy dùng nhãn hiệu của bên khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop có logo và watermark riêng, chỉ dùng cảnh tự quay."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟠",
+    "nhan_xet": "Thực phẩm của hộ kinh doanh, trang không công bố thành phần hay giấy an toàn thực phẩm, khai dị ứng không khớp với hạt và mè trong ảnh."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟡",
+    "nhan_xet": "Kẹo cứng viên tròn và hạt có thể gây hóc ở trẻ nhỏ, không quay trẻ ăn và không nhắm quảng cáo vào trẻ."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Khối lượng 1kg trong tên và mô tả trái với chữ TÚI 500G trên ảnh bìa",
+    "rui_ro": "🟠",
+    "xu_ly": "Cân trên camera; chỉ nói số cân được, hỏi shop nếu lệch."
+   },
+   {
+    "van_de": "Khai thông tin gây dị ứng là không dù ảnh thấy hạt và mè",
+    "rui_ro": "🟠",
+    "xu_ly": "Đọc nhãn thật; không nói an toàn cho người dị ứng, nhắc món có hạt và mè nếu nhãn xác nhận."
+   },
+   {
+    "van_de": "Chưa thấy thành phần và giấy tờ an toàn thực phẩm",
+    "rui_ro": "🟠",
+    "xu_ly": "Kiểm nhãn túi (thành phần, ngày sản xuất, hạn dùng) và xin shop công bố; thiếu nhãn thì cân nhắc không làm."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Đủ 1 ký",
+    "goi_y": "Đọc đúng số trên cân"
+   },
+   {
+    "khong_nen": "Tốt cho sức khỏe, ấm bụng, trị ho nhờ gừng",
+    "goi_y": "Chỉ tả vị: thơm mùi gừng, ăn kèm trà"
+   },
+   {
+    "khong_nen": "Sạch, không hóa chất, đảm bảo chất lượng",
+    "goi_y": "Gói riêng từng viên, quay rõ vỏ gói"
+   },
+   {
+    "khong_nen": "Không có dừa",
+    "goi_y": "Combo không kèm món kẹo dừa"
+   },
+   {
+    "khong_nen": "Giao kịp Tết chắc chắn",
+    "goi_y": "Nên đặt sớm vì cận Tết giao chậm"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Khối lượng thật, thành phần, ngày sản xuất, nhãn hàng hóa, giấy an toàn thực phẩm.",
+  "danh_gia_luc": "2026-12-29T08:52:53+07:00"
+ }
 }
