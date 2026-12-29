@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-29T09:03:01+07:00",
+ "cap_nhat_luc": "2026-12-29T09:09:23+07:00",
  "san_pham": [
   {
    "id": "1739050705835362089",
@@ -35,11 +35,11 @@
    "id": "1729815861052410784",
    "uid": "1729815861052410784",
    "link": "https://vt.tiktok.com/ZS9mhoEFAYP2N-1o8Ka/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bộ vệ sinh Laptop, Macbook đa năng A&B Clear Bộ dụng cụ vệ sinh Laptop, Điện thoại, Máy ảnh, Màn hình",
+   "gia": "99.000₫",
+   "shop": "Macbox - Thế giới phụ kiện",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -56,9 +56,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-29T08:58:42+07:00",
-   "cap_nhat_luc": "2026-12-29T09:00:21+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-29T09:09:06+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
