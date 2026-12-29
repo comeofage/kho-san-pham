@@ -35,5 +35,76 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-29T08:54:38+07:00"
+ "cap_nhat_luc": "2026-12-29T08:54:43+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Tên và ảnh sản phẩm chứa nhiều claim y tế và hiệu quả theo số ngày, nhắc lại trong video dễ bị gỡ hoặc trừ điểm vi phạm.",
+   "khuyen_nghi": "Chỉ làm video tả mùi hương, bao bì, kết cấu và cách dùng. Kiểm shop, giấy công bố và phân loại trong app trước khi mua mẫu."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Tên và ảnh ghi chống sâu răng, chăm sóc nướu, loại bỏ hôi miệng và ố vàng, trắng sau 14 ngày, thơm 24 giờ."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên tự ghi \"chính hãng\" nhưng chưa biết shop; vỉ bàn chải trong ảnh có cờ Anh, chưa kiểm chứng được xuất xứ."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop có người mẫu và hình người mặc áo bác sĩ, không được dùng lại trong video."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Kem đánh răng được quản lý như mỹ phẩm nên cần số công bố, hiện chưa thấy thông tin này."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Tên và ảnh không nhắm tới trẻ em; không quay trẻ em trong video."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim y tế và hiệu quả theo thời gian trong tên, ảnh sản phẩm",
+    "rui_ro": "🟠",
+    "xu_ly": "Không đọc, không chèn chữ, không quay lại ảnh shop; không quay răng, miệng hay so sánh trước và sau."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Chống sâu răng, ngăn ngừa sâu răng",
+    "goi_y": "Dùng để chải răng hằng ngày"
+   },
+   {
+    "khong_nen": "Chăm sóc nướu, nướu khỏe, bảo vệ men răng",
+    "goi_y": "Kem đánh răng hương hoa nhài hoặc bạc hà"
+   },
+   {
+    "khong_nen": "Loại bỏ hôi miệng",
+    "goi_y": "Mùi hương thơm mát"
+   },
+   {
+    "khong_nen": "Loại bỏ ố vàng, trắng bật tông, trắng sau 14 ngày",
+    "goi_y": "Tả màu tuýp và kết cấu kem nhìn thấy được"
+   },
+   {
+    "khong_nen": "Thơm mát suốt 24 giờ",
+    "goi_y": "Hương thơm dễ chịu khi chải răng"
+   },
+   {
+    "khong_nen": "Chính hãng, cao cấp",
+    "goi_y": "Kem đánh răng PAPOO tuýp 120g"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có mô tả, giá, tên shop, đánh giá, tên 12 phân loại, thành phần đầy đủ, số công bố mỹ phẩm; dữ liệu lấy từ giỏ video.",
+  "danh_gia_luc": "2026-12-29T08:54:43+07:00"
+ }
 }
