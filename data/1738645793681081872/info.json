@@ -31,11 +31,21 @@
   "luc": "2026-12-24T13:12:16+07:00"
  },
  "da_lam_video": {
-  "xong": false,
-  "so_video": 0,
-  "luc": ""
+  "xong": true,
+  "so_video": 18,
+  "luc": "2026-12-29T16:35:19+07:00",
+  "poster": [
+   {
+    "folder": 495,
+    "so_video": 18,
+    "duong_dan": "E:/oneshottramcanh/rapmay-1738645793681081872/output_poster",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 495,
+  "duong_dan": "E:/oneshottramcanh/rapmay-1738645793681081872/output_poster"
  },
- "cap_nhat_luc": "2026-12-24T13:12:16+07:00",
+ "cap_nhat_luc": "2026-12-29T16:35:19+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
