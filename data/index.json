@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-29T15:13:36+07:00",
+ "cap_nhat_luc": "2026-12-29T16:03:42+07:00",
  "san_pham": [
   {
    "id": "1739050705835362089",
@@ -567,7 +567,7 @@
    "gia": "79.000₫",
    "shop": "FUNGUSVN",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -584,7 +584,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-18T16:29:18+07:00",
-   "cap_nhat_luc": "2026-12-29T14:03:33+07:00",
+   "cap_nhat_luc": "2026-12-29T16:03:25+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
