@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-29T09:09:23+07:00",
+ "cap_nhat_luc": "2026-12-29T09:10:04+07:00",
  "san_pham": [
   {
    "id": "1739050705835362089",
    "uid": "1739050705835362089",
    "link": "https://vt.tiktok.com/ZS9mk189RrR44-Y3S5f/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Bộ đồ chơi cắt ghép hoa quả rau củ 40 chi tiết, hộp táo tiện lợi, đồ chơi nhập vai nhà bếp, giáo dục sớm cho bé 3-8 tuổi, quà sinh nhật, tặng thiếu nhi",
+   "gia": "280.000₫",
+   "shop": "NuCore Music Instruments VN",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,10 +26,13 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-29T08:59:34+07:00",
-   "cap_nhat_luc": "2026-12-29T09:00:22+07:00",
-   "so_caption": 0,
-   "co_file01": false,
-   "rui_ro": null
+   "cap_nhat_luc": "2026-12-29T09:09:25+07:00",
+   "so_caption": 100,
+   "co_file01": true,
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🔴"
+   }
   },
   {
    "id": "1729815861052410784",
@@ -56,10 +59,13 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-29T08:58:42+07:00",
-   "cap_nhat_luc": "2026-12-29T09:09:06+07:00",
+   "cap_nhat_luc": "2026-12-29T09:09:11+07:00",
    "so_caption": 100,
    "co_file01": true,
-   "rui_ro": null
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🔴"
+   }
   },
   {
    "id": "1736949681529980030",
