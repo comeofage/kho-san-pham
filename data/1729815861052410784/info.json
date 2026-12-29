@@ -36,5 +36,68 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-29T09:09:06+07:00"
+ "cap_nhat_luc": "2026-12-29T09:09:11+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Ảnh shop, nhãn chai và ống đựng mang claim diệt khuẩn chưa thấy chứng cứ, dễ lọt vào khung hình hoặc lời thoại.",
+   "khuyen_nghi": "Chỉ nói công dụng làm sạch, không quay rõ chữ claim trên nhãn, không dùng lại ảnh shop; kiểm hàng thật trước khi quay."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Shop claim diệt khuẩn, khử khuẩn, nano bạc, không hại sức khỏe nhưng trang không kèm giấy tờ chứng minh."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Thông số ghi A&B nhưng bao bì in HUWDER, HRHPYM; tên sản phẩm mượn chữ Macbook của hãng khác."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop có logo MACBOX và khung shop, không dùng lại trong video affiliate."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Dung dịch được quảng cáo diệt khuẩn có thể bị xét như chế phẩm diệt khuẩn cần đăng ký; chưa xác minh được."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm tới trẻ em."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Claim diệt khuẩn trên ảnh, mô tả và nhãn chai",
+    "rui_ro": "🟠",
+    "xu_ly": "Không đọc, không ghi chữ claim; xoay nhãn chếch hoặc làm mờ; không dùng ảnh khiên và vi khuẩn."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Diệt khuẩn, khử khuẩn, kháng khuẩn",
+    "goi_y": "Xịt lên khăn rồi lau"
+   },
+   {
+    "khong_nen": "An toàn cho sức khỏe và mọi thiết bị",
+    "goi_y": "Ngắt điện trước, không xịt trực tiếp vào màn hình"
+   },
+   {
+    "khong_nen": "Công nghệ nano bạc bảo vệ thiết bị",
+    "goi_y": "Thổi bụi, quét khe phím, lau màn hình"
+   },
+   {
+    "khong_nen": "Dùng liên tục 12 tháng",
+    "goi_y": "Hai chai, mỗi chai 100ml"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có thành phần đầy đủ, phiếu kiểm nghiệm hay đăng ký cho claim diệt khuẩn; chưa rõ hai phân loại trùng tên khác nhau ra sao.",
+  "danh_gia_luc": "2026-12-29T09:09:11+07:00"
+ }
 }
