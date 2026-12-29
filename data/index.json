@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-29T08:53:10+07:00",
+ "cap_nhat_luc": "2026-12-29T08:53:49+07:00",
  "san_pham": [
   {
    "id": "1738625800879245156",
@@ -122,10 +122,13 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-24T09:17:59+07:00",
-   "cap_nhat_luc": "2026-12-29T08:52:38+07:00",
+   "cap_nhat_luc": "2026-12-29T08:52:53+07:00",
    "so_caption": 100,
    "co_file01": true,
-   "rui_ro": null
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🔴"
+   }
   },
   {
    "id": "1736746630625265657",
@@ -557,11 +560,11 @@
    "id": "1739082690480277410",
    "uid": "1739082690480277410",
    "link": "https://shop.tiktok.com/vn/pdp/1739082690480277410",
-   "ten": "",
+   "ten": "Ốp lưng siêu mỏng, tối giản, vân vải, hút từ tính, nhám, không bám vân tay, không ố vàng, phù hợp cho iPhone 13 Pro Max, iPhone 14 Pro Max, iPhone 15 Pro Max, iPhone 16 Pro Max",
    "gia": "",
    "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -578,10 +581,13 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-19T09:30:26+07:00",
-   "cap_nhat_luc": "2026-12-19T09:30:26+07:00",
-   "so_caption": 0,
-   "co_file01": false,
-   "rui_ro": null
+   "cap_nhat_luc": "2026-12-29T08:53:03+07:00",
+   "so_caption": 100,
+   "co_file01": true,
+   "rui_ro": {
+    "nen_lam": "⚠️",
+    "muc_do": "🟡"
+   }
   },
   {
    "id": "1738836098174190804",
@@ -1866,16 +1872,16 @@
    "gia": "136.447₫",
    "shop": "Gia dụng.homelight.888",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Thu",
+    "luc": "2026-12-29T08:53:19+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -1883,7 +1889,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-09T10:34:25+07:00",
-   "cap_nhat_luc": "2026-12-09T11:41:16+07:00",
+   "cap_nhat_luc": "2026-12-29T08:53:19+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
