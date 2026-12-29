@@ -34,5 +34,84 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-29T09:09:21+07:00"
+ "cap_nhat_luc": "2026-12-29T09:09:25+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Đồ chơi trẻ em chưa kiểm dấu hợp quy, ảnh shop toàn bộ do AI tạo, listing 0 bán và thông tin số chi tiết, giá mâu thuẫn.",
+   "khuyen_nghi": "Hỏi shop và mua mẫu kiểm dấu hợp quy, số chi tiết, hình thức thật trước khi quay; không có dấu hợp quy thì không đăng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟠",
+    "nhan_xet": "Mô tả và ảnh khẳng định vật liệu an toàn, phát triển kỹ năng mà chưa có căn cứ kiểm được."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟢",
+    "nhan_xet": "Tên và ảnh không nêu thương hiệu nào."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Cả 9 ảnh có dấu 豆包AI生成, không dùng lại làm nội dung video."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟠",
+    "nhan_xet": "Đồ chơi trẻ em cần dấu hợp quy, hiện chưa kiểm được."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🔴",
+    "nhan_xet": "Sản phẩm cho bé 3-8 tuổi, có chi tiết nhỏ và dao đồ chơi; ảnh shop có hình trẻ em do AI tạo."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Ảnh shop do AI Doubao tạo (dấu 豆包AI生成), chưa chứng minh hàng thật",
+    "rui_ro": "🔴",
+    "xu_ly": "Chỉ dùng footage tự quay; kiểm số chi tiết, màu, hình dáng trên mẫu thật."
+   },
+   {
+    "van_de": "Đã bán 0, đánh giá 0, shop nhạc cụ; 59 chi tiết giá 400.000₫ nhưng 40 chi tiết 500.000₫, 26 chi tiết 280.000₫",
+    "rui_ro": "🟠",
+    "xu_ly": "Hỏi shop xác nhận giá và phân loại, đặt một đơn mẫu trước khi làm video."
+   },
+   {
+    "van_de": "Số chi tiết mâu thuẫn: tên và thông số ghi 40, ảnh ghi cả 59 và 40",
+    "rui_ro": "🟠",
+    "xu_ly": "Đếm trên mẫu thật, chỉ nói số đã đếm của đúng phân loại."
+   },
+   {
+    "van_de": "Chi tiết nhỏ, nguy cơ nuốt hoặc hóc; dấu hợp quy chưa kiểm",
+    "rui_ro": "🔴",
+    "xu_ly": "Kiểm tem hợp quy và cảnh báo độ tuổi; nhắc người lớn giám sát."
+   },
+   {
+    "van_de": "Nội dung đồ chơi trẻ em dễ kéo theo việc quay trẻ",
+    "rui_ro": "🟠",
+    "xu_ly": "Không quay trẻ em, chỉ quay cận tay người lớn."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "An toàn cho bé, vật liệu an toàn, không sắc nhọn, đạt chuẩn",
+    "goi_y": "Chỉ tả thao tác nhìn thấy: cắt, tách, ghép, cất hộp."
+   },
+   {
+    "khong_nen": "Giúp bé thông minh, phát triển trí não",
+    "goi_y": "Bé tập gọi tên rau quả khi chơi cùng người lớn."
+   },
+   {
+    "khong_nen": "Đủ 59 hoặc 40 chi tiết khi chưa đếm",
+    "goi_y": "Đếm trên mẫu rồi mới nêu số."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Dấu hợp quy, xuất xứ, chất liệu, ảnh và hộp của kiểu dâu tây, ảnh hàng thật; chính sách TikTok Shop VN hiện hành không đọc trực tiếp được.",
+  "danh_gia_luc": "2026-12-29T09:09:25+07:00"
+ }
 }
