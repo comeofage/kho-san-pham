@@ -36,5 +36,64 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-29T08:54:56+07:00"
+ "cap_nhat_luc": "2026-12-29T08:55:07+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🔴",
+   "nguy_co": "Tên ghi Lavado nhưng 3/9 ảnh bìa mang nhãn cổ khác LAVADO, dễ bị coi là sai thương hiệu hoặc giao hàng khác mô tả.",
+   "khuyen_nghi": "Mở app xem trang sản phẩm và nhận mẫu kiểm nhãn trước khi quay; chỉ nói điều nhìn thấy được trên mẫu."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "«Cao cấp», «thoáng khí» chỉ có trong tên, chưa kiểm được thành phần vải."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟠",
+    "nhan_xet": "Ảnh bìa lẫn nhãn cổ LAVADO và một nhãn khác (logo chữ M, chữ chưa đọc chắc)."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Không được dùng lại ảnh shop, chỉ dùng footage tự quay."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Áo sơ mi là hàng may mặc thông thường."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Ảnh và ngành hàng là đồ người lớn, không có trẻ em."
+   }
+  ],
+  "luu_y": [
+   {
+    "van_de": "Hai nhãn cổ khác nhau trong ảnh bìa",
+    "rui_ro": "🟠",
+    "xu_ly": "Hỏi shop, kiểm nhãn mẫu nhận được; không đọc tên thương hiệu trong voice khi chưa rõ."
+   }
+  ],
+  "claim_cam": [
+   {
+    "khong_nen": "Vải cao cấp, thoáng khí, mát",
+    "goi_y": "Áo sơ mi kẻ caro, cho xem cận mặt vải"
+   },
+   {
+    "khong_nen": "Chính hãng Lavado",
+    "goi_y": "Mẫu kẻ caro dài tay có túi ngực"
+   },
+   {
+    "khong_nen": "Không nhăn, không phai màu",
+    "goi_y": "Quay thật cảnh vò rồi thả, không kết luận"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giá, mô tả, tên phân loại, đã bán, tên shop, bảng size, thành phần vải; chưa xác minh quyền dùng nhãn hiệu.",
+  "danh_gia_luc": "2026-12-29T08:55:07+07:00"
+ }
 }
