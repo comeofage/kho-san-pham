@@ -35,5 +35,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-30T10:20:53+07:00"
+ "cap_nhat_luc": "2026-12-30T10:21:01+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Thương hiệu Pro Combat/Edu Sports trên ảnh, chưa có mô tả và giá để kiểm claim.",
+   "khuyen_nghi": "Chỉ nói co giãn, mềm, mỏng gọn, giữ ấm theo ảnh shop; không claim y tế; kiểm giấy tờ thương hiệu của shop trong app."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Chỉ nên nói giữ ấm khi thời tiết lạnh theo ảnh shop, không nói trị bệnh hay đo nhiệt độ."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Sản phẩm mang chữ Pro Combat, ảnh shop có logo Edu Sports; chưa rõ shop có phải đơn vị phân phối."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Không quay lại ảnh người mẫu và logo của shop, chỉ dùng cảnh tự quay."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Quần áo thể thao thông thường, không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ nam người lớn, không nhắm trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Chữa đau khớp, ngừa cảm lạnh, tăng nhiệt cơ thể bằng số độ",
+    "goi_y": "Nói mặc lót thấy ấm hơn khi trời lạnh, theo ảnh shop"
+   },
+   {
+    "khong_nen": "Nói chính hãng, cam kết, bền mãi mãi",
+    "goi_y": "Chỉ tả đường may, vải, co giãn quay được"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Dữ liệu từ giỏ video: chưa có giá, đã bán, mô tả, tên shop, tên phân loại, giấy tờ thương hiệu.",
+  "danh_gia_luc": "2026-12-30T10:21:01+07:00"
+ }
 }
