@@ -35,5 +35,50 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-30T15:35:12+07:00"
+ "cap_nhat_luc": "2026-12-30T15:35:23+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "✅",
+   "muc_do": "🟡",
+   "nguy_co": "Chưa có mô tả/giá nên chưa soát được claim và nhãn hiệu thật; nhãn Aurora/MERJING lệch tên listing.",
+   "khuyen_nghi": "Làm Affiliate được, chỉ nói điều thấy trong cảnh quay. Mua mẫu kiểm nhãn trên hộp và bông lau trước khi đăng."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟢",
+    "nhan_xet": "Đồ gia dụng, không claim y tế; chỉ cần tránh hứa 'không nhỏ giọt', 'sạch tuyệt đối' nếu thử không đúng."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Hộp ghi Aurora, bông in MERJING, listing là GD97: chưa rõ nhãn thật."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop có chữ/logo tiếng Trung; chưa có giấy tờ nhãn hiệu để kiểm."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟢",
+    "nhan_xet": "Cây lau nhà không thuộc nhóm hạn chế."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không liên quan trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Cam kết không nhỏ giọt, sạch hoàn toàn, diệt khuẩn",
+    "goi_y": "Chỉ quay và nói điều thấy: phun sương, lau vệt bẩn, xoay đầu lau."
+   }
+  ],
+  "ket_luan_cuoi": "✅ Có thể làm Affiliate.",
+  "thieu_thong_tin": "Chưa có giá, mô tả, đã bán, tên shop, tên 2 phân loại (dữ liệu từ giỏ video).",
+  "danh_gia_luc": "2026-12-30T15:35:23+07:00"
+ }
 }
