@@ -33,8 +33,8 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 54,
-  "luc": "2026-12-01T18:21:01+07:00",
+  "so_video": 53,
+  "luc": "2026-12-30T09:28:53+07:00",
   "poster": [
    {
     "folder": 284,
@@ -44,7 +44,7 @@
    },
    {
     "folder": 285,
-    "so_video": 31,
+    "so_video": 30,
     "duong_dan": "E:/oneshottramcanh/banui-1736243048485258925/output",
     "nhan": "nha.cua.mit"
    }
@@ -52,7 +52,7 @@
   "poster_folder": 285,
   "duong_dan": "E:/oneshottramcanh/banui-1736243048485258925/output"
  },
- "cap_nhat_luc": "2026-12-01T18:21:01+07:00",
+ "cap_nhat_luc": "2026-12-30T09:28:53+07:00",
  "the": [
   "pemit89"
  ],
