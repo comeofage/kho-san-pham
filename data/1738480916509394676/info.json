@@ -33,18 +33,24 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 17,
-  "luc": "2026-12-30T12:01:27+07:00",
+  "so_video": 37,
+  "luc": "2026-12-30T12:13:03+07:00",
   "poster": [
    {
     "folder": 496,
     "so_video": 17,
     "duong_dan": "E:/oneshottramcanh/robotkhoaitaychien-1738480916509394676/output_poster",
     "nhan": "Adam"
+   },
+   {
+    "folder": 497,
+    "so_video": 20,
+    "duong_dan": "E:/oneshottramcanh/robotkhoaitaychien-1738480916509394676/output",
+    "nhan": "nha.cua.mit"
    }
   ],
-  "poster_folder": 496,
-  "duong_dan": "E:/oneshottramcanh/robotkhoaitaychien-1738480916509394676/output_poster"
+  "poster_folder": 497,
+  "duong_dan": "E:/oneshottramcanh/robotkhoaitaychien-1738480916509394676/output"
  },
- "cap_nhat_luc": "2026-12-30T12:01:27+07:00"
+ "cap_nhat_luc": "2026-12-30T12:13:03+07:00"
 }
