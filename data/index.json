@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-30T15:38:36+07:00",
+ "cap_nhat_luc": "2026-12-30T15:57:34+07:00",
  "san_pham": [
   {
    "id": "1737921024969639508",
@@ -26,7 +26,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-30T12:45:29+07:00",
-   "cap_nhat_luc": "2026-12-30T15:38:06+07:00",
+   "cap_nhat_luc": "2026-12-30T15:38:12+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
@@ -2367,7 +2367,7 @@
    "gia": "105.425₫",
    "shop": "BEECOK - DỌN NHÀ LÀ DỄ",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -2384,7 +2384,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-01T15:58:24+07:00",
-   "cap_nhat_luc": "2026-12-28T15:02:40+07:00",
+   "cap_nhat_luc": "2026-12-30T15:57:06+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
