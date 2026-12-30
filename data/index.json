@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-30T15:32:23+07:00",
+ "cap_nhat_luc": "2026-12-30T15:35:28+07:00",
  "san_pham": [
   {
    "id": "1737921024969639508",
@@ -134,11 +134,11 @@
    "id": "1736949681529980030",
    "uid": "1736949681529980030",
    "link": "https://shop.tiktok.com/vn/pdp/1736949681529980030",
-   "ten": "",
+   "ten": "Cây Lau Nhà Thông Minh Phun Sương Xoay 360 Độ Bông Lau Microfiber Dễ Thay Tiện Dụng - GD97",
    "gia": "",
    "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -155,9 +155,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2026-12-27T09:32:06+07:00",
-   "cap_nhat_luc": "2026-12-27T09:32:06+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-30T15:35:12+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
