@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-30T12:13:29+07:00",
+ "cap_nhat_luc": "2026-12-30T12:42:30+07:00",
  "san_pham": [
   {
    "id": "1729841274134301001",
@@ -237,7 +237,7 @@
    "gia": "28.000₫",
    "shop": "Treehouse 09",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_quay",
+   "trang_thai": "da_lam_video",
    "da_quay_oneshot": {
     "xong": true,
     "boi": "Nhân",
@@ -254,7 +254,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-21T10:18:09+07:00",
-   "cap_nhat_luc": "2026-12-30T11:35:21+07:00",
+   "cap_nhat_luc": "2026-12-30T12:41:46+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
