@@ -28,5 +28,54 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2026-12-30T15:32:02+07:00"
+ "cap_nhat_luc": "2026-12-30T15:37:43+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Nhiều claim kỹ thuật chỉ có trong ảnh shop, chưa kiểm chứng (9D HIFI, pin chờ 1 tuần, AI, giảm rò âm 70%); hàng điện tử có pin lithium, xuất xứ Trung Quốc.",
+   "khuyen_nghi": "Mua mẫu test thật trước khi quay; chỉ nói điều quay được (đặt máy lên là kêu, đèn RGB, xoay 360°), tránh nhắc thông số không đo được."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh shop có claim '9D HIFI', 'rạp chiếu', 'pin chờ 1 tuần', 'giảm âm rò 70%' khó kiểm chứng."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Ảnh có tên model 'K9' và hình thiết bị Apple trong ảnh minh hoạ; không nêu thương hiệu thứ ba trong video."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Thiết kế giá đỡ loa phổ thông, không thấy nhân vật hay logo bản quyền rõ ràng."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Thiết bị điện tử tích hợp pin lithium 3000mAh, cần đúng quy định vận chuyển và hợp quy; chưa có giấy chứng nhận trên trang."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm tới trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Nói 'âm thanh 9D HIFI', 'như rạp chiếu', 'chuyên nghiệp'",
+    "goi_y": "Quay C6 đo độ ồn rồi chỉ nói 'to hơn loa điện thoại' nếu số đo đúng."
+   },
+   {
+    "khong_nen": "Nói 'pin chờ đến một tuần', 'giảm rò âm 70%', 'AI tự nhận diện nhạc'",
+    "goi_y": "Chỉ nói pin 3000mAh theo thông số ảnh nếu test được, không hứa thời gian."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Trang không có mô tả chữ, không có giấy chứng nhận hợp quy/an toàn pin; chưa test hàng thật cho tính năng cảm ứng và sạc.",
+  "danh_gia_luc": "2026-12-30T15:37:43+07:00"
+ }
 }
