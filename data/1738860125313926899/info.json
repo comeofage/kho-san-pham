@@ -32,9 +32,19 @@
   "luc": "2026-12-28T13:00:50+07:00"
  },
  "da_lam_video": {
-  "xong": false,
-  "so_video": 0,
-  "luc": ""
+  "xong": true,
+  "so_video": 18,
+  "luc": "2026-12-30T14:37:21+07:00",
+  "poster": [
+   {
+    "folder": 502,
+    "so_video": 18,
+    "duong_dan": "E:/oneshottramcanh/taynam-1738860125313926899/output_poster",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 502,
+  "duong_dan": "E:/oneshottramcanh/taynam-1738860125313926899/output_poster"
  },
- "cap_nhat_luc": "2026-12-28T13:00:50+07:00"
+ "cap_nhat_luc": "2026-12-30T14:37:21+07:00"
 }
