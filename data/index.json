@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2026-12-30T15:37:59+07:00",
+ "cap_nhat_luc": "2026-12-30T15:38:36+07:00",
  "san_pham": [
   {
    "id": "1737921024969639508",
    "uid": "1737921024969639508",
    "link": "https://vt.tiktok.com/ZS9mUNeuxdxh8-d2qt0/",
-   "ten": "",
-   "gia": "",
-   "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "ten": "Loa Cảm Ứng Không Dây (4 trong 1) Chân Đế Đa Chức Năng+ Âm thanh cảm ứng/Bluetooth Loa+ Sạc Dự Phòng+ Đèn ambient, Pin lớn 3000mAh, Kết Nối Cảm Ứng, Không Cần Kết Nối Bluetooth  san pham tien loi giadoxoay 360 do chan kep dienthoai",
+   "gia": "128.000₫",
+   "shop": "ĐH  Tech",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-30T12:45:29+07:00",
-   "cap_nhat_luc": "2026-12-30T15:37:43+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2026-12-30T15:38:06+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": {
     "nen_lam": "⚠️",
     "muc_do": "🟡"
