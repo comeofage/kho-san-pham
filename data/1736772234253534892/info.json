@@ -33,11 +33,21 @@
   "luc": "2026-12-28T15:02:40+07:00"
  },
  "da_lam_video": {
-  "xong": false,
-  "so_video": 0,
-  "luc": ""
+  "xong": true,
+  "so_video": 17,
+  "luc": "2026-12-30T15:57:06+07:00",
+  "poster": [
+   {
+    "folder": 506,
+    "so_video": 17,
+    "duong_dan": "E:/oneshottramcanh/giaythom-1736772234253534892/output_poster",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 506,
+  "duong_dan": "E:/oneshottramcanh/giaythom-1736772234253534892/output_poster"
  },
- "cap_nhat_luc": "2026-12-28T15:02:40+07:00",
+ "cap_nhat_luc": "2026-12-30T15:57:06+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
