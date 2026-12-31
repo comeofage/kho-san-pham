@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-30T15:57:34+07:00",
+ "cap_nhat_luc": "2026-12-31T09:03:44+07:00",
  "san_pham": [
   {
    "id": "1737921024969639508",
@@ -108,11 +108,11 @@
    "gia": "99.000₫",
    "shop": "Macbox - Thế giới phụ kiện",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Nhân",
+    "luc": "2026-12-31T09:03:27+07:00"
    },
    "da_quay_review": {
     "xong": false,
@@ -125,7 +125,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-29T08:58:42+07:00",
-   "cap_nhat_luc": "2026-12-29T09:09:11+07:00",
+   "cap_nhat_luc": "2026-12-31T09:03:27+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
