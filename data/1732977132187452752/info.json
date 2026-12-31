@@ -32,11 +32,21 @@
   "luc": "2026-12-24T13:13:27+07:00"
  },
  "da_lam_video": {
-  "xong": false,
-  "so_video": 0,
-  "luc": ""
+  "xong": true,
+  "so_video": 18,
+  "luc": "2026-12-31T22:19:07+07:00",
+  "poster": [
+   {
+    "folder": 521,
+    "so_video": 18,
+    "duong_dan": "E:/oneshottramcanh/kinh mookee-1732977132187452752/output_poster",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 521,
+  "duong_dan": "E:/oneshottramcanh/kinh mookee-1732977132187452752/output_poster"
  },
- "cap_nhat_luc": "2026-12-31T14:19:19+07:00",
+ "cap_nhat_luc": "2026-12-31T22:19:07+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
