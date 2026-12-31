@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-31T11:28:19+07:00",
+ "cap_nhat_luc": "2026-12-31T11:40:20+07:00",
  "san_pham": [
   {
    "id": "1737921024969639508",
@@ -504,16 +504,16 @@
    "gia": "65.000₫",
    "shop": "WG Fitness",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
     "luc": ""
    },
    "da_quay_review": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Nhân",
+    "luc": "2026-12-31T11:40:05+07:00"
    },
    "yeu_thich": false,
    "can_dang": false,
@@ -521,7 +521,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T16:29:19+07:00",
-   "cap_nhat_luc": "2026-12-19T16:37:36+07:00",
+   "cap_nhat_luc": "2026-12-31T11:40:05+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
