@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-31T09:28:38+07:00",
+ "cap_nhat_luc": "2026-12-31T09:29:59+07:00",
  "san_pham": [
   {
    "id": "1737921024969639508",
@@ -570,11 +570,11 @@
    "gia": "643.080₫",
    "shop": "RABITY",
    "anh_bia": "bia.jpg",
-   "trang_thai": "da_phan_tich",
+   "trang_thai": "da_quay",
    "da_quay_oneshot": {
-    "xong": false,
-    "boi": "",
-    "luc": ""
+    "xong": true,
+    "boi": "Nhân",
+    "luc": "2026-12-31T09:29:44+07:00"
    },
    "da_quay_review": {
     "xong": false,
@@ -587,7 +587,7 @@
    "the": [],
    "them_boi": "Nhân",
    "them_luc": "2026-12-19T16:28:41+07:00",
-   "cap_nhat_luc": "2026-12-19T16:32:28+07:00",
+   "cap_nhat_luc": "2026-12-31T09:29:44+07:00",
    "so_caption": 100,
    "co_file01": true,
    "rui_ro": {
