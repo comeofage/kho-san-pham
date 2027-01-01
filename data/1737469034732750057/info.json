@@ -36,5 +36,58 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2027-01-01T10:04:49+07:00"
+ "cap_nhat_luc": "2027-01-01T10:05:07+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Tên nêu \"100W\" và \"iPhone 18 Pro Max\" mà ảnh không xác nhận; cáp Type-C đôi không cắm được iPhone cổng Lightning (iPhone 12–14) dù ảnh ghi 12–18 Series.",
+   "khuyen_nghi": "Mua mẫu thử công suất và tự ngắt trước khi quay; không nói số W hay tương thích iPhone đời cũ, chỉ quay đèn báo và cảnh cắm thật."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Các claim \"tự ngắt bảo vệ pin\", \"nhiệt thấp\", \"tản nhiệt\" là của shop, chưa kiểm chứng; không đưa thành cam kết trong video."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên nhắc iPhone và Samsung Galaxy để chỉ khả năng tương thích; không dùng logo hãng trong khung hình."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟢",
+    "nhan_xet": "Ảnh render chung, không thấy logo hãng thứ ba; chưa rõ thương hiệu cáp."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Phụ kiện điện tử có chip sạc; cần kiểm chứng nhận/chất lượng, tránh nói \"chống cháy nổ\"."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Không nhắm trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Sạc 100W, nhanh nhất, không bao giờ nóng",
+    "goi_y": "Chỉ quay đèn báo đổi màu và phần trăm pin đo được tại chỗ"
+   },
+   {
+    "khong_nen": "Dùng được cho mọi iPhone 12–18",
+    "goi_y": "Nói: dùng cho máy có cổng USB-C"
+   },
+   {
+    "khong_nen": "Bảo vệ pin tuyệt đối, chống chai pin",
+    "goi_y": "Nói: có đèn báo và tự ngắt khi pin đầy (cần chờ 10–20 phút)"
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Chưa có giá, mô tả, phân loại, đã bán, tên shop (dữ liệu từ giỏ video); chưa biết thương hiệu và chứng nhận chất lượng.",
+  "danh_gia_luc": "2027-01-01T10:05:07+07:00"
+ }
 }
