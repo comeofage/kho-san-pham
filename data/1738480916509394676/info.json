@@ -34,7 +34,7 @@
  "da_lam_video": {
   "xong": true,
   "so_video": 40,
-  "luc": "2027-01-01T19:16:53+07:00",
+  "luc": "2027-01-01T19:43:49+07:00",
   "poster": [
    {
     "folder": 497,
@@ -46,11 +46,11 @@
     "folder": 496,
     "so_video": 20,
     "duong_dan": "E:/oneshottramcanh/robotkhoaitaychien-1738480916509394676/output_poster_rap",
-    "nhan": "rap"
+    "nhan": "Adam"
    }
   ],
   "poster_folder": 496,
   "duong_dan": "E:/oneshottramcanh/robotkhoaitaychien-1738480916509394676/output_poster_rap"
  },
- "cap_nhat_luc": "2027-01-01T19:16:53+07:00"
+ "cap_nhat_luc": "2027-01-01T19:43:49+07:00"
 }

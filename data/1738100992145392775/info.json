@@ -33,7 +33,7 @@
  "da_lam_video": {
   "xong": true,
   "so_video": 42,
-  "luc": "2027-01-01T19:16:51+07:00",
+  "luc": "2027-01-01T19:43:49+07:00",
   "poster": [
    {
     "folder": 474,
@@ -45,11 +45,11 @@
     "folder": 472,
     "so_video": 20,
     "duong_dan": "E:/oneshottramcanh/contugiac-1738100992145392775/output_poster_rap",
-    "nhan": "rap"
+    "nhan": "Adam"
    }
   ],
   "poster_folder": 472,
   "duong_dan": "E:/oneshottramcanh/contugiac-1738100992145392775/output_poster_rap"
  },
- "cap_nhat_luc": "2027-01-01T19:16:51+07:00"
+ "cap_nhat_luc": "2027-01-01T19:43:49+07:00"
 }

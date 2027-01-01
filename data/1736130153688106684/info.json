@@ -34,7 +34,7 @@
  "da_lam_video": {
   "xong": true,
   "so_video": 40,
-  "luc": "2027-01-01T19:16:52+07:00",
+  "luc": "2027-01-01T19:43:49+07:00",
   "poster": [
    {
     "folder": 505,
@@ -46,13 +46,13 @@
     "folder": 504,
     "so_video": 20,
     "duong_dan": "E:/oneshottramcanh/banchaimine-1736130153688106684/output_poster_rap",
-    "nhan": "rap"
+    "nhan": "Adam"
    }
   ],
   "poster_folder": 504,
   "duong_dan": "E:/oneshottramcanh/banchaimine-1736130153688106684/output_poster_rap"
  },
- "cap_nhat_luc": "2027-01-01T19:16:52+07:00",
+ "cap_nhat_luc": "2027-01-01T19:43:49+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "❌",
