@@ -32,8 +32,8 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 40,
-  "luc": "2026-12-30T09:29:22+07:00",
+  "so_video": 60,
+  "luc": "2027-01-01T19:00:23+07:00",
   "poster": [
    {
     "folder": 472,
@@ -46,10 +46,16 @@
     "so_video": 22,
     "duong_dan": "E:/oneshottramcanh/contugiac-1738100992145392775/output",
     "nhan": "nha.cua.mit"
+   },
+   {
+    "folder": null,
+    "so_video": 20,
+    "duong_dan": "E:/oneshottramcanh/contugiac-1738100992145392775/output_rap",
+    "nhan": "rap"
    }
   ],
-  "poster_folder": 474,
-  "duong_dan": "E:/oneshottramcanh/contugiac-1738100992145392775/output"
+  "poster_folder": null,
+  "duong_dan": "E:/oneshottramcanh/contugiac-1738100992145392775/output_rap"
  },
- "cap_nhat_luc": "2026-12-30T09:29:22+07:00"
+ "cap_nhat_luc": "2027-01-01T19:00:23+07:00"
 }
