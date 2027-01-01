@@ -24,10 +24,20 @@
  "da_phan_tich": true,
  "da_lam_video": {
   "xong": true,
-  "so_video": 18,
-  "luc": "2026-10-28T10:48:54+07:00"
+  "so_video": 19,
+  "luc": "2027-01-02T00:01:32+07:00",
+  "poster": [
+   {
+    "folder": 166,
+    "so_video": 19,
+    "duong_dan": "E:/oneshottramcanh/trangdiem/output_poster_rap",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 166,
+  "duong_dan": "E:/oneshottramcanh/trangdiem/output_poster_rap"
  },
- "cap_nhat_luc": "2026-11-16T08:46:09+07:00",
+ "cap_nhat_luc": "2027-01-02T00:01:32+07:00",
  "da_quay_review": {
   "xong": true,
   "boi": "Thu",
