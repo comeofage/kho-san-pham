@@ -31,20 +31,26 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 30,
-  "luc": "2026-12-08T14:35:21+07:00",
+  "so_video": 49,
+  "luc": "2027-01-02T00:43:55+07:00",
   "poster": [
    {
     "folder": 281,
     "so_video": 30,
     "duong_dan": "E:/oneshottramcanh/trungkl-1736947694440449199/output",
     "nhan": "nha.cua.mit"
+   },
+   {
+    "folder": 280,
+    "so_video": 19,
+    "duong_dan": "E:/oneshottramcanh/trungkl-1736947694440449199/output_poster_rap",
+    "nhan": "Adam"
    }
   ],
-  "poster_folder": 281,
-  "duong_dan": "E:/oneshottramcanh/trungkl-1736947694440449199/output"
+  "poster_folder": 280,
+  "duong_dan": "E:/oneshottramcanh/trungkl-1736947694440449199/output_poster_rap"
  },
- "cap_nhat_luc": "2026-12-08T14:35:21+07:00",
+ "cap_nhat_luc": "2027-01-02T00:43:55+07:00",
  "can_dang": true,
  "rui_ro": {
   "ket_luan": {
