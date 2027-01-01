@@ -31,15 +31,9 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 57,
-  "luc": "2027-01-01T19:00:18+07:00",
+  "so_video": 40,
+  "luc": "2027-01-01T19:16:51+07:00",
   "poster": [
-   {
-    "folder": 493,
-    "so_video": 17,
-    "duong_dan": "E:/oneshottramcanh/sungbongbong-1738900019092227207/output_poster",
-    "nhan": "Adam"
-   },
    {
     "folder": 494,
     "so_video": 20,
@@ -47,16 +41,16 @@
     "nhan": "nha.cua.mit"
    },
    {
-    "folder": null,
+    "folder": 493,
     "so_video": 20,
-    "duong_dan": "E:/oneshottramcanh/sungbongbong-1738900019092227207/output_rap",
+    "duong_dan": "E:/oneshottramcanh/sungbongbong-1738900019092227207/output_poster_rap",
     "nhan": "rap"
    }
   ],
-  "poster_folder": null,
-  "duong_dan": "E:/oneshottramcanh/sungbongbong-1738900019092227207/output_rap"
+  "poster_folder": 493,
+  "duong_dan": "E:/oneshottramcanh/sungbongbong-1738900019092227207/output_poster_rap"
  },
- "cap_nhat_luc": "2027-01-01T19:00:18+07:00",
+ "cap_nhat_luc": "2027-01-01T19:16:51+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
