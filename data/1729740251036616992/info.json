@@ -32,12 +32,20 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 17,
-  "luc": "2026-10-24T16:08:15+07:00",
+  "so_video": 19,
+  "luc": "2027-01-02T01:18:24+07:00",
+  "poster": [
+   {
+    "folder": 218,
+    "so_video": 19,
+    "duong_dan": "E:/oneshottramcanh/keo jelly 1729740251036616992/output_poster_rap",
+    "nhan": "Adam"
+   }
+  ],
   "poster_folder": 218,
-  "duong_dan": "E:/oneshottramcanh/keo jelly 1729740251036616992/output_poster"
+  "duong_dan": "E:/oneshottramcanh/keo jelly 1729740251036616992/output_poster_rap"
  },
- "cap_nhat_luc": "2026-11-16T08:46:08+07:00",
+ "cap_nhat_luc": "2027-01-02T01:18:24+07:00",
  "can_dang": true,
  "rui_ro": {
   "ket_luan": {
