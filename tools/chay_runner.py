@@ -155,6 +155,37 @@ def _mo_kho_radar(thu_muc: Path, bay_gio, canh_bao: list[str]):
         return None
 
 
+def _bat_doi_ai(thu_muc: Path, kho, hm: dict, mt, che, canh_bao: list[str], con_song: list[int]):
+    """Đội AI (docs/doi-ai.md §4.4, DA-B4): BẬT CHỈ KHI `KHO_DOI_AI` == "1" ĐÚNG (mặc định TẮT; "0", " 1 ", "true"... đều là tắt). Dựng
+    `KhoDoiAi` + `QuanLyChat` (chữ ký chuẩn DA-A1; `canh_bao` là CHÍNH list của runner) rồi `khoi_phuc(con_song_pid=...)`
+    — gọi SAU `bo.khoi_dong()` và TRƯỚC `serve_forever`, không cần `khoa_ghi` (§4.3). Lỗi dựng → cảnh báo /suc-khoe,
+    trả None (runner chạy tiếp, route 503); `khoi_phuc` ném → cảnh báo nhưng vẫn trả đối tượng đã dựng."""
+    if os.environ.get("KHO_DOI_AI", "") != "1":
+        return None
+    kho_chat = None
+    try:
+        from runner.doi_ai_api import DoiAi
+        from runner.doi_ai_chat import QuanLyChat
+        from runner.doi_ai_danh_ba import doc_danh_ba
+        from runner.doi_ai_kho import KhoDoiAi
+        kho_chat = KhoDoiAi(str(thu_muc / "doi_ai.db"))
+        duong_db = str(thu_muc / "runner.db")
+        ql = QuanLyChat(kho_chat, kho, hm, lambda: doc_danh_ba(), mt, thu_muc, duong_db, che, canh_bao)
+        doi_ai = DoiAi(ql, kho_chat, lambda: doc_danh_ba(), duong_db)
+    except Exception as e:  # noqa: BLE001 — lỗi Đội AI không được chặn runner
+        log.error("không dựng được Đội AI (%s: %s) — Đội AI tắt, runner chạy tiếp", type(e).__name__, e)
+        canh_bao.append(f"Đội AI chưa bật: không dựng được ({type(e).__name__}) — xem runner.log")
+        if kho_chat is not None:
+            kho_chat.dong_ket_noi()
+        return None
+    try:
+        ql.khoi_phuc(con_song_pid=con_song)
+    except Exception as e:  # noqa: BLE001 — khôi phục dở không được chặn runner
+        log.exception("Đội AI khoi_phuc lỗi")
+        canh_bao.append(f"Đội AI: khôi phục cuộc chat sau khởi động lại lỗi ({type(e).__name__}) — xem runner.log")
+    return doi_ai
+
+
 def _stdout_utf8() -> None:
     """FX-26 e): console/pipe cp1252 (bật từ Startup, không PYTHONIOENCODING) không in được tiếng Việt → --help và log
     stderr chết vì UnicodeEncodeError. Đổi stdout/stderr sang UTF-8 (errors="replace"); không có stream (pythonw) hoặc
@@ -184,6 +215,7 @@ def main(argv: list[str] | None = None) -> int:
     bo = None
     kho_hoc = None
     kho_radar = None
+    doi_ai = None
     try:
         _cai_log(thu_muc)
         log.info("bắt đầu runner pid %s, dữ liệu %s, mã %s", os.getpid(), thu_muc, THU_MUC_APP)
@@ -274,11 +306,13 @@ def main(argv: list[str] | None = None) -> int:
                 log.error("không nạp được runner/api.py: %s", e)
                 return 5
             from http.server import ThreadingHTTPServer
+            doi_ai = _bat_doi_ai(thu_muc, kho, hm, mt, che, canh_bao, kq.get("con_song") or [])
             # A-5 (§7.6): trả lời trong phiên sống taovideo đi thẳng vào stdin qua BoChay
             handler = api.tao_handler(kho, mt, khoa_runner, kcc, hm, canh_bao,
                                       bo.bao_huy, bo.doc_log, bo.trang_thai_lan, che=che,
                                       tra_loi_song=bo.tra_loi_song, co_phien_song=bo.co_phien_song,
-                                      nhan_tin_song=bo.nhan_tin_song, kho_hoc=kho_hoc, kho_radar=kho_radar)
+                                      nhan_tin_song=bo.nhan_tin_song, kho_hoc=kho_hoc, kho_radar=kho_radar,
+                                      doi_ai=doi_ai)
             try:
                 srv = ThreadingHTTPServer(("127.0.0.1", ts.cong), handler)
             except OSError as e:
@@ -311,6 +345,12 @@ def main(argv: list[str] | None = None) -> int:
                 srv.server_close()
             except OSError as e:
                 log.error("lỗi đóng HTTP: %s", e)
+        if doi_ai is not None:
+            try:
+                doi_ai.quan_ly.dung_het()               # giết phiên chat còn sống, tin chưa trả lời → loi
+                doi_ai.kho_chat.dong_ket_noi()
+            except Exception:  # noqa: BLE001 — vẫn phải nhả khoá bên dưới
+                log.exception("lỗi dừng Đội AI")
         if kho_hoc is not None:
             try:
                 kho_hoc.dong()                  # kết nối của luồng chính (luồng làn là daemon, chết theo tiến trình)

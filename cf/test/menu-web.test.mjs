@@ -61,13 +61,13 @@ test("mnMuc: đủ bảng §2.3 cho chủ kho và người thường", () => {
 });
 
 // ---------- mnNavHtml ----------
-test("mnNavHtml: chủ 6 mục đúng thứ tự (mục 5 Poster V2, mục 6 Radar UID), có icon/nhãn/aria-label, huy hiệu viec-hh trên Máy nhà; người thường đúng 1 mục 'Sản phẩm'", () => {
+test("mnNavHtml: chủ 7 mục đúng thứ tự (mục 5 Poster V2, mục 6 Radar UID, mục 7 Đội AI), có icon/nhãn/aria-label, huy hiệu viec-hh trên Máy nhà; người thường đúng 1 mục 'Sản phẩm'", () => {
   const h = F.mnNavHtml(true);
   const a = [...h.matchAll(/<a href="([^"]+)" data-nav="([\w-]+)" aria-label="([^"]+)"/g)].map((m) => [m[1], m[2], m[3]]);
   assert.deepEqual(a, [["#/", "hom-nay", "Hôm nay"], ["#/kho", "kho", "Sản phẩm"], ["#/can-quay", "can-quay", "Cần quay"],
-    ["#/may-nha", "may-nha", "Máy nhà"], ["#/poster", "poster", "Poster V2"], ["#/theo-doi", "theo-doi", "Radar UID"]]);
-  assert.equal((h.match(/<a\b/g) || []).length, 6);
-  assert.equal((h.match(/class="mn-ic" aria-hidden="true"/g) || []).length, 6);
+    ["#/may-nha", "may-nha", "Máy nhà"], ["#/poster", "poster", "Poster V2"], ["#/theo-doi", "theo-doi", "Radar UID"], ["#/doi-ai", "doi-ai", "Đội AI"]]);
+  assert.equal((h.match(/<a\b/g) || []).length, 7);
+  assert.equal((h.match(/class="mn-ic" aria-hidden="true"/g) || []).length, 7);
   assert.ok(!/Duyệt video|Đăng bài|#\/duyet|#\/dang/.test(h), "đã gỡ Duyệt video + Đăng bài (2026-11-19)");
   assert.equal((h.match(/id="viec-hh"/g) || []).length, 1, "huy hiệu đúng 1 chỗ");
   assert.match(h, /data-nav="may-nha"(?:(?!<\/a>)[^])*<span class="huy-hieu" id="viec-hh" hidden><\/span><\/a><a href="#\/poster"/, "huy hiệu nằm trong mục Máy nhà");
@@ -167,9 +167,9 @@ test("D15 mnRoute #/hoc: chủ kho → hcRender(phiên mới), trả true; thi�
   assert.equal(await x.K.mnRoute("#/hoc", true), true);
   assert.deepEqual(x.goi, ["hcRender:1"]);
   assert.equal(x.K.phien(), 1);
-  assert.equal((F.mnNavHtml(true).match(/<a\b/g) || []).length, 6);
+  assert.equal((F.mnNavHtml(true).match(/<a\b/g) || []).length, 7);
   assert.ok(!/#\/hoc/.test(F.mnNavHtml(true)), "không có mục menu #/hoc");
-  assert.equal(F.mnMENU.length, 6);
+  assert.equal(F.mnMENU.length, 7);
 });
 
 test("D16 mnRoute #/theo-doi: chủ kho → rduDung rồi rduRender(phiên mới), trả true; người thường → CHI_CHU_HTML, không gọi rduRender; thiếu radar-uid.js → 'đang cập nhật'; rduDung chạy ở MỌI route", async () => {
@@ -328,7 +328,7 @@ test("app.js renderUser + danhDauNav: dùng mnNavHtml/mnMuc khi có khung.js; g�
   }
   for (const u of ["nhan", "comeofage"]) {
     const x = dungNavApp(u, `#/sua/${UID}/0123456789abcdef`, true);
-    assert.equal((x.nav.match(/<a\b/g) || []).length, 6);
+    assert.equal((x.nav.match(/<a\b/g) || []).length, 7);
     assert.equal(x.body.dataset.vai, "chu");
     assert.equal(x.body.dataset.trang, "sua");
     assert.ok(!/suc-khoe/.test(x.user), "đã có mục Máy nhà, bỏ 🩺 góc phải");
@@ -454,12 +454,12 @@ test("menu.css: chỉ áp cho chủ kho; cột trái ≥900px; thanh đáy 6 ô 
   assert.ok(!/overflow-x: (auto|scroll)/.test(boChuThich), "không cuộn ngang");
 });
 
-test("index.html: menu.css sau style.css, poster.css sau menu.css; script đúng thứ tự loi → homnay → hoc → viec → khung → poster → 9 pv-* → app → sua → radar-uid", () => {
+test("index.html: menu.css sau style.css, poster.css sau menu.css; script đúng thứ tự loi → homnay → hoc → viec → khung → poster → 9 pv-* → app → sua → radar-uid → doi-ai", () => {
   const css = [...HTML.matchAll(/<link rel="stylesheet" href="([^"?]+)/g)].map((m) => m[1]);
   assert.deepEqual(css, ["style.css", "menu.css", "poster.css"]);
   const js = [...HTML.matchAll(/<script src="([^"?]+)\?v=\d+" defer><\/script>/g)].map((m) => m[1]).filter((s) => !s.startsWith("vendor/"));
   assert.deepEqual(js, ["loi.js", "homnay.js", "hoc.js", "viec.js", "khung.js", "poster.js", "pv-dashboard.js", "pv-accounts.js",
-    "pv-folders.js", "pv-calendar.js", "pv-views.js", "pv-queue.js", "pv-post.js", "pv-logs.js", "pv-settings.js", "app.js", "sua.js", "radar-uid.js"]);
+    "pv-folders.js", "pv-calendar.js", "pv-views.js", "pv-queue.js", "pv-post.js", "pv-logs.js", "pv-settings.js", "app.js", "sua.js", "radar-uid.js", "doi-ai.js"]);
   assert.ok(!/app\.js\?v=20"|viec\.js\?v=9"/.test(HTML), "đã nâng ?v app.js, viec.js");
 });
 
@@ -477,7 +477,7 @@ const SCRIPTS = [...HTML.matchAll(/<script src="([^"?]+)(?:\?[^"]*)?"/g)].map((m
 const THIEU = SCRIPTS.filter((s) => !existsSync(duong(s)));
 const CO = SCRIPTS.filter((s) => existsSync(duong(s)));
 // Poster V2 (docs/poster-v2-tren-web.md §6.3): poster.js "pv" + 9 trang con; pv-*.js chưa có (lượt sau) thì phần của file đó skip.
-const TIEN_TO = { "khung.js": "mn", "poster.js": "pv", "hoc.js": "hc", "radar-uid.js": "rdu",
+const TIEN_TO = { "khung.js": "mn", "poster.js": "pv", "hoc.js": "hc", "radar-uid.js": "rdu", "doi-ai.js": "da",
   "pv-dashboard.js": "pvdb", "pv-views.js": "pvvi", "pv-logs.js": "pvlo", "pv-settings.js": "pvse", "pv-accounts.js": "pvac",
   "pv-post.js": "pvpo", "pv-folders.js": "pvfo", "pv-calendar.js": "pvca", "pv-queue.js": "pvqu" };
 const tenDinh = (src) => [...src.matchAll(/^(?:async )?function\*? ?(\w+)|^(?:const|let|var|class) (\w+)/gm)].map((m) => m[1] || m[2]);

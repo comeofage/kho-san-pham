@@ -39,6 +39,10 @@ def test_hang_so_dung_tai_lieu():
         "hoc_bat_ngay": 1, "hoc_hieu_luc_toi_da": 5, "quet_view_ngay": 3,
         # Radar UID (docs/radar-uid.md §6.4): cầu dao, trần GET EchoTik/ngày, số việc API tạo/ngày
         "radar_uid_bat": 1, "radar_uid_goi_ngay": 60, "radar_uid_chay_ngay": 6,
+        # D19 Đội AI (docs/doi-ai.md §5.4)
+        "doi_ai_bat": 1, "doi_ai_phien_dong_thoi": 2, "doi_ai_phien_ngay": 20, "doi_ai_tin_ngay": 100,
+        "doi_ai_usd_ngay": 5.0, "doi_ai_usd_phien": 1.0, "doi_ai_luot_phien": 30, "doi_ai_ranh_dong_s": 600,
+        "doi_ai_het_han_tin_s": 900,
     }
     assert TRAN_LUOT == {"radar_ban_tin": 40, "phan_tich_uid": 250, "muse_clip": 120,
                          "poster_len_lich": 60, "taovideo": 1500}

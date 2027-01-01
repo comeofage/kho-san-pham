@@ -13,6 +13,7 @@ const mnMENU = [
   { ma: "may-nha", href: "#/may-nha", ic: "⚙", ten: "Máy nhà", ngan: "Máy nhà" },
   { ma: "poster", href: "#/poster", ic: "📮", ten: "Poster V2", ngan: "Poster" },
   { ma: "theo-doi", href: "#/theo-doi", ic: "📡", ten: "Radar UID", ngan: "Radar" },
+  { ma: "doi-ai", href: "#/doi-ai", ic: "🤖", ten: "Đội AI", ngan: "AI" },
 ];
 
 // hash → {trang, id}. trang ∈ "goc" | "kho" | "can-quay" | "cu" | "may-nha" | "sua" | "viec-ct" | "poster" | "hoc" | "theo-doi" | "".
@@ -25,6 +26,9 @@ function mnPhanTichHash(hash) {
   if (h === "#/kho" || /^#\/sp\/.+$/.test(h)) return { trang: "kho", id: "" };
   if (h === "#/can-quay") return { trang: "can-quay", id: "" };
   if (h === "#/hoc") return { trang: "hoc", id: "" };
+  // Đội AI (docs/doi-ai.md §9): #/doi-ai, #/doi-ai/<mã agent>; MỌI hash bắt đầu "#/doi-ai" khác (vd #/doi-aix) cũng là trang này
+  // với id rỗng — mnRoute thấy hash không đúng dạng chuẩn thì location.replace("#/doi-ai").
+  if (h.startsWith("#/doi-ai")) { const da = h.match(/^#\/doi-ai\/([a-z0-9-]{1,40})$/); return { trang: "doi-ai", id: da ? da[1] : "" }; }
   if (h === "#/theo-doi") return { trang: "theo-doi", id: "" }; // Radar UID (D16): mục menu thứ 6, trang danh sách UID chính
   const rd = h.match(/^#\/theo-doi\/(\d{19})$/); // RU-W6: chi tiết 1 UID chính; id luôn là CHUỖI 19 số (> 2^53), sai dạng → hash lạ
   if (rd) return { trang: "theo-doi", id: rd[1] };
@@ -41,7 +45,7 @@ function mnPhanTichHash(hash) {
 // Mục menu đang mở (bảng §2.3). Người thường: trang mặc định là Kho; trang chủ kho → "" (đang xem câu chặn).
 function mnMuc(hash, chu) {
   const t = mnPhanTichHash(hash).trang;
-  const muc = { goc: chu ? "hom-nay" : "kho", kho: "kho", "can-quay": "can-quay", "may-nha": "may-nha", "viec-ct": "may-nha", poster: "poster", hoc: "hom-nay", "theo-doi": "theo-doi" }[t] || "";
+  const muc = { goc: chu ? "hom-nay" : "kho", kho: "kho", "can-quay": "can-quay", "may-nha": "may-nha", "viec-ct": "may-nha", poster: "poster", hoc: "hom-nay", "theo-doi": "theo-doi", "doi-ai": "doi-ai" }[t] || "";
   if (chu) return muc;
   return t === "" ? "kho" : muc === "kho" ? "kho" : "";
 }
@@ -84,11 +88,18 @@ const mnCHUA_CO = `<p class="center muted">Trang đang được cập nhật. <a
 async function mnRoute(hash, chu) {
   if (typeof pvDung === "function") pvDung(); // Poster V2: xoá hẹn giờ, ngừng hỏi lệnh nền, bỏ kết quả muộn (poster.js)
   if (typeof rduDung === "function") rduDung(); // Radar UID: xoá hẹn giờ hỏi lại, bỏ kết quả muộn (radar-uid.js)
+  if (typeof daDung === "function") daDung(); // Đội AI: xoá hẹn giờ poll, bỏ kết quả muộn (doi-ai.js)
   const { trang, id } = mnPhanTichHash(hash);
-  if (!["can-quay", "may-nha", "cu", "poster", "hoc", "theo-doi"].includes(trang)) return false;
+  if (!["can-quay", "may-nha", "cu", "poster", "hoc", "theo-doi", "doi-ai"].includes(trang)) return false;
   const phien = ++phienCT;
   if (!chu) { $("#app").innerHTML = CHI_CHU_HTML; return true; }
   // Link cũ #/duyet[/<id>], #/dang[/<id>] (2 trang đã gỡ 2026-11-19): có SP → trang SP, không → Poster V2.
+  if (trang === "doi-ai") {
+    const chuan = id ? `#/doi-ai/${id}` : "#/doi-ai"; // hash lạ (#/doi-aix, #/doi-ai/) → về trang chuẩn; hashchange gọi route() lại
+    if (hash !== chuan) { location.replace(chuan); return true; }
+    if (typeof daRender === "function") await daRender(phien, id); else $("#app").innerHTML = mnCHUA_CO;
+    return true;
+  }
   if (trang === "cu") { location.replace(id ? `#/sp/${id}` : "#/poster"); return true; }
   if (trang === "can-quay") await mnRenderCanQuay(phien);
   else if (trang === "may-nha") await mnRenderMayNha(phien);

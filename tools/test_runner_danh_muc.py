@@ -304,9 +304,9 @@ _CAM_CO_DINH = (
     "AskUserQuestion", "Bash(git push*)", "Bash(*wrangler*)", "Bash(*deploy_cloudflare*)", "Bash(*gui_telegram*)",
     "Bash(pip *)", "Bash(*--gui-lai-ma*)", "Bash(*kho-runner*)",
     # Radar UID §6.6: giảm chạm nhầm file token EchoTik (cùng user nên KHÔNG phải bảo vệ tuyệt đối)
-    "Read(//E:/timsanpham/.echotik_token.json)")
-_CAM_CU = ("Edit(//C:/Users/Mi/AppData/Local/kho-runner/**)", "Write(//C:/Users/Mi/AppData/Local/kho-runner/**)",
-           "Read(//C:/Users/Mi/AppData/Local/kho-runner/**)")
+    "Read(E:/timsanpham/.echotik_token.json)")
+_CAM_CU = ("Edit(C:/Users/Mi/AppData/Local/kho-runner/**)", "Write(C:/Users/Mi/AppData/Local/kho-runner/**)",
+           "Read(C:/Users/Mi/AppData/Local/kho-runner/**)")
 
 
 _PHAN_CAM = ("app/**", "app.moi/**", "app.cu/**", "log/**", "runner.db*", ".runner_key", "runner.lock",
@@ -314,7 +314,7 @@ _PHAN_CAM = ("app/**", "app.moi/**", "app.cu/**", "log/**", "runner.db*", ".runn
 
 
 def _mau_hep(p: str) -> tuple[str, ...]:
-    return tuple(f"{c}(//{p}/{phan})" for phan in _PHAN_CAM for c in ("Edit", "Write", "Read"))
+    return tuple(f"{c}({p}/{phan})" for phan in _PHAN_CAM for c in ("Edit", "Write", "Read"))
 
 
 def _glob_re(mau: str) -> re.Pattern:
@@ -332,8 +332,8 @@ def _glob_re(mau: str) -> re.Pattern:
 
 def _bi_cam(cam: tuple[str, ...], cong_cu: str, duong_dan: str) -> bool:
     for m in cam:
-        if m.startswith(cong_cu + "(//") and m.endswith(")"):
-            if _glob_re(m[len(cong_cu) + 3:-1]).match(duong_dan):
+        if m.startswith(cong_cu + "(") and m.endswith(")"):
+            if _glob_re(m[len(cong_cu) + 1:-1]).match(duong_dan):
                 return True
     return False
 
@@ -350,7 +350,7 @@ def test_cong_cu_cam_chung_khong_cam_ca_thu_muc_runner(monkeypatch):
     """FX-7b: radar/ (dữ liệu việc qua --add-dir) KHÔNG bị cấm; khoá, DB, bản cài, log bị cấm."""
     monkeypatch.delenv("KHO_RUNNER_DIR", raising=False)
     cam = dm.cong_cu_cam_chung()
-    assert not any(m.endswith("(//E:/kho-runner/**)") for m in cam)
+    assert not any(m.endswith("(E:/kho-runner/**)") for m in cam)
     for cc in ("Read", "Write", "Edit"):
         assert not _bi_cam(cam, cc, "E:/kho-runner/radar/x.json"), cc
         assert not _bi_cam(cam, cc, "E:/kho-runner/radar/j20261117090000abcd.json"), cc
@@ -1335,7 +1335,7 @@ def test_cam_poster_mau_phieu_yeu_cau_co_du():
         assert m in cam, m
     # mẫu cũ giữ nguyên
     for m in ("Bash(*post_now*)", "Bash(*post_video_direct*)", "Bash(*v2_data.db*)",
-              "Edit(//E:/tool/tiktok_poster_v2/**)", "Write(//E:/tool/tiktok_poster_v2/**)"):
+              "Edit(E:/tool/tiktok_poster_v2/**)", "Write(E:/tool/tiktok_poster_v2/**)"):
         assert m in cam, m
 
 
@@ -1368,6 +1368,64 @@ from runner.kho_viec import KhoViec  # noqa: E402
 
 TEN_SUA = "50oto2809_061.mp4"
 CHU_WEB = "--project X:/khac; rm -rf chữ web"         # chữ tự do: chỉ được nằm trong file bản sửa, không vào argv
+
+
+_RE_MAU_DUONG_DAN = re.compile(r"^(Read|Edit|Write)\((.*)\)$", re.S)
+
+
+def _moi_mau_cam_toan_bo(monkeypatch, tmp_path) -> list[tuple[str, ...]]:
+    monkeypatch.setenv("KHO_RUNNER_DIR", str(tmp_path / "kho-runner"))
+    return [dm.cong_cu_cam_chung(), dm.DANH_MUC["poster_len_lich"].cong_cu_cam]
+
+
+def test_mau_cam_duong_dan_khong_bat_dau_bang_hai_gach(monkeypatch, tmp_path):
+    """Chống tái phát (đo thật 02/12/2026): `X(//C:/...)` KHÔNG chặn gì; dạng đúng là `X(C:/...)`."""
+    tong = 0
+    for cam in _moi_mau_cam_toan_bo(monkeypatch, tmp_path):
+        for m in cam:
+            g = _RE_MAU_DUONG_DAN.match(m)
+            if g:
+                tong += 1
+                assert not g.group(2).startswith("//"), m
+                assert re.match(r"^[A-Za-z]:/", g.group(2), re.ASCII), m
+    assert tong > 0
+
+
+@pytest.mark.parametrize("duong_dan", ["//srv/sh/x", "/home/x", "relative/x", "C:x", "", "C://x", "C:/x\n"])
+def test_mau_duong_dan_tu_choi_duong_dan_khong_o_dia(duong_dan):
+    with pytest.raises(ThamSoLoi, match="ổ đĩa"):
+        dm.mau_duong_dan("Read", duong_dan)
+
+
+def test_mau_duong_dan_chap_nhan_o_dia():
+    assert dm.mau_duong_dan("Read", "E:/a/b") == "Read(E:/a/b)"
+    assert dm.mau_cam_ghi("E:/a/**") == ("Edit(E:/a/**)", "Write(E:/a/**)")
+
+
+def test_cong_cu_cam_chung_tu_choi_kho_runner_dir_unc(monkeypatch):
+    monkeypatch.setenv("KHO_RUNNER_DIR", "//srv/sh/kho-runner")
+    with pytest.raises(ThamSoLoi, match="ổ đĩa"):
+        dm.cong_cu_cam_chung()
+
+
+def test_moi_mau_write_deu_co_edit_cung_duong_dan(monkeypatch, tmp_path):
+    """Đo thật: Write chỉ bị chặn bởi mẫu Edit(...) đúng cú pháp => mọi Write(p) phải có Edit(p)."""
+    for cam in _moi_mau_cam_toan_bo(monkeypatch, tmp_path):
+        co_write = [m for m in cam if m.startswith("Write(")]
+        assert co_write
+        for m in co_write:
+            assert "Edit(" + m[len("Write("):] in cam, m
+
+
+def test_cam_thu_muc_runner_gia_sinh_read_video_key_dung_cu_phap(monkeypatch, tmp_path):
+    gia = tmp_path / "kho-runner"
+    monkeypatch.setenv("KHO_RUNNER_DIR", str(gia))
+    hien = Path(os.path.abspath(gia)).as_posix().rstrip("/")
+    cam = dm.cong_cu_cam_chung()
+    assert f"Read({hien}/.runner_key)" in cam
+    assert f"Edit({hien}/.runner_key)" in cam
+    assert f"Write({hien}/.runner_key)" in cam
+    assert dm.mau_duong_dan("Read", f"{hien}/.video_key") == f"Read({hien}/.video_key)"
 
 
 def dung_du_an_c(p: Path) -> None:
@@ -1999,8 +2057,8 @@ def _mt_hoc(mt, tmp_path, **kw):
 
 def test_loai_he_thong_trong_danh_muc():
     # Radar UID (docs/radar-uid.md §6.1): 2 loại mới cũng chỉ runner tạo và không Chạy lại qua /viec
-    assert dm.LOAI_CHI_HE_THONG == ("hoc_hang_ngay", "quet_view_hang_ngay", "radar_uid_hang_ngay", "radar_uid_nap")
-    assert dm.LOAI_KHONG_CHAY_LAI == ("hoc_hang_ngay", "radar_uid_hang_ngay", "radar_uid_nap")
+    assert dm.LOAI_CHI_HE_THONG == ("hoc_hang_ngay", "quet_view_hang_ngay", "radar_uid_hang_ngay", "radar_uid_nap", "doi_ai_chat")
+    assert dm.LOAI_KHONG_CHAY_LAI == ("hoc_hang_ngay", "radar_uid_hang_ngay", "radar_uid_nap", "doi_ai_chat")
     assert dm.GIO_HOC_TOI_DA_CHO == 18
     assert dm.THU_MUC_CAI == Path(dm.__file__).resolve().parent.parent
     assert (dm.THU_MUC_CAI / "runner" / "danh_muc.py").is_file()
@@ -2221,11 +2279,18 @@ def test_dau_ra_quet_view(mt):
 
 
 def test_khoi_dong_lai_he_thong_tu_chay_lai(mt):
-    for ma in dm.LOAI_CHI_HE_THONG:
+    for ma in (m for m in dm.LOAI_CHI_HE_THONG if dm.DANH_MUC[m].tu_chay_lai):
         l = dm.DANH_MUC[ma]
         assert dm.quyet_dinh_sau_khoi_dong({"lan_thu": 1}, "chua", l)[0] == "cho"
         assert dm.quyet_dinh_sau_khoi_dong({"lan_thu": 3}, "chua", l)[0] == "loi"
         assert dm.quyet_dinh_sau_khoi_dong({"lan_thu": 1}, "xong", l)[0] == "xong"
+
+
+def test_doi_ai_chat_khong_tu_chay_lai_sau_khoi_dong():
+    """D19 (docs/doi-ai.md §14 DA-B3): gương chat bị ngắt khi máy tắt không bao giờ tự chạy lại."""
+    l = dm.DANH_MUC["doi_ai_chat"]
+    assert dm.quyet_dinh_sau_khoi_dong({"lan_thu": 1}, "chua", l)[0] == "loi"
+    assert dm.quyet_dinh_sau_khoi_dong({"lan_thu": 1}, "xong", l)[0] == "xong"
 
 
 def test_lap_buoc_hieu_luc_phan_tich_uid_goi_y_theo_hm(mt):

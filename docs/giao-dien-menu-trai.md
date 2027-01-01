@@ -148,6 +148,22 @@ Bảng §2.2 là thiết kế đợt 8 (D12). Từ 2026-11-19 hai mục Duyệt 
 - Thanh đáy màn hẹp: 6 ô (`menu.css` `minmax(0, 1fr)`, không sửa `menu.css`). Người thường: vẫn đúng 1 mục "Sản phẩm", không đổi.
 - Các câu "menu 6 mục" ở đầu tài liệu (§0 và danh sách "Người dùng đã chốt") là **6 mục của D12 (có Duyệt video và Đăng bài)**, khác tập 6 mục hiện hành ở trên; tập hiện hành lấy theo bảng này và `khung.js`.
 
+### 2.2b Cập nhật 2026-12-03 (D19, Đội AI): thêm mục "🤖 Đội AI" (phiếu DA-W3; code xong trên nhánh local `feat/doi-ai-gd1`, chưa deploy, chưa mở trang thật trên trình duyệt)
+
+Nền của nhánh `feat/doi-ai-gd1` (từ `main`, CHƯA có phiên Lồng tiếng) có 6 mục ở §2.2a; Đội AI là mục **7**. **Khi gộp với phiên Lồng tiếng** (đang có mục Lồng tiếng) menu của chủ kho thành **9 mục** (Đội AI là mục cuối, 🤖 sau Lồng tiếng), nên các con số và mốc `?v` dưới đây đổi theo (cột "nền worktree" và "sau khi gộp"). Nguồn thật: `web/khung.js` `mnMENU` (`:9-17`).
+
+| # | `ma` | Route | Ic | Tên / nhãn thanh đáy | Trang | Ai thấy |
+|---|---|---|---|---|---|---|
+| 7 (nền worktree) / 9 (sau khi gộp Lồng tiếng) | `doi-ai` | `#/doi-ai`, `#/doi-ai/<mã agent>` | 🤖 | **Đội AI** / AI | `daRender` (`web/doi-ai.js`, `docs/doi-ai.md` §9) | Chủ kho |
+
+- `mnPhanTichHash` (`web/khung.js:29-31`): mọi hash bắt đầu bằng `#/doi-ai` ⇒ `{trang:"doi-ai", id}` với `id` = mã agent nếu đúng `^#\/doi-ai\/([a-z0-9-]{1,40})$`, ngược lại `id:""`. `mnMuc` (`:48`): `doi-ai` ⇒ mục `doi-ai`; người thường ⇒ `""`.
+- `mnRoute` (`:88-110`): dòng đầu gọi thêm `daDung()` qua `typeof` (xoá hẹn giờ hỏi lại, bỏ phản hồi muộn, `web/doi-ai.js:202`); người thường thấy `CHI_CHU_HTML`; chủ kho: hash KHÁC dạng chuẩn (`#/doi-aix`, `#/doi-ai/` ...) ⇒ `location.replace("#/doi-ai")` rồi `hashchange` gọi `route()` lại; đúng dạng ⇒ `daRender(phien, id)` (chưa nạp `doi-ai.js` thì hiện `mnCHUA_CO`).
+- Đếm menu chủ kho: nền worktree 6 → **7** (người thường vẫn đúng 1 mục "Sản phẩm", không đổi). Đã đổi trong test: `cf/test/menu-web.test.mjs` (dòng 68-70, 170/172, 331 và thứ tự script `:462`), `cf/test/homnay-web.test.mjs:956,971`, `cf/test/poster-web.test.mjs:728,739,776,782`, `cf/test/radar-uid-web.test.mjs:994-995`; thêm `"doi-ai.js": "da"` vào `TIEN_TO` (`menu-web.test.mjs`, tên cấp đỉnh của `doi-ai.js` đều bắt đầu `da`). **Khi gộp với Lồng tiếng** các dòng đếm này phải thành **9** (không phải 7) và các test của phiên Lồng tiếng (`cf/test/long-tieng-web.test.mjs`: tiêu đề/đếm `:655,660,664`, neo cuối menu `:665`, thứ tự script `:716-717`, chuỗi `?v` `:719-720`) phải đổi theo: regex neo cuối mục menu của Lồng tiếng không còn kết thúc ở mục cuối.
+- Phiên bản tài nguyên (`web/index.html`): nền worktree `khung.js?v=8`, `menu.css?v=2`, `doi-ai.js?v=1` (đặt SAU `radar-uid.js`, script cuối trước `</head>`). **Khi gộp với Lồng tiếng: `khung.js?v=10`, `menu.css?v=4`, và `doi-ai.js` đặt SAU `long-tieng.js`** (mốc v do hai phiên cùng tăng; số cuối cùng lấy theo bản đã gộp, test `?v` ở `poster-web.test.mjs:782`, `long-tieng-web.test.mjs:719-720` phải khớp).
+- CSS: khối `.da-*` thêm vào CUỐI `web/menu.css` (không file CSS mới vì test ghim số file CSS), mọi quy tắc đều `body[data-vai="chu"]` như cả file; bố cục: bảng đội 260px bên trái + khung chat bên phải ở ≥900px, điện thoại: bảng đội thu thành danh sách trên cùng (`max-height: 40vh`).
+- Trang Đội AI KHÔNG đổi Worker/`viec.js`: thẻ đề xuất việc chỉ hiện liên kết `#/sp/<uid>` (nếu đề xuất có `uid`) hoặc `#/may-nha` (không có `uid`), không dùng `#/kho/<uid>`, không có nút "Giao việc này" (Q19).
+- **Chưa kiểm:** chưa mở trang thật trên trình duyệt; chỉ có test node với DOM/`fetch` giả (`cf/test/doi-ai-web.test.mjs`).
+
 ### 2.3 `mnMuc(hash, chu)` → tên mục đang mở
 
 Kết quả ∈ `"hom-nay" | "kho" | "can-quay" | "duyet" | "dang" | "may-nha" | ""`.

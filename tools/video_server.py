@@ -151,6 +151,25 @@ R_HOC_GHI = ("POST", ())
 # /r/radar/* (docs/radar-uid.md §7, RU-B4): GET chỉ bang + uid/<uid>, mọi đường khớp RE_R còn lại chỉ POST; không query.
 R_RADAR_GET = re.compile(r"^/r/radar/(bang|uid/\d{19})$")
 RE_R_QUERY_GT = re.compile(r"^[A-Za-z0-9_,-]{0,40}$", re.ASCII)
+# /r/doi-ai/* (docs/doi-ai.md §5.1, DA-W2): RE_R gốc ở trên giữ nguyên, ghép thêm các tuyến Đội AI (chỉ thêm dòng). Tuyến khớp NGUYÊN
+# CHUỖI từng đoạn: id cuộc chat = 16 hex thường, mã agent = [a-z0-9-]{1,40}. Mỗi (tuyến, method) có khoá query riêng (tuyen_doi_ai).
+RE_R_DOI_AI = re.compile(r"^/r/doi-ai/(ban-doi|chat(/[a-f0-9]{16}(/(tin|dong|dung|mo-khoa))?)?|agent/[a-z0-9-]{1,40}/mo-hinh)$", re.ASCII)
+RE_R = re.compile("(?:" + RE_R.pattern + ")|(?:" + RE_R_DOI_AI.pattern + ")", re.ASCII)
+RE_R_DOI_AI_CHAT_ID = re.compile(r"^/r/doi-ai/chat/[a-f0-9]{16}$", re.ASCII)
+
+
+def tuyen_doi_ai(path: str, method: str) -> tuple[str, tuple]:
+    """(method duy nhất cho phép, khoá query cho phép) của path /r/doi-ai/* đã khớp RE_R; method khác → 405 ở chuyen_tiep_runner.
+    /r/doi-ai/chat có hai method: GET (khoá agent) và POST (không query)."""
+    if path == "/r/doi-ai/ban-doi":
+        return "GET", ()
+    if path == "/r/doi-ai/chat":
+        return ("POST", ()) if method == "POST" else ("GET", ("agent",))
+    if RE_R_DOI_AI_CHAT_ID.fullmatch(path):
+        return "GET", ("tu",)
+    return "POST", ()
+
+
 R_HEADER = ("x-runner-key", "x-ky", "x-ky-ngay", "x-ky-nonce")  # + content-type cho POST; KHÔNG BAO GIỜ x-key
 R_BODY_TOI_DA = 16 * 1024
 R_TRA_TOI_DA = 1024 * 1024
@@ -200,6 +219,8 @@ def chuyen_tiep_runner(h, method: str) -> None:
     hoc = R_HOC.get(u.path, R_HOC_GHI) if u.path.startswith("/r/hoc/") else None
     if u.path.startswith("/r/radar/"):
         hoc = ("GET" if R_RADAR_GET.fullmatch(u.path) else "POST", ())
+    if u.path.startswith("/r/doi-ai/"):
+        hoc = tuyen_doi_ai(u.path, method)
     if hoc and method != hoc[0]:
         return _tu_choi(h, 405, "Sai phương thức")
     body = None

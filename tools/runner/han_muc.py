@@ -7,10 +7,14 @@ from __future__ import annotations
 
 import json
 import math
+import re
+import sqlite3
 from collections.abc import Sequence
+from collections.abc import Callable
 from datetime import date, datetime
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
+from urllib.parse import quote
 
 from .kieu import ThamSoLoi, VuotHanMuc, gio_vn
 
@@ -44,7 +48,15 @@ HAN_MUC_TRAN: dict[str, int | float] = {
     # radar_uid_goi_ngay = trần GET EchoTik/ngày (truyền cho script qua --tran-goi; cau_hinh.json chỉ hạ);
     # radar_uid_chay_ngay = số việc radar_uid_* do API tạo (boi != "he_thong") mỗi ngày VN.
     "radar_uid_bat": 1, "radar_uid_goi_ngay": 60, "radar_uid_chay_ngay": 6,
+    # D19 Đội AI (docs/doi-ai.md §5.4): chat với agent. doi_ai_bat hạ về 0 = cầu dao mềm; doi_ai_usd_ngay chặn SINH
+    # tiến trình mới theo USD/ngày (không phải trần USD cứng); doi_ai_ranh_dong_s/het_han_tin_s có SÀN (SAN_DOI_AI).
+    "doi_ai_bat": 1, "doi_ai_phien_dong_thoi": 2, "doi_ai_phien_ngay": 20, "doi_ai_tin_ngay": 100,
+    "doi_ai_usd_ngay": 5.0, "doi_ai_usd_phien": 1.0, "doi_ai_luot_phien": 30, "doi_ai_ranh_dong_s": 600,
+    "doi_ai_het_han_tin_s": 900,
 }
+# D19 §5.4 "Hai khoá càng nhỏ càng tốn": hai khoá này KHÔNG theo quy tắc "chỉ hạ" thuần mà có SÀN trong code (nhỏ hơn
+# sàn → đóng phiên/bỏ tin sớm bất thường); cau_hinh.json chỉ được đặt trong [sàn, trần], ngoài khoảng bị KẸP về cận gần nhất.
+SAN_DOI_AI: dict[str, int] = {"doi_ai_ranh_dong_s": 120, "doi_ai_het_han_tin_s": 60}
 # Loại tính chung trần sua_video_ngay (miễn phí, làn gpu, dot=4 — không cần nâng dot_bat).
 LOAI_SUA_VIDEO: tuple[str, ...] = ("sua_video", "hoan_tac_sua")
 # D15: loại đếm trần quet_view_ngay lúc tạo (danh_muc.LOAI_CHI_HE_THONG; đặt tên ở đây vì danh_muc import han_muc).
@@ -86,12 +98,25 @@ def han_muc_hieu_luc(cau_hinh_file: dict) -> tuple[dict, list[str]]:
         if not _la_so_hop_le(v) or (tran_het_gio is not None and v <= 0):
             canh_bao.append(f"cau_hinh.json: {k} = {v!r} không phải số hợp lệ — bỏ qua")
             continue
+        if k in SAN_DOI_AI:
+            hm[k], thong_bao = _kep_co_san(k, v)
+            canh_bao.extend(thong_bao)
+            continue
         tran = HAN_MUC_TRAN[k] if tran_het_gio is None else tran_het_gio
         if v > tran:
             canh_bao.append(f"cau_hinh.json: {k} = {v} vượt trần code {tran} — bỏ qua (file chỉ được hạ)")
             continue
         hm[k] = max(1, int(v)) if tran_het_gio is not None else (int(v) if k in _KHOA_SO_NGUYEN else v)
     return hm, canh_bao
+
+
+def _kep_co_san(k: str, v: int | float) -> tuple[int, list[str]]:
+    """Khoá có sàn (SAN_DOI_AI): kẹp v vào [sàn, trần code] về cận gần nhất; ngoài khoảng thì kèm cảnh báo."""
+    san, tran = SAN_DOI_AI[k], int(HAN_MUC_TRAN[k])
+    ra = max(san, min(tran, int(v)))
+    if ra != int(v):
+        return ra, [f"cau_hinh.json: {k} = {v} ngoài khoảng [{san}, {tran}] — kẹp về {ra}"]
+    return ra, []
 
 
 def _tran_het_gio(k: object) -> int | None:
@@ -464,3 +489,76 @@ def kiem_han_muc(kho: "KhoViec", ma_loai: str, tham_so: dict, hm: dict, luc: str
         n = kho.dem_trong_ngay(None, hom_nay, chi_claude=True)
         if n >= tran_viec:
             raise VuotHanMuc(f"đã chạy {n} việc Claude hôm nay (trần {tran_viec})")
+
+
+# ---------- D19 Đội AI (docs/doi-ai.md §5.4): kiểm hạn mức chat ----------
+class VuotHanMucDoiAi(VuotHanMuc):
+    """Vượt hạn mức chat. `ma` ∈ doi_ai_tat|day_phien|day_phien_ngay|day_usd|day_tin|vuot_claude; `nhan` = câu tiếng
+    Việt (cũng là `str(e)`). Là lớp con của VuotHanMuc nên mọi `except VuotHanMuc` sẵn có vẫn bắt được."""
+
+    def __init__(self, ma: str, nhan: str) -> None:
+        super().__init__(nhan)
+        self.ma = ma
+        self.nhan = nhan
+
+
+_RE_NGAY_ISO = re.compile(r"\d{4}-\d{2}-\d{2}", re.ASCII)
+LOAI_DOI_AI_CHAT = "doi_ai_chat"
+
+
+def _gia_tri_doi_ai(hm: dict, k: str) -> int | float:
+    """Như `_gia_tri` nhưng hai khoá có sàn cũng bị kẹp lên sàn (phòng thủ khi `hm` truyền vào không qua han_muc_hieu_luc)."""
+    v = _gia_tri(hm, k)
+    return max(SAN_DOI_AI[k], v) if k in SAN_DOI_AI else v
+
+
+def dem_doi_ai_ngay(duong_db: str | Path, ngay: str | date) -> tuple[int, float]:
+    """(số dòng, SUM chi_phi_usd) của dòng gương `doi_ai_chat` có `bat_dau_luc` trong ngày VN `ngay`. Truy vấn TRỰC TIẾP
+    trên runner.db (`mode=ro`, không ghi/tạo file), KHÔNG lọc `luu_tru` và không cắt 500 như `KhoViec.ds`/`chi_phi_ngay`
+    (§5.4). DB thiếu/hỏng → `sqlite3.Error` ném ra (kiểm hạn mức fail-closed, không coi là 0)."""
+    chuoi = ngay.isoformat() if isinstance(ngay, date) else ngay
+    if not isinstance(chuoi, str) or not _RE_NGAY_ISO.fullmatch(chuoi):
+        raise ThamSoLoi(f"ngày phải dạng YYYY-MM-DD: {ngay!r}")
+    uri = f"file:{quote(Path(duong_db).as_posix(), safe='/:')}?mode=ro"
+    ket_noi = sqlite3.connect(uri, uri=True, timeout=5)
+    try:
+        so, usd = ket_noi.execute(
+            "SELECT COUNT(*), COALESCE(SUM(chi_phi_usd),0) FROM viec WHERE loai=? AND substr(bat_dau_luc,1,10)=?",
+            (LOAI_DOI_AI_CHAT, chuoi)).fetchone()
+    finally:
+        ket_noi.close()
+    return int(so), float(usd)
+
+
+def kiem_tin(hm: dict, dem_tin_ngay: Callable[[], int]) -> None:
+    """Chỉ kiểm `doi_ai_bat` và `doi_ai_tin_ngay` (số tin chủ hôm nay ≥ trần → `day_tin`). Gọi trước mỗi tin chủ, mọi
+    trạng thái cuộc chat. KHÔNG kiểm phiên/USD. `dem_tin_ngay` chỉ được gọi khi cầu dao còn bật."""
+    if _gia_tri_doi_ai(hm, "doi_ai_bat") < 1:
+        raise VuotHanMucDoiAi("doi_ai_tat", "Đội AI đang tắt (doi_ai_bat = 0)")
+    tran = _gia_tri_doi_ai(hm, "doi_ai_tin_ngay")
+    n = dem_tin_ngay()
+    if n >= tran:
+        raise VuotHanMucDoiAi("day_tin", f"hôm nay đã gửi {n} tin cho Đội AI (trần doi_ai_tin_ngay {tran} tin/ngày)")
+
+
+def kiem_sinh_moi(kho: "KhoViec", hm: dict, duong_runner_db: str | Path, so_phien_song: int) -> None:
+    """Chỉ gọi khi sắp SINH tiến trình `claude` chat mới. Thứ tự: cầu dao; số phiên sống; số gương và USD gương hôm nay
+    (SUM trực tiếp, `dem_doi_ai_ngay`); tổng chi phí Claude hôm nay so `claude_usd_ngay` (chat có agent=None nên không
+    đi qua nhánh `loai.agent` của `kiem_han_muc`)."""
+    if _gia_tri_doi_ai(hm, "doi_ai_bat") < 1:
+        raise VuotHanMucDoiAi("doi_ai_tat", "Đội AI đang tắt (doi_ai_bat = 0)")
+    tran_phien = _gia_tri_doi_ai(hm, "doi_ai_phien_dong_thoi")
+    if so_phien_song >= tran_phien:
+        raise VuotHanMucDoiAi("day_phien", f"đang có {so_phien_song} phiên chat sống (trần doi_ai_phien_dong_thoi {tran_phien})")
+    hom_nay = ngay_vn(kho.bay_gio())
+    so_guong, usd_guong = dem_doi_ai_ngay(duong_runner_db, hom_nay)
+    tran_ngay = _gia_tri_doi_ai(hm, "doi_ai_phien_ngay")
+    if so_guong >= tran_ngay:
+        raise VuotHanMucDoiAi("day_phien_ngay", f"hôm nay đã mở {so_guong} phiên chat (trần doi_ai_phien_ngay {tran_ngay})")
+    tran_usd = _gia_tri_doi_ai(hm, "doi_ai_usd_ngay")
+    if usd_guong >= tran_usd:
+        raise VuotHanMucDoiAi("day_usd", f"chi phí chat hôm nay {usd_guong:.2f} USD ≥ ngưỡng doi_ai_usd_ngay {tran_usd}")
+    tran_claude = _gia_tri(hm, "claude_usd_ngay")
+    usd_claude = kho.chi_phi_ngay(hom_nay)
+    if usd_claude >= tran_claude:
+        raise VuotHanMucDoiAi("vuot_claude", f"chi phí Claude hôm nay {usd_claude:.2f} USD ≥ trần {tran_claude}")

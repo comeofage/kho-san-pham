@@ -237,6 +237,10 @@ CREATE TABLE IF NOT EXISTS nonce(gia_tri TEXT PRIMARY KEY, luc REAL NOT NULL);  
 | `loi` | `cho` | **`POST /chay-tiep`**: chỉ loại **miễn phí**, khi `phien_da_tao=1` và `so_lan_claude>0`. Loại tốn tiền → 409, dùng "Xin duyệt lại" (D9). Lần chạy kế là `--resume` với tin "Phiên trước dừng vì: <loi>. Kiểm trạng thái thật rồi làm tiếp" |
 | `loi` / `huy` | (job mới) | `POST /chay-lai`: tạo job mới có `chay_lai_tu`; loại tốn tiền vào `cho_duyet` lại |
 
+**Ngoại lệ: dòng "gương" `doi_ai_chat` (D19, `docs/doi-ai.md` §4.3; code GĐ1 xong 03/12/2026 trên nhánh local `feat/doi-ai-gd1`, tính năng mặc định TẮT, chưa deploy).** Dòng loại này KHÔNG đi theo bảng trên: không có `POST /viec` tạo nó (loại thuộc `LOAI_CHI_HE_THONG` và `LOAI_KHONG_CHAY_LAI`, `tools/runner/danh_muc.py:188,191`, nên `/danh-muc` không liệt kê và Worker không có trong `DANH_MUC_VIEC`), không có `cho`/`cho_duyet`, `nhan_viec_ke` không bao giờ nhặt. Chỉ `QuanLyChat` (`tools/runner/doi_ai_chat.py`) tạo, MỖI lần sinh tiến trình `claude` một dòng: `KhoViec.tao("doi_ai_chat", <mã agent>, {agent, cuoc_chat}, "nhe", "dang_chay", "doi_ai")` rồi `chuyen(dang_chay → dang_chay)` để đóng dấu `bat_dau_luc` (`doi_ai_chat.py:514,526`), sau đó `dang_chay → xong` (tiến trình kết thúc bình thường) hoặc `loi`/`huy`; chi phí cộng bằng `cong_chi_phi`, nên đi qua đúng một bộ đếm (`chi_phi_ngay`, `han_muc.py`). Runner khởi động lại: D6 đóng dòng mồ côi `loi`, `QuanLyChat.khoi_phuc` cộng thêm ước lượng (`doi_ai_usd_phien × 0,25`) cho mỗi lượt bị cắt. Dòng chat HIỆN ở ⚙ Việc (huy hiệu "đang chạy" cũng đếm nó); trang chi tiết có log rỗng (log chat nằm ở `<thu_muc_du_lieu>/doi_ai/log/`, không phải `<id>.log`).
+
+**Hành vi các nút ở ⚙ Việc với dòng `doi_ai_chat` (DA-B4; `web/viec.js` KHÔNG sửa nên nút vẫn hiện):** hàm `_chan_doi_ai(v)` (`tools/runner/api.py:745-747`) gọi ngay sau `_lay_viec` ở 9 handler: `p_tra_loi`, `p_luu_tru`, `p_bo_luu_tru`, `p_tu_choi`, `p_chay_tiep`, `p_chay_lai`, `p_duyet`, `p_xin_duyet_lai`, `p_nhan_tin`; mỗi handler trả **409 "việc của Đội AI, thao tác ở mục Đội AI"**. NGOẠI LỆ duy nhất: `p_huy` (Huỷ/Dừng) vẫn chạy bình thường: chuyển gương `dang_chay → huy`, `QuanLyChat._khi_nhip` thấy trạng thái đổi thì giết tiến trình (nguyên nhân `huy_viec`: tin đã có khi đó → `huy`, tin mới của chủ sau mốc vẫn được gửi). Đánh đổi chấp nhận: người dùng thấy nút "Lưu trữ", "Chạy lại"... trên dòng chat, bấm ra thông báo 409.
+
 ### 4.4 Làn và tài nguyên
 
 - **Làn `gpu`** (1 việc): `voice_pv`, `voice_genmax`, `taovideo`. Điều kiện trước: không có `ffmpeg.exe` nào nằm ngoài cây tiến trình của runner.
@@ -386,6 +390,14 @@ Việc miễn phí mà agent trả `NEEDS_APPROVAL` → `loi` "Agent xin làm vi
 |---|---|---|---|---|---|
 | `taovideo` | **Phiên sống** (D11, §7): MỘT tiến trình `claude -p --input-format stream-json --agent aff-taovideo` sống suốt việc, stdin mở; `--tools` = `BO_CONG_CU_TAOVIDEO` (§7.9, không có `SendMessage`); cwd dự án A, `--add-dir` dự án B, `F:\auto video oneshot`, `C:\Users\Mi\.claude\skills`; mỗi lần sinh tiến trình một session id mới, không `--resume` | `uid`, `du_an_a`, `du_an_b` (mã, hoặc `"tu_tim"` → runner chốt lúc tạo: đúng 1 dự án của UID có `takes/*.mp4`, ngược lại 400 kèm danh sách), `wm` ∈ `("khong", *WM_CHO_PHEP)`, `gia` int 1.000–10.000.000 hoặc null | gpu / `kho` | `cho_duyet`; **1 lời duyệt = 1 phiên sống** (§7.5); trong phiên: ≤ `taovideo_usd_viec` 60 USD-ước-tính (chênh lệch `total_cost_usd`), ≤ `taovideo_mp3_viec` 25 voice mới (đếm file thật), ≤ `codex_luot_viec` 6 Codex/phiên; ≤ 1 việc và ≤ 3 lần tiêu mỗi ngày; giờ theo §7.7; trả lời câu hỏi trong phiên không tiêu lời duyệt | `doi_soat_taovideo` chỉ đọc file (§7.8): `xong` / `chua` + tóm tắt → `loi` + "Xin duyệt lại" |
 
+### 5.4 Đội AI: loại `doi_ai_chat` (D19, chỉ hệ thống; mặc định TẮT)
+
+| Mã | Ai chạy | Tham số | Làn / tài nguyên | Duyệt / hạn mức | Đối soát |
+|---|---|---|---|---|---|
+| `doi_ai_chat` | KHÔNG chạy qua vòng làn: `QuanLyChat` tự `Popen` `claude -p --input-format stream-json` (argv do `lap_lenh_chat`, `docs/doi-ai.md` §7.3); `lap_buoc` ném `ThamSoLoi` nếu ai gọi (`danh_muc.py:818-820`) | `{agent, cuoc_chat}` (mã agent `[a-z0-9-]{1,40}`, cuộc chat 16 hex) | `lan_chay="nhe"` chỉ để thoả `CHECK`; `tai_nguyen=frozenset()`; `dot=3`; `het_gio_s=14400`; `tu_chay_lai=False`; khoá `(loai, khoa)` = mã agent nên mỗi agent tối đa một phiên sống nhờ `viec_dang_mo` | `ton_tien=False`; hạn mức riêng `doi_ai_*` (`han_muc.py:51-59`: `doi_ai_bat=1`, `doi_ai_phien_dong_thoi=2`, `doi_ai_phien_ngay=20`, `doi_ai_tin_ngay=100`, `doi_ai_usd_ngay=5.0`, `doi_ai_usd_phien=1.0`, `doi_ai_luot_phien=30`, `doi_ai_ranh_dong_s=600`, `doi_ai_het_han_tin_s=900`; chỉ hạ được qua `cau_hinh.json`; hai khoá `*_s` có sàn 120 s và 60 s) | `kiem_dau_ra` luôn "chưa" → sau restart dòng mồ côi thành `loi`, không bao giờ `xong` giả |
+
+Cầu dao: `chay_runner._bat_doi_ai` chỉ dựng `KhoDoiAi` + `QuanLyChat` khi `KHO_DOI_AI` == "1" (`tools/chay_runner.py:163`); không đặt (hoặc đặt `0`) thì mọi route `/doi-ai/*` trả 503 `{"tat": true}`. Hành vi chi tiết, API `/doi-ai/*` và máy trạng thái chat: `docs/doi-ai.md`; API này nằm NGOÀI bảng §8.1 vì do `doi_ai_api.py` xử lý.
+
 ---
 
 ## 6. Gọi Claude headless an toàn
@@ -408,7 +420,7 @@ argv = [CLAUDE_EXE, "-p",
 
 - `CLAUDE_EXE` = `C:\Users\Mi\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\bin\claude.exe` (ghi đè bằng `KHO_CLAUDE_EXE`). Gọi thẳng, không qua `claude.cmd`.
 - **Console ẩn dùng chung** (P3): `creationflags = CREATE_NEW_CONSOLE | CREATE_NEW_PROCESS_GROUP`, `startupinfo.dwFlags = STARTF_USESHOWWINDOW`, `wShowWindow = SW_HIDE`. Con cháu (python, ffmpeg, agy) dùng chung console ẩn này, nên không nháy cửa sổ. **Không** dùng `CREATE_NO_WINDOW`: tiến trình không console sẽ khiến con cháu console tự cấp console mới và hiện cửa sổ. Riêng `douyin_uid` dùng `SW_SHOWMINNOACTIVE`. Spike S-01 kiểm có nháy cửa sổ không.
-- `CONG_CU_CAM_CHUNG = ["AskUserQuestion", "Bash(git push*)", "Bash(*wrangler*)", "Bash(*deploy_cloudflare*)", "Bash(*gui_telegram*)", "Bash(pip *)", "Bash(*--gui-lai-ma*)", "Bash(*kho-runner*)", "Edit(//C:/Users/Mi/AppData/Local/kho-runner/**)", "Write(//C:/Users/Mi/AppData/Local/kho-runner/**)", "Read(//C:/Users/Mi/AppData/Local/kho-runner/**)"]`.
+- `CONG_CU_CAM_CHUNG = ["AskUserQuestion", "Bash(git push*)", "Bash(*wrangler*)", "Bash(*deploy_cloudflare*)", "Bash(*gui_telegram*)", "Bash(pip *)", "Bash(*--gui-lai-ma*)", "Bash(*kho-runner*)", "Edit(C:/Users/Mi/AppData/Local/kho-runner/**)", "Write(C:/Users/Mi/AppData/Local/kho-runner/**)", "Read(C:/Users/Mi/AppData/Local/kho-runner/**)"]`. Ghi chú: đo 02/12/2026: dạng `//C:/` vô hiệu (không chặn gì); Write cần kèm Edit (công cụ Write chỉ bị chặn bởi mẫu `Edit(...)` đúng cú pháp).
   - **Nói thẳng:** `--disallowedTools` với mẫu `Bash(...)` chỉ khớp chuỗi lệnh. Đó **không phải chốt chặn** (lách được bằng `bash -c`, biến, đường dẫn tương đối). Nó chỉ chặn nhầm lẫn.
   - Chốt thật nằm ở: `--tools` (công cụ không có mặt thì không dùng được), D3, D5, D7, quá giờ, trần lượt, log.
   - Spike S-01 kiểm mẫu có `*` ở đầu có hoạt động không.
@@ -925,6 +937,8 @@ Mọi route đòi `x-runner-key`. Mọi **POST** còn đòi chữ ký request §
 
 `viec` trả ra có các trường của §4.2 cộng cột `luu_tru` (0|1, D14), trừ `pid`, `pid_tao_luc`, `session_id`, `chu_ky_duyet`; thêm `co_session`, `co_the_chay_tiep` và `co_the_xin_duyet_lai` (bool). `/suc-khoe` thêm `chan_ton_tien` (bool, D9).
 
+Các route `/doi-ai/*` (D19: `ban-doi`, `chat`, `chat/<ma>[/tin|dong|dung|mo-khoa]`, `agent/<ma>/mo-hinh`) do `tools/runner/doi_ai_api.py` xử lý, hook trong `api.py` (`_doi_ai`, `:749-753`; GET `:1583`, POST `:1633`); tắt (`KHO_DOI_AI` không bằng "1") thì 503 `{"tat": true}`; không nằm trong bảng trên, xem `docs/doi-ai.md` §5.1.
+
 ### 8.2 API Worker (chỉ `nhan`/`comeofage`)
 
 | Web gọi | Chuyển tới | Body Worker dựng lại |
@@ -1119,7 +1133,8 @@ Kiểm ở 3 thời điểm: **tạo**, **duyệt** (cả duyệt lại), **nh�
   - mỗi thẻ việc đang `dang_chay` có thêm nút **"Dừng"** gọi thẳng `POST /viec/<id>/huy`
     (D14, §7.7) — cùng cơ chế với nút Huỷ ở trang chi tiết, chỉ thêm vị trí bấm: trước đây phải mở `#/viec/<id>`
     mới thấy nút này;
-  - tự làm mới 5 s khi tab hiện.
+  - tự làm mới 5 s khi tab hiện;
+  - dòng loại `doi_ai_chat` (phiên chat Đội AI, D19) hiện như việc thường, nút "Dừng"/Huỷ chạy được, mọi nút khác (lưu trữ, chạy lại, trả lời, duyệt...) bấm ra 409 "việc của Đội AI, thao tác ở mục Đội AI" (§4.3 ghi chú về gương).
 - **`#/viec/<id>`**:
   - thông tin, sự kiện, `can_ban` (dải vàng, không chặn);
   - **khung trả lời bằng nút**: `chon` (mỗi lựa chọn một nút), `viec_tay` ("Tôi đã làm xong" / "Huỷ"), `khong_ro` ("Tiếp tục" / "Huỷ"); đợt 5 thêm `cau_hoi` (textarea + ô mật khẩu);

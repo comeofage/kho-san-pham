@@ -17,6 +17,7 @@ Loại tốn tiền KHÔNG BAO GIỜ tự chạy lại (tu_chay_lai=False, đố
 """
 from __future__ import annotations
 
+import fnmatch
 import json
 import logging
 import math
@@ -28,6 +29,8 @@ from contextlib import closing
 from dataclasses import dataclass, field, replace
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from pathlib import PureWindowsPath
+from types import SimpleNamespace
 from typing import Callable
 from urllib.parse import quote
 
@@ -112,6 +115,26 @@ NHAN_KHO_BUOC_B = "nha.cua.mit"  # account Poster của autovideo-oneshot (kho.p
 TOM_TAT_DOI_SOAT_TOI_DA = 800
 _RE_MA_BAN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_]{0,19}$", re.ASCII)
 _TRUONG_DUYET = ("loi_duyet", "duyet_boi", "duyet_luc", "chu_ky_duyet")
+_RE_DUONG_DAN_CO_O_DIA = re.compile(r"[A-Za-z]:/(?!/)[^\x00-\x1f]*", re.ASCII)
+
+def mau_duong_dan(cong_cu: str, duong_dan_posix: str) -> str:
+    """Mẫu quyền theo đường dẫn tuyệt đối: `Read(C:/a/b)`. Đo thật 02/12/2026 (claude 2.1.169, Windows): dạng
+    `Read(//C:/...)` KHÔNG chặn gì; dạng đúng là bỏ `//` đầu, giữ chữ ổ đĩa. `duong_dan_posix` dạng `C:/a/b/**`.
+    Đường dẫn UNC (`//srv/sh/..`) hoặc không có ổ đĩa (`/home/x`) chưa đo được dạng đúng, nếu sinh mẫu im lặng thì
+    deny vô hiệu: fail-closed bằng ValueError."""
+    if not _RE_DUONG_DAN_CO_O_DIA.fullmatch(duong_dan_posix):
+        raise ThamSoLoi(
+            f"Đường dẫn {duong_dan_posix!r} không bắt đầu bằng chữ ổ đĩa dạng `C:/` (hoặc có `//` ngay sau ổ đĩa, "
+            f"ký tự điều khiển): mẫu quyền `{cong_cu}(...)` sinh ra sẽ không chặn được gì "
+            "(UNC hoặc đường dẫn không ổ đĩa chưa được hỗ trợ)")
+    return f"{cong_cu}({duong_dan_posix})"
+
+
+def mau_cam_ghi(duong_dan_posix: str) -> tuple[str, str]:
+    """Cặp (Edit, Write) cấm ghi cùng đường dẫn. Đo thật: công cụ Write chỉ bị chặn bởi mẫu Edit(...) (Edit phủ cả
+    Write); mẫu Write(...) không hại nên vẫn giữ."""
+    return mau_duong_dan("Edit", duong_dan_posix), mau_duong_dan("Write", duong_dan_posix)
+
 
 _CAM_MUSE: tuple[str, ...] = (
     "Bash(*/api/accounts*)", "Bash(*/api/settings*)", "Bash(*/api/stop*)", "Bash(*/api/jobs/archive*)",
@@ -120,7 +143,7 @@ _CAM_MUSE: tuple[str, ...] = (
 _CAM_POSTER: tuple[str, ...] = (
     "Bash(*post_now*)", "Bash(*post_video_direct*)", "Bash(*post_queue_item*)", "Bash(*queue_reset_all*)",
     "Bash(*queue_clear_pending*)", "Bash(*delete_*)", "Bash(*v2_data.db*)", "Bash(*uvicorn*)",
-    "Edit(//E:/tool/tiktok_poster_v2/**)", "Write(//E:/tool/tiktok_poster_v2/**)",
+    *mau_cam_ghi("E:/tool/tiktok_poster_v2/**"),
     # [P2-3] route ghi HTTP (backend/routers/queue.py, core/poster_api.py, settings/accounts/folders/calendar).
     # Chỉ plan_folder (/folders/<id>/plan) và batch_schedule (/folders/batch_schedule) được phép ghi.
     "Bash(*/run*)", "Bash(*/post*)", "Bash(*reset-all*)", "Bash(*reset_all*)", "Bash(*autopost*)",
@@ -144,7 +167,7 @@ _CONG_CU_CAM_CO_DINH: tuple[str, ...] = (
     "AskUserQuestion", "Bash(git push*)", "Bash(*wrangler*)", "Bash(*deploy_cloudflare*)", "Bash(*gui_telegram*)",
     "Bash(pip *)", "Bash(*--gui-lai-ma*)", "Bash(*kho-runner*)",
     # Radar UID §6.6: chỉ GIẢM chạm nhầm file token EchoTik của phiên Claude cùng user, KHÔNG phải bảo vệ tuyệt đối.
-    "Read(//E:/timsanpham/.echotik_token.json)",
+    mau_duong_dan("Read", "E:/timsanpham/.echotik_token.json"),
 )
 # Thư mục runner cũ (%LOCALAPPDATA%\kho-runner, trước FX-7): vẫn chặn để bản cài cũ còn sót không bị đụng.
 _THU_MUC_RUNNER_CU = "C:/Users/Mi/AppData/Local/kho-runner"
@@ -161,10 +184,11 @@ PHAN_CAM_THU_MUC_RUNNER: tuple[str, ...] = (
 # ---------- D15: học tự động mỗi ngày (docs/hoc-tu-dong.md §3.3, §3.4a, §9 HT-B3) ----------
 # Loại CHỈ runner tự tạo (hẹn giờ trong vong_lap): web không tạo được (api._tao_viec → 400, /danh-muc không liệt kê).
 # Radar UID (docs/radar-uid.md §6.1): radar_uid_hang_ngay (hẹn giờ 10:00) + radar_uid_nap (API tạo qua route /radar/*).
-LOAI_CHI_HE_THONG: tuple[str, ...] = ("hoc_hang_ngay", "quet_view_hang_ngay", *LOAI_RADAR_UID)
+# Đội AI (docs/doi-ai.md §5.1): doi_ai_chat là dòng GƯƠNG của một phiên chat, do QuanLyChat tạo; web không tạo được.
+LOAI_CHI_HE_THONG: tuple[str, ...] = ("hoc_hang_ngay", "quet_view_hang_ngay", *LOAI_RADAR_UID, "doi_ai_chat")
 # Trong số đó, loại không Chạy lại được (kể cả chủ kho). quet_view_hang_ngay chạy lại được, chỉ lượt của hôm nay.
 # Radar: nút trong tab gọi route riêng (/radar/chup-lai, /radar/goc/<goc>/tim-lai), không qua /viec/<id>/chay-lai.
-LOAI_KHONG_CHAY_LAI: tuple[str, ...] = ("hoc_hang_ngay", *LOAI_RADAR_UID)
+LOAI_KHONG_CHAY_LAI: tuple[str, ...] = ("hoc_hang_ngay", *LOAI_RADAR_UID, "doi_ai_chat")
 GIO_HOC_TOI_DA_CHO = 18          # giờ VN: sau giờ này việc học không chờ việc quét cùng ngày nữa
 # Thư mục chứa gói `runner` (cwd của `python -B -m runner.<script>`): tools/ khi chạy mã nguồn, E:\kho-runner\app khi
 # chạy bản cài. Tính từ vị trí file (không đọc env, không I/O) nên luôn khớp đúng bản đang chạy.
@@ -175,7 +199,7 @@ CHE_DO_RADAR_UID = {"radar_uid_hang_ngay": "hang-ngay", "radar_uid_nap": "nap"} 
 
 
 def _mau_cam_thu_muc(posix: str) -> tuple[str, ...]:
-    return (f"Edit(//{posix}/**)", f"Write(//{posix}/**)", f"Read(//{posix}/**)")
+    return (*mau_cam_ghi(f"{posix}/**"), mau_duong_dan("Read", f"{posix}/**"))
 
 
 def thu_muc_runner_posix() -> str:
@@ -189,11 +213,201 @@ def cong_cu_cam_chung() -> tuple[str, ...]:
     mục runner thực tế lúc gọi, kèm mẫu cả thư mục cũ AppData (bản cài trước FX-7). Là hàm (không phải hằng chụp
     lúc import) để luôn khớp `thu_muc_runner()` hiện hành."""
     hien = thu_muc_runner_posix()
-    mau = _CONG_CU_CAM_CO_DINH + tuple(f"{cc}(//{hien}/{phan})" for phan in PHAN_CAM_THU_MUC_RUNNER
+    mau = _CONG_CU_CAM_CO_DINH + tuple(mau_duong_dan(cc, f"{hien}/{phan}") for phan in PHAN_CAM_THU_MUC_RUNNER
                                        for cc in ("Edit", "Write", "Read"))
     if os.path.normcase(hien) != os.path.normcase(_THU_MUC_RUNNER_CU):
         mau += _mau_cam_thu_muc(_THU_MUC_RUNNER_CU)
     return mau
+
+
+# ---------- Đội AI (docs/doi-ai.md §7.3, DA-B3): mẫu cấm + allowlist của phiên chat ----------
+# CHỈ mẫu `Read(<ổ>:/…)` NEO tuyệt đối, dựng bằng mau_duong_dan (R16a 03/12/2026: mẫu không neo `**/…` chỉ tính theo
+# cwd nên lọt; mẫu `Grep(`/`Glob(` không có tác dụng riêng). Deny chỉ bảo vệ truy cập TRỰC TIẾP theo đường dẫn: an toàn
+# thật của Grep/Glob đệ quy đến từ allowlist (nguyên tắc P-3), nên TUYEN_DOI_AI_CHO_PHEP không dùng thư mục rộng.
+# Tên file bí mật khớp theo TÊN dưới mỗi gốc GOC_CAM (lớp thứ hai, sau allowlist).
+_TEN_FILE_CAM_THEO_GOC: tuple[str, ...] = (
+    ".runner_key", "runner.db*", "doi_ai.db*", ".video_key", ".dev.vars", ".env*", "cau_hinh.json",
+    ".douyin_profile*",
+)
+# Gốc cố định NGOÀI repo/runner (§7.3 mục 2): cây của các phiên khác chứa profile Douyin, kho UID.
+_GOC_CAM_NGOAI_REPO: tuple[str, ...] = ("E:/phantichcanhquay", "E:/timsanpham")
+# Lớp phụ cho cả hai nhóm (§7.3 "Thu hẹp allowlist"): phần đuôi dưới mỗi gốc G, ghép thành `Read(G/**/<phần>)` (NEO ở G).
+_PHAN_CAM_THEO_GOC: tuple[str, ...] = (
+    ".wrangler/**", ".git/**", ".culiapp/**", "*.log", "_sao-luu-*", "node_modules/**",
+)
+# Tên file bí mật KHÔNG ẨN (§7.3 nguyên tắc P-3 (b)): ripgrep không bỏ qua, Grep/Glob đệ quy lộ tên/nội dung nếu
+# thư mục chứa chúng nằm trong allowlist. Dùng cho kiểm tĩnh (test duyệt cây thật theo allowlist). So khớp
+# fnmatch trên TÊN file đã hạ chữ thường.
+TEN_BI_MAT_KHONG_AN: tuple[str, ...] = (
+    "*.db", "*.db-*", "*.sqlite*", "*cookie*", "*token*", "*session*", "*storage*state*", "*credential*",
+    "*secret*", "*password*", "*.pem", "*.key", "*.log", "tunnel.yml*", "cau_hinh*.json", "*.env*",
+)
+# MIỄN TRỪ (P1-1): file MÃ NGUỒN `.py` được miễn khỏi các mẫu tên bí mật dạng chung chung (`*cookie*`, `*token*`,
+# `*session*`, `*secret*`, `*credential*`, `*password*`). Lý do: allowlist culiapp cho phép đọc `tools/*.py` và
+# `tools/runner/*.py` LÀ MÃ NGUỒN (spec §7.3 coi `check_cookies_working.py`, `dong_bo_cookie.py`,
+# `check_locked_cookies.py` là mã nguồn, không chứa cookie thật). KHÔNG miễn tên cố định (`.video_key`, `.dev.vars`,
+# `.runner_key`, `.env*`, `cau_hinh.json`, `runner.db*`, `doi_ai.db*`, `.douyin_profile*`) và KHÔNG miễn đuôi dữ liệu
+# (`.db`, `.sqlite`, `.json`, `.log`, `.pem`, `.yml`, `.bak`, `.pkl`, `.txt`...).
+MIEN_DUOI_MA_NGUON: tuple[str, ...] = (".py",)
+_MAU_TEN_CHUNG_MIEN_MA_NGUON: tuple[str, ...] = (
+    "*cookie*", "*token*", "*session*", "*secret*", "*credential*", "*password*",
+)
+
+
+def ten_bi_mat(ten: str) -> str | None:
+    """Mẫu `TEN_BI_MAT_KHONG_AN` đầu tiên khớp TÊN file (không phân biệt hoa/thường), hoặc None. File đuôi
+    `MIEN_DUOI_MA_NGUON` được miễn các mẫu tên chung chung; mọi mẫu khác (đuôi dữ liệu, tên cố định) vẫn áp dụng."""
+    t = ten.lower()
+    ma_nguon = t.endswith(MIEN_DUOI_MA_NGUON)
+    for m in (*TEN_BI_MAT_KHONG_AN, *_TEN_FILE_CAM_THEO_GOC):       # tên cố định không bao giờ được miễn
+        if ma_nguon and m in _MAU_TEN_CHUNG_MIEN_MA_NGUON:
+            continue
+        if fnmatch.fnmatchcase(t, m):
+            return m
+    return None
+
+
+def _mau_sang_re(mau: str) -> re.Pattern:
+    """Glob đường dẫn (`**` đệ quy, `*`/`?` trong một cấp) -> regex; `**` cuối khớp mọi file bên dưới."""
+    cac = mau.split("/")
+    rx = ""
+    for i, s in enumerate(cac):
+        cuoi = i == len(cac) - 1
+        if s == "**":
+            rx += ".+" if cuoi else "(?:[^/]+/)*"
+        else:
+            rx += "".join("[^/]*" if c == "*" else "[^/]" if c == "?" else re.escape(c) for c in s)
+            rx += "" if cuoi else "/"
+    return re.compile(rx, re.IGNORECASE)
+
+
+def _thu_muc_nam_tren_duong(parts: tuple[str, ...], con_lai: list[str]) -> bool:
+    """Thư mục (đường tương đối `parts` so với gốc cố định) có nằm trên đường mà mẫu `con_lai` có thể đi qua không."""
+    for i, p in enumerate(parts):
+        seg = con_lai[i] if i < len(con_lai) else ""
+        if seg == "**":
+            return True
+        if i >= len(con_lai) - 1:                      # đã hết đoạn thư mục của mẫu (đoạn cuối là tên file)
+            return False
+        if not fnmatch.fnmatchcase(p.lower(), seg.lower()):
+            return False
+    return True
+
+
+def _liet_ke_file_khop(mau: str, thu_muc_cam: tuple[str, ...] = (),
+                       thu_muc_vi_pham: list[str] | None = None) -> list[str] | None:
+    """Mọi file thật trên đĩa khớp mẫu (đường dẫn posix); CHỈ liệt kê TÊN (os.walk), bỏ node_modules, không mở file.
+    None nếu thư mục gốc của mẫu không tồn tại. Nếu `thu_muc_cam` (mẫu fnmatch tên thư mục cố định) khác rỗng, thư mục
+    nằm trên đường của mẫu mà tên khớp được thêm vào `thu_muc_vi_pham` và KHÔNG được đi xuống (không mở nội dung)."""
+    cac = mau.split("/")
+    i = next((k for k, s in enumerate(cac) if any(c in s for c in "*?")), len(cac))
+    goc = "/".join(cac[:i])
+    con_lai = cac[i:]
+    if not os.path.isdir(goc):
+        return None
+    sau = None if "**" in con_lai else len(con_lai) - 1          # không `**`: chỉ xuống đúng ngần cấp
+    rx = _mau_sang_re(mau)
+    kq: list[str] = []
+    for thu_muc, ds, fs in os.walk(goc):
+        cap = 0 if thu_muc == goc else len(Path(thu_muc).relative_to(goc).parts)
+        ds[:] = [d for d in ds if d != "node_modules"]
+        if thu_muc_cam and thu_muc_vi_pham is not None:
+            tg = Path(thu_muc).relative_to(goc).parts if cap else ()
+            for d in list(ds):
+                if any(fnmatch.fnmatchcase(d.lower(), m.lower()) for m in thu_muc_cam)                         and _thu_muc_nam_tren_duong((*tg, d), con_lai):
+                    thu_muc_vi_pham.append((Path(thu_muc) / d).as_posix())
+                    ds.remove(d)                                  # báo vi phạm, không đi xuống
+        if sau is not None and cap >= sau:
+            ds[:] = []
+        for f in fs:
+            p = (Path(thu_muc) / f).as_posix()
+            if rx.fullmatch(p):
+                kq.append(p)
+    return kq
+
+
+def kiem_tinh_p3(repo_kho: Path | str, nhom: str, mt: MoiTruong | None = None,
+                 chap_nhan_thieu_goc: bool = False) -> list[str]:
+    """Kiểm tĩnh P-3 (§7.3): đường dẫn file khớp allowlist `nhom` mang tên bí mật không ẩn (`ten_bi_mat`), hoặc thư mục
+    nằm trên đường allowlist mang tên cố định (`_TEN_FILE_CAM_THEO_GOC`, vd `.douyin_profile*`; báo thư mục, không mở).
+    Hàm thuần: chỉ liệt kê TÊN qua os.walk, KHÔNG mở nội dung file. Trả danh sách rỗng nếu sạch. `mt` bỏ trống thì
+    chỉ cần `repo_kho` (allowlist chỉ đọc `mt.repo_kho`). Thư mục gốc của một mẫu `Read(` không tồn tại: mặc định báo
+    mục `THIEU_GOC:<gốc>` (không im lặng); `chap_nhan_thieu_goc=True` thì bỏ qua (cây tạm chỉ có một phần)."""
+    if mt is None:
+        mt = SimpleNamespace(repo_kho=Path(repo_kho))  # type: ignore[assignment]
+    vi_pham: list[str] = []
+    for m in TUYEN_DOI_AI_CHO_PHEP(nhom, mt):  # type: ignore[arg-type]
+        if not m.startswith("Read("):                          # Glob/Grep cùng đường dẫn, chỉ xét một lần
+            continue
+        mau = m[len("Read("):-1]
+        thu_muc_bi: list[str] = []
+        ds = _liet_ke_file_khop(mau, _TEN_FILE_CAM_THEO_GOC, thu_muc_bi)
+        if ds is None:
+            if not chap_nhan_thieu_goc:
+                cac = mau.split("/")
+                k = next((j for j, s in enumerate(cac) if any(c in s for c in "*?")), len(cac))
+                vi_pham.append("THIEU_GOC:" + "/".join(cac[:k]))
+            continue
+        vi_pham += [f for f in ds if ten_bi_mat(os.path.basename(f))]
+        vi_pham += thu_muc_bi
+    return sorted(dict.fromkeys(vi_pham))
+
+
+# Allowlist theo nhóm agent, tương đối so với repo_kho (§7.3 "Rà allowlist theo nhóm agent", Q24 đã duyệt):
+# culiapp KHÔNG có `tools/**` (có video_server.log, tunnel.yml, .mypy_cache/*.db) mà chỉ mã nguồn `*.py` một cấp.
+_DUONG_CHO_PHEP_DOI_AI: dict[str, tuple[str, ...]] = {
+    "aff": ("data/**", "docs/**", "README*"),
+    "culiapp": ("cf/src/**", "cf/test/**", "web/**", "docs/**", "tools/*.py", "tools/runner/*.py"),
+}
+_CONG_CU_DOC_DOI_AI: tuple[str, ...] = ("Read", "Glob", "Grep")
+
+
+def _posix_tuyet_doi(duong_dan: object) -> str:
+    """Đường dẫn có ổ đĩa → `C:/a/b` (dấu `/`, không `/` cuối). Hiểu cả `C:\\a` lẫn `C:/a`, độc lập hệ điều hành.
+    Không ổ đĩa/UNC thì mau_duong_dan ném ThamSoLoi ở bước dựng mẫu (fail-closed)."""
+    return PureWindowsPath(str(duong_dan)).as_posix().rstrip("/")
+
+
+def goc_cam(repo_kho: Path | str, thu_muc_runner: Path | str | None = None,
+            thu_muc_du_lieu: Path | str | None = None) -> tuple[str, ...]:
+    """Tập gốc GOC_CAM (§7.3 mục 2), không trùng, giữ thứ tự: repo_kho, thư mục runner, thư mục dữ liệu (chứa
+    `doi_ai/cwd/<ma>/`, `doi_ai/log`), rồi hai gốc cố định ngoài repo. Mặc định thư mục runner = thư mục runner THỰC TẾ
+    lúc gọi, thư mục dữ liệu = thư mục runner (đúng `MoiTruong.thu_muc_du_lieu` của runner, `vong_lap.py:464`)."""
+    runner = _posix_tuyet_doi(thu_muc_runner) if thu_muc_runner is not None else thu_muc_runner_posix()
+    du_lieu = _posix_tuyet_doi(thu_muc_du_lieu) if thu_muc_du_lieu is not None else runner
+    return tuple(dict.fromkeys((_posix_tuyet_doi(repo_kho), runner, du_lieu, *_GOC_CAM_NGOAI_REPO)))
+
+
+def CAM_DOI_AI(repo_kho: Path | str, home: Path | str, thu_muc_runner: Path | str | None = None,
+               thu_muc_du_lieu: Path | str | None = None) -> tuple[str, ...]:
+    """`--disallowedTools` RIÊNG của chat (§7.3 mục 2). Mọi phần tử dạng `Read(<ổ>:/…)` NEO tuyệt đối, dựng bằng
+    mau_duong_dan; đường dẫn không có ổ đĩa → ThamSoLoi (fail-closed). Hai tham số cuối (thêm so với chữ ký chuẩn
+    `(repo_kho, home)`, có mặc định) chỉ để test/chỗ gọi đặt thư mục runner/dữ liệu; bỏ trống = thư mục runner
+    thực tế lúc gọi như `cong_cu_cam_chung`."""
+    repo = _posix_tuyet_doi(repo_kho)
+    nha = _posix_tuyet_doi(home)
+    runner = _posix_tuyet_doi(thu_muc_runner) if thu_muc_runner is not None else thu_muc_runner_posix()
+    duong: list[str] = [
+        f"{repo}/tools/.video_key", f"{repo}/cf/.dev.vars", f"{repo}/tools/runner/**/cau_hinh.json",
+        f"{nha}/.claude/**", f"{nha}/.engram/**", f"{nha}/.ssh/**", f"{nha}/.codex/**",
+        "E:/phantichcanhquay/**/.douyin_profile*", "E:/timsanpham/.douyin_profile/**",
+        "E:/tool/tiktok_poster_v2/**", "E:/phantichcanhquay/*radar-uid*/**",
+        f"{runner}/doi_ai.db*", f"{runner}/doi_ai/**",
+    ]
+    for g in goc_cam(repo, runner, thu_muc_du_lieu):
+        duong += [f"{g}/**/{ten}" for ten in _TEN_FILE_CAM_THEO_GOC]
+        duong += [f"{g}/**/{phan}" for phan in _PHAN_CAM_THEO_GOC]
+    return tuple(dict.fromkeys(mau_duong_dan("Read", d) for d in duong))
+
+
+def TUYEN_DOI_AI_CHO_PHEP(nhom: str, mt: MoiTruong) -> tuple[str, ...]:
+    """`--allowedTools` của chat theo nhóm agent (`aff`|`culiapp`): `Read/Glob/Grep(<repo_kho>/<đường dẫn>)` chỉ cho
+    đúng danh sách ĐÃ RÀ (không thư mục rộng, §7.3 P-3). Dạng `Tool(<ổ>:/…)` không tiền tố `//` (R13b)."""
+    if not isinstance(nhom, str) or nhom not in _DUONG_CHO_PHEP_DOI_AI:
+        raise ThamSoLoi(f"nhóm agent chat lạ: {nhom!r} (chỉ {sorted(_DUONG_CHO_PHEP_DOI_AI)})")
+    goc = _posix_tuyet_doi(mt.repo_kho)
+    return tuple(mau_duong_dan(cc, f"{goc}/{p}") for p in _DUONG_CHO_PHEP_DOI_AI[nhom]
+                 for cc in _CONG_CU_DOC_DOI_AI)
 
 _RE_SESSION = re.compile(r"^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$")
 _RE_NGAY = re.compile(r"^\d{4}-\d{2}-\d{2}$", re.ASCII)
@@ -584,6 +798,26 @@ def _ts_radar_nap(ts: dict, mt: MoiTruong) -> dict:
     """Radar UID §6.1: chỉ khoá goc = đúng 19 chữ số (chuỗi: id > 2^53 không bao giờ qua số)."""
     _chi_khoa(_la_dict(ts), {"goc"})
     return {"goc": kiem_uid(ts.get("goc"))}
+
+
+_RE_AGENT_DOI_AI = re.compile(r"[a-z0-9-]{1,40}", re.ASCII)
+_RE_CUOC_CHAT_DOI_AI = re.compile(r"[a-f0-9]{16}", re.ASCII)
+
+
+def _ts_doi_ai_chat(ts: dict, mt: MoiTruong) -> dict:
+    """Đội AI §5.1: chỉ {agent (mã agent), cuoc_chat (16 hex)}; cả hai bắt buộc, kiểu chuỗi, đúng định dạng."""
+    _chi_khoa(_la_dict(ts), {"agent", "cuoc_chat"})
+    agent, cuoc_chat = ts.get("agent"), ts.get("cuoc_chat")
+    if not isinstance(agent, str) or not _RE_AGENT_DOI_AI.fullmatch(agent):
+        raise ThamSoLoi("agent phải là mã agent dạng [a-z0-9-]{1,40}")
+    if not isinstance(cuoc_chat, str) or not _RE_CUOC_CHAT_DOI_AI.fullmatch(cuoc_chat):
+        raise ThamSoLoi("cuoc_chat phải là 16 ký tự hex thường")
+    return {"agent": agent, "cuoc_chat": cuoc_chat}
+
+
+def _buoc_doi_ai_chat(_ts: dict, _viec: dict, _mt: MoiTruong) -> list[BuocChay]:
+    # Phiên chat do QuanLyChat điều khiển (Popen riêng, không qua vòng chạy); dòng việc chỉ là GƯƠNG để tính chi phí/hạn mức.
+    raise ThamSoLoi("doi_ai_chat do QuanLyChat điều khiển, không chạy qua vòng chạy việc")
 
 
 def _cho_chay(_ts: dict) -> tuple[str, str]:
@@ -1749,6 +1983,15 @@ DANH_MUC: dict[str, LoaiViec] = {
         tinh_khoa=lambda ts: str(ts["goc"]),
         trang_thai_dau=_cho_chay, dieu_kien_truoc=_dk_khong, lap_buoc=_buoc_radar_uid,
         kiem_dau_ra=_dau_ra_radar_uid("nap")),
+    # Đội AI (docs/doi-ai.md §5.1): dòng GƯƠNG của một phiên chat (QuanLyChat tạo `dang_chay`, tự đóng). Không giữ
+    # mutex, không bao giờ vào làn/lap_buoc, không tự chạy lại; chi phí do han_muc.kiem_sinh_moi chặn (không duyệt từng việc).
+    "doi_ai_chat": LoaiViec(
+        ma="doi_ai_chat", ten="Đội AI: phiên chat", dot=3, lan_chay="nhe", ton_tien=False, agent=None,
+        tu_chay_lai=False, het_gio_s=14400, tai_nguyen=frozenset(),
+        tham_so=_ts_mo_ta({"ten": "agent", "kieu": "agent_doi_ai", "bat_buoc": True},
+                          {"ten": "cuoc_chat", "kieu": "cuoc_chat_doi_ai", "bat_buoc": True}),
+        kiem_tham_so=_ts_doi_ai_chat, tinh_khoa=lambda ts: str(ts["agent"]), trang_thai_dau=_cho_chay,
+        dieu_kien_truoc=_dk_khong, lap_buoc=_buoc_doi_ai_chat, kiem_dau_ra=_dau_ra_khong_ro),
     # ----- đợt 4: tốn tiền / rủi ro — luôn cần duyệt có chữ ký, không tự chạy lại -----
     "muse_clip": LoaiViec(
         ma="muse_clip", ten="Sinh clip AI (Muse)", dot=4, lan_chay="nhe", ton_tien=True, agent="aff-muse",

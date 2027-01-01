@@ -2745,3 +2745,63 @@ def test_chay_tiep_loai_he_thong_409(may, khong_ban):
     for loai in dm.LOAI_CHI_HE_THONG:
         id_ = _viec_he_thong(may, loai, "2026-11-17")
         assert may.goi("POST", f"/viec/{id_}/chay-tiep", {"boi": "nhan"})[0] == 409
+
+
+# ----- DA-B4 (docs/doi-ai.md §4.3): _chan_doi_ai — việc `doi_ai_chat` chỉ thao tác ở mục Đội AI, trừ huỷ -----
+
+def _viec_doi_ai(may, trang_thai):
+    v = may.kho.tao("doi_ai_chat", "aff-radar", {"agent": "aff-radar", "cuoc_chat": "0123456789abcdef"}, "nhe",
+                    "dang_chay", "doi_ai")
+    if trang_thai == "loi":
+        may.kho.chuyen(v["id"], ["dang_chay"], "loi", "doi_ai", "thử", loi="phiên chat chết")
+    return v["id"]
+
+
+def _body_chan(hanh_dong, may, dong, id_):
+    if hanh_dong == "duyet":
+        luc = _luc_duyet(dong, 0)
+        return {"loi_duyet": "ok", "duyet_luc": luc, "boi": "nhan",
+                "chu_ky_duyet": _ky_duyet(may, id_, loi="ok", boi="nhan", duyet_luc=luc)}
+    if hanh_dong == "tra-loi":
+        return {"boi": "nhan", "tra_loi": "x"}
+    if hanh_dong == "nhan-tin":
+        return {"boi": "nhan", "noi_dung": "chào", "da_xac_nhan_mat_khau": True}
+    return {"boi": "nhan"}
+
+
+HANH_DONG_BI_CHAN = ("tra-loi", "luu-tru", "bo-luu-tru", "tu-choi", "chay-tiep", "chay-lai", "duyet",
+                     "xin-duyet-lai", "nhan-tin")
+
+
+@pytest.mark.parametrize("trang_thai", ["loi", "dang_chay"])
+@pytest.mark.parametrize("hanh_dong", HANH_DONG_BI_CHAN)
+def test_chan_doi_ai_moi_hanh_dong_tra_409_va_khong_doi_dong(may, dong, hanh_dong, trang_thai):
+    id_ = _viec_doi_ai(may, trang_thai)
+    truoc = may.kho.lay(id_)
+    s, d = may.goi("POST", f"/viec/{id_}/{hanh_dong}", _body_chan(hanh_dong, may, dong, id_))
+    assert s == 409 and d == {"loi": "việc của Đội AI, thao tác ở mục Đội AI"}, (s, d)
+    sau = may.kho.lay(id_)
+    assert (sau["trang_thai"], sau["luu_tru"], sau["lan_thu"]) == (truoc["trang_thai"], truoc["luu_tru"], truoc["lan_thu"])
+    assert len(may.kho.ds()) == 1                                           # chay-lai không tạo dòng mới
+
+
+def test_chan_doi_ai_huy_van_duoc_va_bao_huy_chay(may):
+    id_ = _viec_doi_ai(may, "dang_chay")
+    s, d = may.goi("POST", f"/viec/{id_}/huy", {"boi": "nhan"})
+    assert s == 200 and d["viec"]["trang_thai"] == "huy"
+    assert may.huy == [id_]                                                 # `khi_nhip` của QuanLyChat sẽ giết phiên
+
+
+def test_chan_doi_ai_nhan_viec_ke_khong_bao_gio_nhat_dong_chat_sau_chay_tiep_bi_chan(may):
+    id_ = _viec_doi_ai(may, "loi")
+    assert may.goi("POST", f"/viec/{id_}/chay-tiep", {"boi": "nhan"})[0] == 409
+    assert may.kho.lay(id_)["trang_thai"] == "loi"                          # không `loi → cho`
+    assert may.kho.nhan_viec_ke("nhe", set(), lambda m: frozenset()) is None
+
+
+def test_chan_doi_ai_khong_anh_huong_viec_thuong(may):
+    s, d = _tao(may)
+    assert s == 201
+    id_ = d["viec"]["id"]
+    assert may.goi("POST", f"/viec/{id_}/huy", {"boi": "nhan"})[0] == 200
+    assert may.goi("POST", f"/viec/{id_}/luu-tru", {"boi": "nhan"})[0] == 200

@@ -991,8 +991,8 @@ test("radar-uid.js: không inline/on…=, không bảng/style cứng/độ rộn
   assert.ok(!/poster\/|pvApi|PATCH|\/api\/v2/.test(RDU.replace(/#\/poster\/folders/g, "").replace(/Poster V2/g, "")), "nút Poster không được ghi vào Poster V2");
 });
 
-test("index.html: radar-uid.js ngay SAU sua.js, ?v=5; ?v của style.css/khung.js/viec.js/loi.js đã nâng; không script inline", () => {
-  assert.match(HTML, /<script src="sua\.js\?v=\d+" defer><\/script>\s*<script src="radar-uid\.js\?v=5" defer><\/script>\s*<\/head>/);
+test("index.html: radar-uid.js ngay SAU sua.js, ?v=5 (rồi doi-ai.js, script cuối trước </head>); ?v của style.css/khung.js/viec.js/loi.js đã nâng; không script inline", () => {
+  assert.match(HTML, /<script src="sua\.js\?v=\d+" defer><\/script>\s*<script src="radar-uid\.js\?v=5" defer><\/script>\s*<script src="doi-ai\.js\?v=1" defer><\/script>\s*<\/head>/);
   const v = (f) => Number((HTML.match(new RegExp(`${f.replace(".", "\\.")}\\?v=(\\d+)`)) || [])[1]);
   assert.ok(v("style.css") >= 22, "style.css");
   assert.ok(v("khung.js") >= 7, "khung.js");

@@ -65,6 +65,7 @@ from typing import Any
 from urllib.parse import parse_qs, urlsplit
 
 from . import chu_ky
+from . import doi_ai_api
 from . import hoc_danh_muc as hdm
 from . import radar_uid_tinh as rut
 from . import sua_video as sv
@@ -681,6 +682,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
                 co_phien_song: Callable[[str], bool] = lambda _id: False,
                 nhan_tin_song: Callable[[str, str, str, bool], dict] | None = None,
                 kho_hoc: KhoHoc | None = None,
+                doi_ai: doi_ai_api.DoiAi | None = None,
                 kho_radar: KhoRadarUid | None = None) -> type[BaseHTTPRequestHandler]:
     """Tạo lớp handler gắn sẵn phụ thuộc. Dùng với ThreadingHTTPServer(("127.0.0.1", cong), H).
 
@@ -701,6 +703,8 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
         raise ValueError("khoá runner phải là chuỗi ≥16 ký tự")
     khoa_b = khoa.encode("utf-8")
     khoa_ghi = threading.Lock()     # tuần tự hoá mọi thao tác ghi qua API (hạn mức + tạo, trả lời + chuyển)
+    if doi_ai is not None:
+        doi_ai.quan_ly.dat_khoa_ghi(khoa_ghi)     # Đội AI §4.3: khoa_ghi (ngoài) → _khoa_chat (trong)
 
     def _phien_song(v: dict) -> bool:
         return v.get("loai") in LOAI_PHIEN_SONG and bool(co_phien_song(v["id"]))
@@ -737,6 +741,16 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
         if v is None:
             raise LoiApi(404, "không có việc này")
         return v
+
+    def _chan_doi_ai(v: dict) -> None:       # §4.3: việc chat của Đội AI chỉ thao tác ở mục Đội AI (p_huy là ngoại lệ)
+        if v.get("loai") == "doi_ai_chat":
+            raise LoiApi(409, "việc của Đội AI, thao tác ở mục Đội AI")
+
+    def _doi_ai(pt: str, p: str, q: dict, body: dict | None) -> tuple[int, dict]:
+        if doi_ai is None:
+            return 503, {"tat": True}
+        return doi_ai_api.xu_ly_doi_ai(pt, p, q, body, doi_ai.quan_ly, doi_ai.kho_chat, doi_ai.danh_ba_fn, kho,
+                                       doi_ai.duong_runner_db, hm)
 
     def _trang_thai_dau(loai: LoaiViec, ts: dict) -> tuple[str, str, CanNguoiDung | None]:
         """§4.3: loại miễn phí 'cho' mà điều kiện trước hỏng (việc tay) → tạo thẳng ở can_tra_loi."""
@@ -1030,6 +1044,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
             raise ThamSoLoi("da_xac_nhan_mat_khau phải là true/false")
         with khoa_ghi:
             v = _lay_viec(id_)
+            _chan_doi_ai(v)
             if v.get("loai") in LOAI_PHIEN_SONG:
                 return 200, {"viec": _ra(_tra_loi_phien_song(v, boi, body.get("tra_loi"), da_xac_nhan,
                                                              body.get("ma_cau_hoi")))}
@@ -1066,6 +1081,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
         boi = _boi(body)
         with khoa_ghi:
             _lay_viec(id_)
+            _chan_doi_ai(_lay_viec(id_))
             moi = kho.dat_luu_tru(id_, True, boi)
         return 200, {"viec": _ra(moi)}
 
@@ -1073,6 +1089,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
         boi = _boi(body)
         with khoa_ghi:
             _lay_viec(id_)
+            _chan_doi_ai(_lay_viec(id_))
             moi = kho.dat_luu_tru(id_, False, boi)
         return 200, {"viec": _ra(moi)}
 
@@ -1080,6 +1097,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
         boi = _boi(body)
         with khoa_ghi:
             _lay_viec(id_)
+            _chan_doi_ai(_lay_viec(id_))
             moi = kho.chuyen(id_, ["cho_duyet"], "huy", boi, "từ chối duyệt")
         return 200, {"viec": _ra(moi)}
 
@@ -1087,6 +1105,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
         boi = _boi(body)
         with khoa_ghi:
             v = _lay_viec(id_)
+            _chan_doi_ai(v)
             if la_ton_tien(v):
                 # D9: lời duyệt chỉ tiêu được một lần; chạy tiếp việc tốn tiền phải duyệt lại (nhập mật khẩu).
                 raise LoiApi(409, LOI_CAN_DUYET_LAI)
@@ -1111,6 +1130,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
     def p_chay_lai(id_: str, body: dict) -> tuple[int, dict]:
         boi = _boi(body)
         v = _lay_viec(id_)
+        _chan_doi_ai(v)
         if v["trang_thai"] not in TRANG_THAI_CHAY_LAI:
             raise LoiApi(409, "chỉ chạy lại được việc lỗi hoặc đã huỷ")
         if _sua_chu(v):
@@ -1131,6 +1151,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
             raise LoiApi(403, "người này không được duyệt việc tốn tiền")
         with khoa_ghi:
             v = _lay_viec(id_)
+            _chan_doi_ai(v)
             loai = lay_loai(v["loai"], dot_bat_hieu_luc(hm))
             if not loai.ton_tien:
                 raise LoiApi(409, "loại việc này không cần duyệt")
@@ -1154,6 +1175,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
         boi = _boi(body)
         with khoa_ghi:
             v = _lay_viec(id_)
+            _chan_doi_ai(v)
             loai = lay_loai(v["loai"], dot_bat_hieu_luc(hm))
             if not loai.ton_tien:
                 raise LoiApi(409, "loại việc này không cần duyệt — dùng Chạy tiếp/Chạy lại")
@@ -1182,6 +1204,7 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
                                 body.get("da_xac_nhan_mat_khau", False))
         with khoa_ghi:
             v = _lay_viec(id_)
+            _chan_doi_ai(v)
             if v.get("loai") not in LOAI_PHIEN_SONG:
                 raise LoiApi(409, "loại việc này không nhận chỉ đạo khi đang chạy")
             if not _phien_song(v) and v["trang_thai"] in TRANG_THAI_GHI_CHI_DAO:
@@ -1556,6 +1579,8 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
                 u = urlsplit(self.path)
                 q = {k: v[-1] for k, v in parse_qs(u.query, keep_blank_values=True).items()}
                 p = u.path
+                if p.startswith("/doi-ai/"):
+                    return _doi_ai("GET", p, q, None)
                 if p == "/suc-khoe":
                     return g_suc_khoe(q)
                 if p == "/danh-muc":
@@ -1604,6 +1629,8 @@ def tao_handler(kho: KhoViec, mt: MoiTruong, khoa: str, khoa_cong_khai, hm: dict
                     raise ThamSoLoi("body không phải JSON UTF-8") from e
                 if not isinstance(body, dict):
                     raise ThamSoLoi("body phải là JSON object")
+                if p.startswith("/doi-ai/"):
+                    return _doi_ai("POST", p, {}, body)
                 if p == "/viec":
                     return p_tao(body)
                 if m := _RE_ROUTE_HANH_DONG.fullmatch(p):
