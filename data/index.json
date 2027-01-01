@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2027-01-01T10:00:03+07:00",
+ "cap_nhat_luc": "2027-01-01T10:03:22+07:00",
  "san_pham": [
   {
    "id": "1737469034732750057",
    "uid": "1737469034732750057",
    "link": "https://www.tiktok.com/view/product/1737469034732750057",
-   "ten": "",
+   "ten": "Cáp Sạc Nhanh 100W Type-C + Type-C Cho iPhone 18 Pro Max & Samsung Galaxy Chip E-Marker Tự Ngắt Đầy Pin Đèn LED Sạc Nhiệt Thấp Dây Silicone 1.5m Truyền Dữ Liệu 480Mbps",
    "gia": "",
    "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2027-01-01T09:59:52+07:00",
-   "cap_nhat_luc": "2027-01-01T09:59:52+07:00",
+   "cap_nhat_luc": "2027-01-01T10:02:56+07:00",
    "so_caption": 0,
-   "co_file01": false,
+   "co_file01": true,
    "rui_ro": null
   },
   {
