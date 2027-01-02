@@ -33,11 +33,20 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 12,
-  "luc": "2026-10-22T13:44:48+07:00",
-  "duong_dan": "E:\\oneshottramcanh\\thotaicup 1736589840367518961\\output_poster"
+  "so_video": 18,
+  "luc": "2027-01-02T07:02:40+07:00",
+  "poster": [
+   {
+    "folder": 153,
+    "so_video": 18,
+    "duong_dan": "E:/oneshottramcanh/thotaicup 1736589840367518961/output_poster_rap",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 153,
+  "duong_dan": "E:/oneshottramcanh/thotaicup 1736589840367518961/output_poster_rap"
  },
- "cap_nhat_luc": "2026-11-16T08:46:11+07:00",
+ "cap_nhat_luc": "2027-01-02T07:02:40+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "⚠️",
