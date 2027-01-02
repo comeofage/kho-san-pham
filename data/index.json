@@ -1,15 +1,15 @@
 {
- "cap_nhat_luc": "2027-01-02T12:00:30+07:00",
+ "cap_nhat_luc": "2027-01-02T12:04:21+07:00",
  "san_pham": [
   {
    "id": "1739392516436035324",
    "uid": "1739392516436035324",
    "link": "https://www.tiktok.com/view/product/1739392516436035324",
-   "ten": "",
+   "ten": "A2197 Phiên bản giới hạn cho năm mới 2027! Xu hướng thời trang vải thoải mái đàn hồi, đồng tính nam và nữ, màu sắc đa dạng",
    "gia": "",
    "shop": "",
-   "anh_bia": "",
-   "trang_thai": "cho",
+   "anh_bia": "bia.jpg",
+   "trang_thai": "da_phan_tich",
    "da_quay_oneshot": {
     "xong": false,
     "boi": "",
@@ -26,9 +26,9 @@
    "the": [],
    "them_boi": "máy nhà",
    "them_luc": "2027-01-02T12:00:18+07:00",
-   "cap_nhat_luc": "2027-01-02T12:00:18+07:00",
-   "so_caption": 0,
-   "co_file01": false,
+   "cap_nhat_luc": "2027-01-02T12:03:54+07:00",
+   "so_caption": 100,
+   "co_file01": true,
    "rui_ro": null
   },
   {
