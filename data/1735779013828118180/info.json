@@ -24,10 +24,20 @@
  "da_phan_tich": true,
  "da_lam_video": {
   "xong": true,
-  "so_video": 25,
-  "luc": "2026-10-29T14:26:25+07:00"
+  "so_video": 19,
+  "luc": "2027-01-02T07:33:10+07:00",
+  "poster": [
+   {
+    "folder": 175,
+    "so_video": 19,
+    "duong_dan": "E:/oneshottramcanh/keosuachua 1735779013828118180/output_poster_rap",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 175,
+  "duong_dan": "E:/oneshottramcanh/keosuachua 1735779013828118180/output_poster_rap"
  },
- "cap_nhat_luc": "2026-11-16T08:34:54+07:00",
+ "cap_nhat_luc": "2027-01-02T07:33:10+07:00",
  "da_quay_oneshot": {
   "xong": true,
   "boi": "Nhân",
