@@ -31,8 +31,8 @@
  },
  "da_lam_video": {
   "xong": true,
-  "so_video": 39,
-  "luc": "2026-12-11T11:08:41+07:00",
+  "so_video": 40,
+  "luc": "2027-01-02T11:00:55+07:00",
   "poster": [
    {
     "folder": 400,
@@ -42,15 +42,15 @@
    },
    {
     "folder": 399,
-    "so_video": 19,
-    "duong_dan": "E:/oneshottramcanh/ukulele-1736085773757154442/output_poster",
+    "so_video": 20,
+    "duong_dan": "E:/oneshottramcanh/ukulele-1736085773757154442/output_poster_rap",
     "nhan": "Adam"
    }
   ],
   "poster_folder": 399,
-  "duong_dan": "E:/oneshottramcanh/ukulele-1736085773757154442/output_poster"
+  "duong_dan": "E:/oneshottramcanh/ukulele-1736085773757154442/output_poster_rap"
  },
- "cap_nhat_luc": "2026-12-11T11:08:41+07:00",
+ "cap_nhat_luc": "2027-01-02T11:00:55+07:00",
  "rui_ro": {
   "ket_luan": {
    "nen_lam": "✅",
