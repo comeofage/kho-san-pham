@@ -20,11 +20,20 @@
  "da_phan_tich": true,
  "da_lam_video": {
   "xong": true,
-  "so_video": 18,
-  "luc": "2026-10-25T11:46:13+07:00",
-  "duong_dan": "E:\\oneshottramcanh\\banchaitao 1737523566576240431\\output_poster"
+  "so_video": 19,
+  "luc": "2027-01-02T17:58:55+07:00",
+  "poster": [
+   {
+    "folder": 168,
+    "so_video": 19,
+    "duong_dan": "E:/oneshottramcanh/banchaitao 1737523566576240431/output_poster_rap",
+    "nhan": "Adam"
+   }
+  ],
+  "poster_folder": 168,
+  "duong_dan": "E:/oneshottramcanh/banchaitao 1737523566576240431/output_poster_rap"
  },
- "cap_nhat_luc": "2026-11-16T08:46:12+07:00",
+ "cap_nhat_luc": "2027-01-02T17:58:55+07:00",
  "da_quay_review": {
   "xong": true,
   "boi": "Thu",
