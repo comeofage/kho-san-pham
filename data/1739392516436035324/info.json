@@ -35,5 +35,62 @@
   "so_video": 0,
   "luc": ""
  },
- "cap_nhat_luc": "2027-01-02T12:03:54+07:00"
+ "cap_nhat_luc": "2027-01-02T12:04:25+07:00",
+ "rui_ro": {
+  "ket_luan": {
+   "nen_lam": "⚠️",
+   "muc_do": "🟡",
+   "nguy_co": "Hình in dê hoạt hình + ly bia có thể vướng nhân vật bản quyền và nội dung rượu bia; thiếu dữ liệu giá, chất liệu, shop.",
+   "khuyen_nghi": "Làm được nhưng chỉ tả hình in và màu sắc, không nói chất liệu/đàn hồi khi chưa cầm áo thật, không cảnh uống rượu bia. Kiểm trang sản phẩm trong app trước khi mua mẫu."
+  },
+  "tong_hop": [
+   {
+    "hang_muc": "Công dụng (Claim)",
+    "muc_do": "🟡",
+    "nhan_xet": "Tên ghi 'vải đàn hồi, thoải mái' chưa có mô tả/ảnh xác nhận; chỉ nói sau khi tự kéo thử áo thật."
+   },
+   {
+    "hang_muc": "Nhãn hiệu (Trademark)",
+    "muc_do": "🟡",
+    "nhan_xet": "Nhãn cổ nhỏ trên ảnh đọc giống 'ZUOAN' và ảnh nền có logo giống hàng hiệu; không quay lộ nhãn hay đồ nền có logo."
+   },
+   {
+    "hang_muc": "IPR",
+    "muc_do": "🟡",
+    "nhan_xet": "Hình dê cầm ly bia là nhân vật hoạt hình, chưa rõ có bản quyền hay không; không gọi 'độc quyền' hoặc 'mẫu bản quyền'."
+   },
+   {
+    "hang_muc": "Sản phẩm hạn chế",
+    "muc_do": "🟡",
+    "nhan_xet": "Áo là hàng thường, nhưng hình in ly bia và chữ 'KHÔNG SAY KHÔNG VỀ' liên quan rượu bia: tránh quảng bá uống rượu bia, tránh cảnh say xỉn."
+   },
+   {
+    "hang_muc": "Liên quan trẻ em",
+    "muc_do": "🟢",
+    "nhan_xet": "Ảnh shop không có trẻ em, sản phẩm tả là áo người lớn; không quay trẻ em."
+   }
+  ],
+  "luu_y": [],
+  "claim_cam": [
+   {
+    "khong_nen": "Vải đàn hồi, thoáng mát, không nóng (khi chưa kiểm)",
+    "goi_y": "Chỉ cho xem cảnh kéo thử vải thật, không khẳng định chất liệu."
+   },
+   {
+    "khong_nen": "Mẫu độc quyền, bản quyền, chính hãng",
+    "goi_y": "Tả hình in dê cầm ly bia và màu sắc."
+   },
+   {
+    "khong_nen": "Uống bia/rượu say rồi mặc áo này, khuyến khích nhậu",
+    "goi_y": "Chỉ nói áo in chữ vui, hợp chụp ảnh đầu năm."
+   },
+   {
+    "khong_nen": "Giặt không phai, không bong hình in",
+    "goi_y": "Chỉ nói sau khi tự giặt thử áo mẫu."
+   }
+  ],
+  "ket_luan_cuoi": "⚠️ Có thể làm nhưng cần chỉnh sửa nội dung.",
+  "thieu_thong_tin": "Dữ liệu từ giỏ video: chưa có giá, mô tả, chất liệu, bảng size, tên phân loại, đã bán, tên shop, giấy tờ nhãn hiệu.",
+  "danh_gia_luc": "2027-01-02T12:04:25+07:00"
+ }
 }
